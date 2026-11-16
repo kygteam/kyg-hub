@@ -1249,6 +1249,36 @@
     "pure_level": "0",
     "scraped_at": "2026-10-14T12:24:57Z"
   },
+  "y84779": {
+    "banner": {
+      "connecting": "",
+      "detail": "https://cfx-server-metadata.cfx-services.net/images/4e44587d-95d1-4747-9a7b-47dd585527e8"
+    },
+    "code": "y84779",
+    "description": "Ranked 5v5 Hopouts & PvP Minigames | English • French • Indonesian • Spanish • Chinese • Arabic • German +12 More | Non-Roleplay | V3PVP",
+    "discord": "",
+    "framework": "Standalone",
+    "gamebuild": "3095",
+    "icon": "https://frontend.cfx-services.net/api/servers/icon/y84779/0.png",
+    "id": "y84779",
+    "ip": "185.29.166.14:30120",
+    "locale": "en-US",
+    "max_players": 2048,
+    "name": "V3 PVP #1",
+    "onesync": "true",
+    "owner": {
+      "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/v3sc/128/6727265_2.png",
+      "id": 1288091,
+      "name": "v3sc",
+      "profile": "https://forum.cfx.re/u/v3sc"
+    },
+    "package": "pt",
+    "poolsizes": "",
+    "proxy": [],
+    "public_feed": "v3sc@social.v3pvp.com",
+    "pure_level": "0",
+    "scraped_at": "2026-11-16T13:26:13Z"
+  },
   "y996ad5": {
     "banner": {
       "connecting": "https://forum-cfx-re.akamaized.net/original/5X/0/1/2/c/012c77a376c8a8a5997555319b717cb92ba25e60.jpeg",
