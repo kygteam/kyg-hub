@@ -28,15 +28,1496 @@
             "details": {
                 "locale": "id-ID",
                 "onesync": "true",
-                "package": { "code": "pt", "name": "Platinum" },
+                "package": {
+                    "code": "pt",
+                    "name": "Platinum"
+                },
                 "framework": "Qbox Project",
                 "poolsizes": "{\"AnimStore\":20480,\"CMoveObject\":75,\"FragmentStore\":14000,\"OcclusionInteriorInfo\":20,\"OcclusionPathNode\":5000,\"OcclusionPortalEntity\":750,\"OcclusionPortalInfo\":750,\"PortalInst\":225,\"ScaleformStore\":200,\"StaticBounds\":5000,\"TxdStore\":26000}",
                 "gamebuild": "3095",
-                "pure_level": { "type": "0", "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects." },
+                "pure_level": {
+                    "type": "0",
+                    "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
+                },
                 "max_players": 2000
+            },
+            "development": {
+                "connect_ip": "",
+                "connect_code": ""
             },
             "description": "City with Realistic Roleplay. Three Culture One State. POWERED BY ASE GROUP COMPANY",
             "updated_at": "2026-07-24T13:24:39Z"
+        },
+        "indopride": {
+            "ip": "https://kota.indopride.id:30120/",
+            "code": "237yxy",
+            "name": "#INDOPRIDE ROLEPLAY INDONESIA",
+            "tags": "idp, indopride, indonesia, roleplay",
+            "icon": "https://frontend.cfx-services.net/api/servers/icon/237yxy/-824144304.png",
+            "gates": [],
+            "owner": {
+                "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/indopride/128/3052940_2.png",
+                "id": 413901,
+                "name": "INDOPRIDE",
+                "profile": "https://forum.cfx.re/u/INDOPRIDE"
+            },
+            "banner": {
+                "connecting": "https://img-cdn.indopride.id/bannerlist2.gif",
+                "detail": "https://cfx-server-metadata.cfx-services.net/images/849d9a19-4467-4e99-aeef-3e3c7f16b324"
+            },
+            "social": {
+                "tiktok": "",
+                "discord": "indopride.id/discord",
+                "youtube": "",
+                "instagram": "",
+                "public_feed": "indopride@mastodon.social"
+            },
+            "details": {
+                "locale": "id-ID",
+                "onesync": "true",
+                "package": {
+                    "code": "pt",
+                    "name": "Platinum"
+                },
+                "framework": "Standalone",
+                "poolsizes": "{\"AnimStore\":20480,\"AttachmentExtension\":430,\"Building\":500,\"CDoorSyncData\":20,\"CMoveObject\":600,\"CNetObjDoor\":20,\"CWeaponComponentInfo\":2048,\"EntityDescPool\":20480,\"FragmentStore\":30000,\"InteriorProxy\":450,\"LightEntity\":1000,\"Object\":2000,\"ObjectIntelligence\":512,\"OcclusionInteriorInfo\":20,\"OcclusionPathNode\":5000,\"OcclusionPortalEntity\":750,\"OcclusionPortalInfo\":750,\"PortalInst\":225,\"ScaleformStore\":200,\"StaticBounds\":5000,\"TxdStore\":50000,\"fragInstGta\":2000,\"fwDynamicArchetypeComponent\":30000,\"netGameEvent\":400}",
+                "gamebuild": "2944",
+                "pure_level": {
+                    "type": "0",
+                    "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
+                },
+                "max_players": 2000
+            },
+            "development": {
+                "connect_ip": "",
+                "connect_code": ""
+            },
+            "description": "Respect & Good Attitude",
+            "updated_at": "2026-12-01T10:33:09Z"
+        },
+        "retorika": {
+            "ip": "31.58.143.69:30110",
+            "code": "4ggj87q",
+            "name": "RETORIKA ROLEPLAY INDONESIA",
+            "tags": "retorika, indonesia, roleplay",
+            "icon": "https://frontend.cfx-services.net/api/servers/icon/4ggj87q/567916994.png",
+            "gates": [],
+            "owner": {
+                "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/retorika/128/5380494_2.png",
+                "id": 14409131,
+                "name": "Retorika",
+                "profile": "https://forum.cfx.re/u/Retorika"
+            },
+            "banner": {
+                "connecting": "",
+                "detail": "https://cfx-server-metadata.cfx-services.net/images/af79dfb9-8bcd-4cb2-9f85-b0b12e73985c"
+            },
+            "social": {
+                "tiktok": "",
+                "discord": "",
+                "youtube": "",
+                "instagram": "",
+                "public_feed": ""
+            },
+            "details": {
+                "locale": "id-ID",
+                "onesync": "true",
+                "package": {
+                    "code": "au",
+                    "name": "Aurum"
+                },
+                "framework": "Qbox Project",
+                "poolsizes": "",
+                "gamebuild": "2802",
+                "pure_level": {
+                    "type": "0",
+                    "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
+                },
+                "max_players": 125
+            },
+            "development": {
+                "connect_ip": "",
+                "connect_code": ""
+            },
+            "description": "Brand New Day",
+            "updated_at": "2026-12-01T10:33:23Z"
+        },
+        "satumimpi": {
+            "ip": "49.128.187.46:30120",
+            "code": "6gk4e4",
+            "name": "Satu Mimpi Roleplay",
+            "tags": "roleplay, satumimpi, indonesia, indo, SM, Satu Mimpi",
+            "icon": "https://frontend.cfx-services.net/api/servers/icon/6gk4e4/-2016215473.png",
+            "gates": [],
+            "owner": {
+                "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/satumimpi/128/4588832_2.png",
+                "id": 17407184,
+                "name": "SatuMimpi",
+                "profile": "https://forum.cfx.re/u/SatuMimpi"
+            },
+            "banner": {
+                "connecting": "https://r2.fivemanage.com/czuZLG3uaQe5BXO15Kkdq/connect.gif",
+                "detail": "https://cfx-server-metadata.cfx-services.net/images/d5f16734-932c-4589-985d-0a34eb4c4369"
+            },
+            "social": {
+                "tiktok": "",
+                "discord": "https://discord.gg/satumimpi",
+                "youtube": "",
+                "instagram": "",
+                "public_feed": "axxonz@mastodon.social"
+            },
+            "details": {
+                "locale": "id-ID",
+                "onesync": "true",
+                "package": {
+                    "code": "pt",
+                    "name": "Platinum"
+                },
+                "framework": "Standalone",
+                "poolsizes": "{\"AnimStore\":20480,\"CMoveObject\":75,\"FragmentStore\":14000,\"OcclusionInteriorInfo\":20,\"OcclusionPathNode\":5000,\"OcclusionPortalEntity\":750,\"OcclusionPortalInfo\":750,\"PortalInst\":225,\"ScaleformStore\":200,\"StaticBounds\":5000,\"TxdStore\":26000}",
+                "gamebuild": "2612",
+                "pure_level": {
+                    "type": "0",
+                    "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
+                },
+                "max_players": 2048
+            },
+            "development": {
+                "connect_ip": "",
+                "connect_code": ""
+            },
+            "description": "Dream Big Live Twice",
+            "updated_at": "2026-12-01T10:33:34Z"
+        },
+        "jing": {
+            "ip": "204.10.193.102:30121",
+            "code": "6gqrq4",
+            "name": "JING",
+            "tags": "pvp, indonesia, esx",
+            "icon": "https://frontend.cfx-services.net/api/servers/icon/6gqrq4/1064580742.png",
+            "gates": [],
+            "owner": {
+                "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/jingarena77/128/4968302_2.png",
+                "id": 17350562,
+                "name": "JingArena77",
+                "profile": "https://forum.cfx.re/u/JingArena77"
+            },
+            "banner": {
+                "connecting": "https://imgproxy.cfx.re/-4PfnB6HDtG7A6JFB6vsaCQVdDBGbiS4e9i2CB1eHpY/f:webp/q:70/aHR0cHM6Ly9tZWRpYS5kaXNjb3JkYXBwLm5ldC9hdHRhY2htZW50cy8xMjk3MTMzNjc2NTU1MTQxMTU0LzEzMTQxNzY1MzMxNjE1NzQ0NzAvZnJlZXBpa19lZGl0X1RleHR1cmVkLWhhbmRkcmF3bi1sb29rLXZpc2libGUtc29mdC1wZW5jaWwtc3Ryb2tlLmpwZz9leD02NzU2YzY0NSZpcz02NzU1NzRjNSZobT01MWMyMjI4NmI2YThiZTUyM2VlZmUwOGRmOTk2NTUxNzI2ZDBlNThmNjkzYmM1YjhlM2RhZTE2NzgzN2Y3Y2M1Jj0mZm9ybWF0PXdlYnAmd2lkdGg9MTEzMiZoZWlnaHQ9NjQ2.webp",
+                "detail": "https://imgproxy.cfx.re/hrmN5Zx-YzzoeCAGlZK9JFnJN8CYjPUIgEYBHdMALLg/f:webp/q:70/aHR0cHM6Ly9tZWRpYS5kaXNjb3JkYXBwLm5ldC9hdHRhY2htZW50cy8xMzE0OTgxNjc1ODM4NjAzMjk0LzEzMTUyOTc3ODE0MTc1MTMwMDAvSklORy1BUkVOQS05Nl8xLnBuZz9leD02NzU2ZTYwNCZpcz02NzU1OTQ4NCZobT1kYjc4ZjkyOWQyN2FkNDRhMjgwZjYwMmZjMTlhMWFiNzhmZTBmMzc3ZTk0MmU1NGY5ZTEzY2RjZDlkMzUzNjdjJj0mZm9ybWF0PXdlYnAmcXVhbGl0eT1sb3NzbGVzcw.webp"
+            },
+            "social": {
+                "tiktok": "",
+                "discord": "",
+                "youtube": "",
+                "instagram": "",
+                "public_feed": ""
+            },
+            "details": {
+                "locale": "id-ID",
+                "onesync": "true",
+                "package": {
+                    "code": "pt",
+                    "name": "Platinum"
+                },
+                "framework": "ESX Legacy",
+                "poolsizes": "{\"AnimStore\":20480,\"AttachmentExtension\":430,\"Building\":500,\"CDoorSyncData\":20,\"CMoveObject\":600,\"CNetObjDoor\":20,\"CWeaponComponentInfo\":2048,\"EntityDescPool\":20480,\"FragmentStore\":30000,\"InteriorProxy\":450,\"LightEntity\":1000,\"Object\":2000,\"ObjectIntelligence\":512,\"OcclusionInteriorInfo\":20,\"OcclusionPathNode\":5000,\"OcclusionPortalEntity\":750,\"OcclusionPortalInfo\":750,\"PortalInst\":225,\"ScaleformStore\":200,\"StaticBounds\":5000,\"TxdStore\":50000,\"fragInstGta\":2000,\"fwDynamicArchetypeComponent\":30000,\"netGameEvent\":400}",
+                "gamebuild": "3788",
+                "pure_level": {
+                    "type": "0",
+                    "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
+                },
+                "max_players": 600
+            },
+            "development": {
+                "connect_ip": "",
+                "connect_code": ""
+            },
+            "description": "MEDAN TEMPUR VERSI ARENA",
+            "updated_at": "2026-12-01T10:33:38Z"
+        },
+        "echodistrict": {
+            "ip": "104.234.180.154:30120",
+            "code": "7qkjvr",
+            "name": "Echo District",
+            "tags": "district gang & crew",
+            "icon": "https://frontend.cfx-services.net/api/servers/icon/7qkjvr/-894235968.png",
+            "gates": [
+                {
+                    "endpoint": "game.edrp.cc",
+                    "label": "Gate 1"
+                }
+            ],
+            "owner": {
+                "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/echodistrict/128/4967447_2.png",
+                "id": 18177953,
+                "name": "ECHODISTRICT",
+                "profile": "https://forum.cfx.re/u/ECHODISTRICT"
+            },
+            "banner": {
+                "connecting": "https://r2.fivemanage.com/2qDyCVpSb60vXuEFZ63PE/1872X298-ED.jpg",
+                "detail": "https://cfx-server-metadata.cfx-services.net/images/eb1eae3f-bc24-4e42-afef-5f5ca8da4239"
+            },
+            "social": {
+                "tiktok": "",
+                "discord": "",
+                "youtube": "",
+                "instagram": "",
+                "public_feed": ""
+            },
+            "details": {
+                "locale": "ms-MY",
+                "onesync": "true",
+                "package": {
+                    "code": "pt",
+                    "name": "Platinum"
+                },
+                "framework": "Standalone",
+                "poolsizes": "{\"Building\":500,\"TxdStore\":8000}",
+                "gamebuild": "3095",
+                "pure_level": {
+                    "type": "1",
+                    "description": "Only graphics mods are allowed; audio and other client modifications are blocked."
+                },
+                "max_players": 600
+            },
+            "development": {
+                "connect_ip": "",
+                "connect_code": ""
+            },
+            "description": "Let It Echo",
+            "updated_at": "2026-12-01T10:33:48Z"
+        },
+        "abrp": {
+            "ip": "31.58.143.4:30120",
+            "code": "7y66bb",
+            "name": "ABRP",
+            "tags": "Roleplay, Malaysia, Brunei, Singapore, Indonesia, Real Economy",
+            "icon": "https://frontend.cfx-services.net/api/servers/icon/7y66bb/-248060622.png",
+            "gates": [],
+            "owner": {
+                "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/abrpteam/128/3997135_2.png",
+                "id": 2890939,
+                "name": "ABRPTEAM",
+                "profile": "https://forum.cfx.re/u/ABRPTEAM"
+            },
+            "banner": {
+                "connecting": "https://r2.fivemanage.com/kuEl7FfEwTDFgOgpmwtNN/images/adikberadikConnectBanner.png",
+                "detail": "https://cfx-server-metadata.cfx-services.net/images/b1249497-caff-4970-b6e7-46555c68c743"
+            },
+            "social": {
+                "tiktok": "",
+                "discord": "http://discord.gg/adikberadik",
+                "youtube": "",
+                "instagram": "",
+                "public_feed": ""
+            },
+            "details": {
+                "locale": "en-MY",
+                "onesync": "true",
+                "package": {
+                    "code": "pt",
+                    "name": "Platinum"
+                },
+                "framework": "QBCore",
+                "poolsizes": "",
+                "gamebuild": "3095",
+                "pure_level": {
+                    "type": "1",
+                    "description": "Only graphics mods are allowed; audio and other client modifications are blocked."
+                },
+                "max_players": 2048
+            },
+            "development": {
+                "connect_ip": "",
+                "connect_code": ""
+            },
+            "description": "ADIKBERADIK RP",
+            "updated_at": "2026-12-01T10:33:54Z"
+        },
+        "nteam": {
+            "ip": "40.160.136.11:30120",
+            "code": "87k87b",
+            "name": "NTeam Development Showcase",
+            "tags": "default, deployer",
+            "icon": "https://frontend.cfx-services.net/api/servers/icon/87k87b/500511957.png",
+            "gates": [],
+            "owner": {
+                "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/nteamdevelopment/128/3619496_2.png",
+                "id": 147138,
+                "name": "NTeamDevelopment",
+                "profile": "https://forum.cfx.re/u/NTeamDevelopment"
+            },
+            "banner": {
+                "connecting": "",
+                "detail": "https://i.ibb.co/S44kRNkn/ban.png"
+            },
+            "social": {
+                "tiktok": "",
+                "discord": "",
+                "youtube": "",
+                "instagram": "",
+                "public_feed": ""
+            },
+            "details": {
+                "locale": "root-AQ",
+                "onesync": "true",
+                "package": {
+                    "code": "",
+                    "name": ""
+                },
+                "framework": "Standalone",
+                "poolsizes": "",
+                "gamebuild": "2802",
+                "pure_level": {
+                    "type": "0",
+                    "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
+                },
+                "max_players": 15
+            },
+            "development": {
+                "connect_ip": "",
+                "connect_code": ""
+            },
+            "description": "nteamdev.tebex.io - NTeam Development is a platform offering resources for the FiveM community, including maps, scripts, and other game assets.",
+            "updated_at": "2026-12-01T10:34:00Z"
+        },
+        "jawara": {
+            "ip": "104.234.180.152:1007",
+            "code": "8ee7bdm",
+            "name": "JAWARA ROLEPLAY",
+            "tags": "roleplay, indonesia",
+            "icon": "https://frontend.cfx-services.net/api/servers/icon/8ee7bdm/-2093523011.png",
+            "gates": [],
+            "owner": {
+                "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/avenlo/128/6779267_2.png",
+                "id": 7097869,
+                "name": "Avenlo",
+                "profile": "https://forum.cfx.re/u/Avenlo"
+            },
+            "banner": {
+                "connecting": "https://logs.avenlo.me/assets/banner/jawara_connect_1920x200.png",
+                "detail": "https://cfx-server-metadata.cfx-services.net/images/f623ff0e-105d-43c5-8d74-3e0dd14b1e63"
+            },
+            "social": {
+                "tiktok": "",
+                "discord": "",
+                "youtube": "",
+                "instagram": "",
+                "public_feed": ""
+            },
+            "details": {
+                "locale": "id-ID",
+                "onesync": "true",
+                "package": {
+                    "code": "pt",
+                    "name": "Platinum"
+                },
+                "framework": "Qbox Project",
+                "poolsizes": "",
+                "gamebuild": "3095",
+                "pure_level": {
+                    "type": "0",
+                    "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
+                },
+                "max_players": 600
+            },
+            "development": {
+                "connect_ip": "",
+                "connect_code": ""
+            },
+            "description": "Jawara ID",
+            "updated_at": "2026-12-01T10:34:06Z"
+        },
+        "duniakita": {
+            "ip": "https://alternate.duniakitarp.id/",
+            "code": "a44zzxe",
+            "name": "DUNIA KITA",
+            "tags": "INDONESIA, ROLEPLAY, RP, DKRP, DUNIAKITAROLEPLAY",
+            "icon": "https://frontend.cfx-services.net/api/servers/icon/a44zzxe/0.png",
+            "gates": [],
+            "owner": {
+                "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/duniakita/128/6995956_2.png",
+                "id": 8046649,
+                "name": "duniakita",
+                "profile": "https://forum.cfx.re/u/duniakita"
+            },
+            "banner": {
+                "connecting": "https://r2.fivemanage.com/MdbCG4X04QkpKAmaKAqQZ/Assets/GIFPREMIUMCOMPRESS.gif",
+                "detail": "https://cfx-server-metadata.cfx-services.net/images/f372bdde-c460-4f20-a924-cebf78711015"
+            },
+            "social": {
+                "tiktok": "",
+                "discord": "",
+                "youtube": "",
+                "instagram": "",
+                "public_feed": "duniakitarp@fivem.social"
+            },
+            "details": {
+                "locale": "id-ID",
+                "onesync": "true",
+                "package": {
+                    "code": "pt",
+                    "name": "Platinum"
+                },
+                "framework": "Qbox Project",
+                "poolsizes": "{\"MapDataLoadedNode\":500}",
+                "gamebuild": "2944",
+                "pure_level": {
+                    "type": "0",
+                    "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
+                },
+                "max_players": 456
+            },
+            "development": {
+                "connect_ip": "",
+                "connect_code": ""
+            },
+            "description": "KITA BUKAN CUMA MAIN, KITA BIKIN CERITA.",
+            "updated_at": "2026-12-01T10:34:10Z"
+        },
+        "bedaalam": {
+            "ip": "151.243.226.107:30120",
+            "code": "amavek",
+            "name": "BEDA ALAM",
+            "tags": "indonesia, roleplay, rp",
+            "icon": "https://frontend.cfx-services.net/api/servers/icon/amavek/-1359723291.png",
+            "gates": [],
+            "owner": {
+                "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/adsdas05/128/6280593_2.png",
+                "id": 7486916,
+                "name": "adsdas05",
+                "profile": "https://forum.cfx.re/u/adsdas05"
+            },
+            "banner": {
+                "connecting": "https://r2.fivemanage.com/4OlIA4xGJFcA4SLA2hHkh/banner1.png",
+                "detail": "https://r2.fivemanage.com/4OlIA4xGJFcA4SLA2hHkh/babanner.gif"
+            },
+            "social": {
+                "tiktok": "",
+                "discord": "https://discord.gg/qpYssPQJ8k",
+                "youtube": "",
+                "instagram": "",
+                "public_feed": ""
+            },
+            "details": {
+                "locale": "id-ID",
+                "onesync": "true",
+                "package": {
+                    "code": "pt",
+                    "name": "Platinum"
+                },
+                "framework": "Standalone",
+                "poolsizes": "{\"AnimStore\":20480,\"FragmentStore\":14000,\"LightEntity\":1000,\"Object\":2000,\"TxdStore\":26000}",
+                "gamebuild": "3258",
+                "pure_level": {
+                    "type": "0",
+                    "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
+                },
+                "max_players": 444
+            },
+            "development": {
+                "connect_ip": "",
+                "connect_code": ""
+            },
+            "description": "IC serius OOC misterius",
+            "updated_at": "2026-12-01T10:34:15Z"
+        },
+        "7glory": {
+            "ip": "103.93.130.149:30120",
+            "code": "bjyd8b",
+            "name": "Seven Glory Roleplay",
+            "tags": "indonesia, roleplay",
+            "icon": "https://frontend.cfx-services.net/api/servers/icon/bjyd8b/155633711.png",
+            "gates": [
+                {
+                    "endpoint": "vii-main.seekertech.xyz",
+                    "label": "Gate 1"
+                },
+                {
+                    "endpoint": "vii-main2.seekertech.xyz",
+                    "label": "Gate 2"
+                },
+                {
+                    "endpoint": "vii-main3.seekertech.xyz",
+                    "label": "Gate 3"
+                },
+                {
+                    "endpoint": "vii-alt.seekertech.xyz",
+                    "label": "Alternative 1"
+                },
+                {
+                    "endpoint": "vii-alt2.seekertech.xyz",
+                    "label": "Alternative 2"
+                }
+            ],
+            "owner": {
+                "avatar": "https://avatars.discourse.org/v4/letter/g/7933a0/128.png",
+                "id": 17837127,
+                "name": "glorixtownrp",
+                "profile": "https://forum.cfx.re/u/glorixtownrp"
+            },
+            "banner": {
+                "connecting": "",
+                "detail": ""
+            },
+            "social": {
+                "tiktok": "",
+                "discord": "",
+                "youtube": "",
+                "instagram": "",
+                "public_feed": ""
+            },
+            "details": {
+                "locale": "id-ID",
+                "onesync": "true",
+                "package": {
+                    "code": "pt",
+                    "name": "Platinum"
+                },
+                "framework": "QBCore",
+                "poolsizes": "{\"AnimStore\":20480,\"CMoveObject\":75,\"FragmentStore\":14000,\"OcclusionInteriorInfo\":20,\"OcclusionPathNode\":5000,\"OcclusionPortalEntity\":750,\"OcclusionPortalInfo\":750,\"PortalInst\":225,\"ScaleformStore\":200,\"StaticBounds\":5000,\"TxdStore\":26000}",
+                "gamebuild": "2612",
+                "pure_level": {
+                    "type": "0",
+                    "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
+                },
+                "max_players": 600
+            },
+            "development": {
+                "connect_ip": "",
+                "connect_code": ""
+            },
+            "description": "Tempat Dimana Imajinasi Jadi Nyata.",
+            "updated_at": "2026-12-01T10:34:26Z"
+        },
+        "kerispvp": {
+            "ip": "31.58.143.92:30120",
+            "code": "e66mr7a",
+            "name": "KERIS PVP SEASON 3",
+            "tags": "qbx, pvp, melee, airdrop, freeroam",
+            "icon": "https://frontend.cfx-services.net/api/servers/icon/e66mr7a/0.png",
+            "gates": [],
+            "owner": {
+                "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/kerispvpx/128/6868747_2.png",
+                "id": 19783954,
+                "name": "KERISPVPX",
+                "profile": "https://forum.cfx.re/u/KERISPVPX"
+            },
+            "banner": {
+                "connecting": "https://i.postimg.cc/50tm3bqK/Chat-GPT-Image-Sep-25-2026-07-44-37-AM.png",
+                "detail": "https://cfx-server-metadata.cfx-services.net/images/4edae32a-4004-4cb3-b4b1-4bac689041a0"
+            },
+            "social": {
+                "tiktok": "",
+                "discord": "",
+                "youtube": "",
+                "instagram": "",
+                "public_feed": ""
+            },
+            "details": {
+                "locale": "en-MY",
+                "onesync": "true",
+                "package": {
+                    "code": "pt",
+                    "name": "Platinum"
+                },
+                "framework": "Qbox Project",
+                "poolsizes": "{\"AnimStore\":20480,\"TxdStore\":26000}",
+                "gamebuild": "3258",
+                "pure_level": {
+                    "type": "0",
+                    "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
+                },
+                "max_players": 250
+            },
+            "development": {
+                "connect_ip": "",
+                "connect_code": ""
+            },
+            "description": "PVP, MELEE TRAINING, TDM, ZOMBIE, GANG FIGHT",
+            "updated_at": "2026-12-01T10:34:33Z"
+        },
+        "jogjagamers": {
+            "ip": "104.234.180.158:30120",
+            "code": "e66oj6p",
+            "name": "Jogjagamers V Roleplay",
+            "tags": "roleplay, rp, text, erp",
+            "icon": "https://frontend.cfx-services.net/api/servers/icon/e66oj6p/-2048011142.png",
+            "gates": [],
+            "owner": {
+                "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/tianmetal/128/6528622_2.png",
+                "id": 19116398,
+                "name": "tianmetal",
+                "profile": "https://forum.cfx.re/u/tianmetal"
+            },
+            "banner": {
+                "connecting": "https://cdn.jg-rp.com/banner_ragemp.webp",
+                "detail": "https://cfx-server-metadata.cfx-services.net/images/4f185b08-0124-4ad2-9948-c118971eb768"
+            },
+            "social": {
+                "tiktok": "",
+                "discord": "discord.gg/W8ApTVX",
+                "youtube": "",
+                "instagram": "",
+                "public_feed": ""
+            },
+            "details": {
+                "locale": "id-ID",
+                "onesync": "true",
+                "package": {
+                    "code": "pt",
+                    "name": "Platinum"
+                },
+                "framework": "Standalone",
+                "poolsizes": "{\"AnimStore\":4000}",
+                "gamebuild": "3751",
+                "pure_level": {
+                    "type": "0",
+                    "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
+                },
+                "max_players": 512
+            },
+            "development": {
+                "connect_ip": "",
+                "connect_code": ""
+            },
+            "description": "Indonesian Text-Based Roleplay by Jogjagamers Community est. 2009",
+            "updated_at": "2026-12-01T10:34:42Z"
+        },
+        "nusav": {
+            "ip": "49.128.187.110:30120",
+            "code": "ele3bm",
+            "name": "NUSA V ROLEPLAY INDONESIA",
+            "tags": "roleplay, indonesia, malaysia, nusa",
+            "icon": "https://frontend.cfx-services.net/api/servers/icon/ele3bm/-171954672.png",
+            "gates": [],
+            "owner": {
+                "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/nusa-interactive/128/6710873_2.png",
+                "id": 16595063,
+                "name": "Nusa-Interactive",
+                "profile": "https://forum.cfx.re/u/Nusa-Interactive"
+            },
+            "banner": {
+                "connecting": "https://r2.fivemanage.com/cyuKcqPPPVZbYFgiHZjyx/image/BANNER_SHORT.png",
+                "detail": "https://cfx-server-metadata.cfx-services.net/images/27ced9cc-2e28-4783-88e9-db4b6d67f399"
+            },
+            "social": {
+                "tiktok": "",
+                "discord": "https://discord.gg/nusarp",
+                "youtube": "",
+                "instagram": "",
+                "public_feed": ""
+            },
+            "details": {
+                "locale": "id-ID",
+                "onesync": "true",
+                "package": {
+                    "code": "pt",
+                    "name": "Platinum"
+                },
+                "framework": "QBCore",
+                "poolsizes": "{\"AnimStore\":20480,\"Building\":500,\"CMoveObject\":600,\"TxdStore\":26000}",
+                "gamebuild": "3258",
+                "pure_level": {
+                    "type": "0",
+                    "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
+                },
+                "max_players": 1000
+            },
+            "development": {
+                "connect_ip": "",
+                "connect_code": ""
+            },
+            "description": "Happiness never ends!",
+            "updated_at": "2026-12-01T10:34:46Z"
+        },
+        "solaris": {
+            "ip": "38.46.204.180:30120",
+            "code": "g6brx9",
+            "name": "Solaris Roleplay",
+            "tags": "default, deployer, qbox",
+            "icon": "https://frontend.cfx-services.net/api/servers/icon/g6brx9/0.png",
+            "gates": [],
+            "owner": {
+                "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/solaris_roleplay99/128/4966281_2.png",
+                "id": 18490734,
+                "name": "Solaris_Roleplay99",
+                "profile": "https://forum.cfx.re/u/Solaris_Roleplay99"
+            },
+            "banner": {
+                "connecting": "",
+                "detail": "https://cfx-server-metadata.cfx-services.net/images/caa05b6c-5715-4adf-9ce9-e162224c7796"
+            },
+            "social": {
+                "tiktok": "",
+                "discord": "",
+                "youtube": "",
+                "instagram": "",
+                "public_feed": ""
+            },
+            "details": {
+                "locale": "id-ID",
+                "onesync": "true",
+                "package": {
+                    "code": "au",
+                    "name": "Aurum"
+                },
+                "framework": "Qbox Project",
+                "poolsizes": "{\"CMoveObject\":75,\"FragmentStore\":14000,\"OcclusionInteriorInfo\":20,\"OcclusionPathNode\":5000,\"OcclusionPortalEntity\":750,\"OcclusionPortalInfo\":750,\"PortalInst\":225,\"ScaleformStore\":200,\"StaticBounds\":5000,\"TxdStore\":26000}",
+                "gamebuild": "2944",
+                "pure_level": {
+                    "type": "0",
+                    "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
+                },
+                "max_players": 128
+            },
+            "development": {
+                "connect_ip": "",
+                "connect_code": ""
+            },
+            "description": "New Story",
+            "updated_at": "2026-12-01T10:34:53Z"
+        },
+        "rebornid": {
+            "ip": "31.58.143.90:30120",
+            "code": "j44y59k",
+            "name": "REBORN ROLEPLAY",
+            "tags": "rebornroleplay, rebornrp, roleplayindonesia",
+            "icon": "https://frontend.cfx-services.net/api/servers/icon/j44y59k/0.png",
+            "gates": [
+                {
+                    "endpoint": "reborn.dopminer.com",
+                    "label": "Main"
+                },
+                {
+                    "endpoint": "reborn-portal.dopminer.com",
+                    "label": "Portal"
+                }
+            ],
+            "owner": {
+                "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/rebornroleplay.id/128/6988459_2.png",
+                "id": 17875263,
+                "name": "rebornroleplay.id",
+                "profile": "https://forum.cfx.re/u/rebornroleplay.id"
+            },
+            "banner": {
+                "connecting": "",
+                "detail": "https://cfx-server-metadata.cfx-services.net/images/4cab3f5a-8140-40b6-8417-d8f93a87fb09"
+            },
+            "social": {
+                "tiktok": "",
+                "discord": "https://discord.gg/N7N2KtQwEC",
+                "youtube": "",
+                "instagram": "",
+                "public_feed": ""
+            },
+            "details": {
+                "locale": "id-ID",
+                "onesync": "true",
+                "package": {
+                    "code": "au",
+                    "name": "Aurum"
+                },
+                "framework": "ESX Legacy",
+                "poolsizes": "{\"AnimStore\":20480,\"CMoveObject\":75,\"FragmentStore\":14000,\"TxdStore\":26000,\"fragInstGta\":2000}",
+                "gamebuild": "2802",
+                "pure_level": {
+                    "type": "0",
+                    "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
+                },
+                "max_players": 120
+            },
+            "development": {
+                "connect_ip": "45.198.155.223:30120",
+                "connect_code": "y999r8y"
+            },
+            "description": "Every Life Has A Story",
+            "updated_at": "2026-12-01T10:35:04Z"
+        },
+        "dravos": {
+            "ip": "104.234.180.194:30120",
+            "code": "jadyla",
+            "name": "#DRAVOS ROLEPLAY INDONESIA",
+            "tags": "#AkuDravos, #AkuMainBersih",
+            "icon": "https://frontend.cfx-services.net/api/servers/icon/jadyla/-2089898421.png",
+            "gates": [],
+            "owner": {
+                "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/dravoscity-roleplay/128/6708132_2.png",
+                "id": 17550174,
+                "name": "DravosCity-Roleplay",
+                "profile": "https://forum.cfx.re/u/DravosCity-Roleplay"
+            },
+            "banner": {
+                "connecting": "https://imgproxy.cfx.re/CIbTJhC9i3Qi9fdbG3dUv-V2QIgqRVRTBkfQYmJIJKg/f:webp/q:70/aHR0cHM6Ly9tZWRpYS5kaXNjb3JkYXBwLm5ldC9hdHRhY2htZW50cy8xMzU3MzMzMTkyODI2NDIxNDIwLzE0MTI5MjIxNzgxNTU4NDM2NzQvc3RhbmRhcmRfMS5naWY.webp",
+                "detail": "https://imgproxy.cfx.re/1m05-YEmZj8ZnP3WC3XlsjjmPbF6D0jlCNQS-h5f-04/f:webp/q:70/aHR0cHM6Ly9tZWRpYS5kaXNjb3JkYXBwLm5ldC9hdHRhY2htZW50cy8xMzU3MzMzMTkyODI2NDIxNDIwLzE0MTI5MjIwNDcxODAzMDg0OTEvc3RhbmRhcmRfMi5naWY_d2lkdGg9MTAzMiZoZWlnaHQ9NjA.webp"
+            },
+            "social": {
+                "tiktok": "",
+                "discord": "https://discord.gg/jhZbpYZuQh",
+                "youtube": "",
+                "instagram": "",
+                "public_feed": ""
+            },
+            "details": {
+                "locale": "id-ID",
+                "onesync": "true",
+                "package": {
+                    "code": "ag",
+                    "name": "Argentum"
+                },
+                "framework": "QBCore",
+                "poolsizes": "{\"CMoveObject\":75,\"FragmentStore\":8000,\"OcclusionInteriorInfo\":20,\"OcclusionPathNode\":5000,\"OcclusionPortalEntity\":750,\"OcclusionPortalInfo\":750,\"PortalInst\":225,\"ScaleformStore\":200,\"StaticBounds\":5000,\"TxdStore\":18000}",
+                "gamebuild": "3258",
+                "pure_level": {
+                    "type": "0",
+                    "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
+                },
+                "max_players": 64
+            },
+            "development": {
+                "connect_ip": "",
+                "connect_code": ""
+            },
+            "description": "Buat Ceritamu Disini",
+            "updated_at": "2026-12-01T10:35:18Z"
+        },
+        "coffeeshop": {
+            "ip": "https://play.warkopfreeroam.com/",
+            "code": "javo7a",
+            "name": "Coffee Shop 45",
+            "tags": "roleplay",
+            "icon": "https://frontend.cfx-services.net/api/servers/icon/javo7a/947293963.png",
+            "gates": [],
+            "owner": {
+                "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/fayvoidz/128/4581836_2.png",
+                "id": 17191377,
+                "name": "FayVoidz",
+                "profile": "https://forum.cfx.re/u/FayVoidz"
+            },
+            "banner": {
+                "connecting": "",
+                "detail": "https://cfx-server-metadata.cfx-services.net/images/f1675b4e-9e50-45af-946d-2335d38d86c4"
+            },
+            "social": {
+                "tiktok": "",
+                "discord": "discord.gg/tQJmx44VF",
+                "youtube": "",
+                "instagram": "",
+                "public_feed": ""
+            },
+            "details": {
+                "locale": "id-ID",
+                "onesync": "true",
+                "package": {
+                    "code": "ag",
+                    "name": "Argentum"
+                },
+                "framework": "Ox Core",
+                "poolsizes": "{\"AnimStore\":20480,\"AttachmentExtension\":430,\"Building\":500,\"CDoorSyncData\":20,\"CMoveObject\":600,\"CNetObjDoor\":20,\"CWeaponComponentInfo\":2048,\"EntityDescPool\":20480,\"FragmentStore\":30000,\"InteriorProxy\":450,\"LightEntity\":1000,\"MapDataLoadedNode\":1500,\"Object\":2000,\"ObjectIntelligence\":512,\"OcclusionInteriorInfo\":20,\"OcclusionPathNode\":5000,\"OcclusionPortalEntity\":750,\"OcclusionPortalInfo\":750,\"PortalInst\":225,\"ScaleformStore\":200,\"StaticBounds\":5000,\"TxdStore\":50000,\"fragInstGta\":2000,\"fwDynamicArchetypeComponent\":30000,\"netGameEvent\":400}",
+                "gamebuild": "2802",
+                "pure_level": {
+                    "type": "0",
+                    "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
+                },
+                "max_players": 64
+            },
+            "development": {
+                "connect_ip": "",
+                "connect_code": ""
+            },
+            "description": "We Wok De Tok",
+            "updated_at": "2026-12-01T10:35:28Z"
+        },
+        "pbrp": {
+            "ip": "31.58.143.16:30120",
+            "code": "kblaja",
+            "name": "PBRP",
+            "tags": "malaysia, brunei, singapore, indonesia",
+            "icon": "https://frontend.cfx-services.net/api/servers/icon/kblaja/-1716358736.png",
+            "gates": [],
+            "owner": {
+                "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/pbnetwork/128/5616232_2.png",
+                "id": 17295949,
+                "name": "pbnetwork",
+                "profile": "https://forum.cfx.re/u/pbnetwork"
+            },
+            "banner": {
+                "connecting": "https://i.postimg.cc/cCRWDGdt/P-O-R-T-B-A-E-K-2.png",
+                "detail": "https://cfx-server-metadata.cfx-services.net/images/55563b54-b31a-49ca-a04e-e565c4a5942a"
+            },
+            "social": {
+                "tiktok": "",
+                "discord": "https://discord.gg/portbaek",
+                "youtube": "",
+                "instagram": "",
+                "public_feed": "portbaek@mastodon.social"
+            },
+            "details": {
+                "locale": "en-MY",
+                "onesync": "true",
+                "package": {
+                    "code": "pt",
+                    "name": "Platinum"
+                },
+                "framework": "Standalone",
+                "poolsizes": "{\"AnimStore\":20480,\"TxdStore\":26000}",
+                "gamebuild": "3258",
+                "pure_level": {
+                    "type": "1",
+                    "description": "Only graphics mods are allowed; audio and other client modifications are blocked."
+                },
+                "max_players": 500
+            },
+            "development": {
+                "connect_ip": "",
+                "connect_code": ""
+            },
+            "description": "PORT BAEK ROLEPLAY",
+            "updated_at": "2026-12-01T10:35:38Z"
+        },
+        "crrp": {
+            "ip": "49.128.187.98:30120",
+            "code": "kr7k7d",
+            "name": "CR ROLEPLAY INDONESIA",
+            "tags": "roleplay, indonesia",
+            "icon": "https://frontend.cfx-services.net/api/servers/icon/kr7k7d/577531329.png",
+            "gates": [],
+            "owner": {
+                "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/cr_roleplay/128/6530882_2.png",
+                "id": 18668186,
+                "name": "cr_roleplay",
+                "profile": "https://forum.cfx.re/u/cr_roleplay"
+            },
+            "banner": {
+                "connecting": "https://ceritaroleplayku.id/cdn/banner.gif",
+                "detail": "https://cfx-server-metadata.cfx-services.net/images/dbfc4fbe-ee26-4ef7-9cfd-91118162cc5a"
+            },
+            "social": {
+                "tiktok": "",
+                "discord": "https://discord.gg/ceritaroleplayku",
+                "youtube": "",
+                "instagram": "",
+                "public_feed": ""
+            },
+            "details": {
+                "locale": "id-ID",
+                "onesync": "true",
+                "package": {
+                    "code": "pt",
+                    "name": "Platinum"
+                },
+                "framework": "Standalone",
+                "poolsizes": "{\"AnimStore\":20480,\"AttachmentExtension\":430,\"CMoveObject\":600,\"CWeaponComponentInfo\":2048,\"EntityDescPool\":20480,\"FragmentStore\":14000,\"InteriorProxy\":450,\"LightEntity\":1000,\"Object\":2000,\"ObjectIntelligence\":512,\"OcclusionInteriorInfo\":20,\"OcclusionPathNode\":5000,\"OcclusionPortalEntity\":750,\"OcclusionPortalInfo\":750,\"PortalInst\":225,\"ScaleformStore\":200,\"StaticBounds\":5000,\"TxdStore\":26000,\"fragInstGta\":2000,\"netGameEvent\":400}",
+                "gamebuild": "2612",
+                "pure_level": {
+                    "type": "0",
+                    "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
+                },
+                "max_players": 1000
+            },
+            "development": {
+                "connect_ip": "",
+                "connect_code": ""
+            },
+            "description": "Cerita Roleplayku - Your Roleplay Home with a New Experience 2.0",
+            "updated_at": "2026-12-01T10:35:44Z"
+        },
+        "bintangrp": {
+            "ip": "104.234.180.228:30120",
+            "code": "lq35k4",
+            "name": "BINTANG ROLEPLAY",
+            "tags": "roleplay, indonesia, esx",
+            "icon": "https://frontend.cfx-services.net/api/servers/icon/lq35k4/-522742688.png",
+            "gates": [],
+            "owner": {
+                "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/bintangroleplay/128/6746481_2.png",
+                "id": 17468899,
+                "name": "bintangroleplay",
+                "profile": "https://forum.cfx.re/u/bintangroleplay"
+            },
+            "banner": {
+                "connecting": "https://r2.fivemanage.com/ATYLy6hw5RLNA7qa1Aw2L/Banner-fivem-bintang.gif",
+                "detail": "https://cfx-server-metadata.cfx-services.net/images/b3aa6f58-3e28-4399-b737-2b67095c0588"
+            },
+            "social": {
+                "tiktok": "",
+                "discord": "https://discord.gg/KT59zdZm3W",
+                "youtube": "",
+                "instagram": "",
+                "public_feed": ""
+            },
+            "details": {
+                "locale": "id-ID",
+                "onesync": "true",
+                "package": {
+                    "code": "pt",
+                    "name": "Platinum"
+                },
+                "framework": "ESX Legacy",
+                "poolsizes": "{\"AnimStore\":10000,\"TxdStore\":26000}",
+                "gamebuild": "3258",
+                "pure_level": {
+                    "type": "0",
+                    "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
+                },
+                "max_players": 350
+            },
+            "development": {
+                "connect_ip": "",
+                "connect_code": ""
+            },
+            "description": "Jadilah Bintang Dalam Ceritamu",
+            "updated_at": "2026-12-01T10:35:50Z"
+        },
+        "lokalitymy": {
+            "ip": "151.243.226.75:30120",
+            "code": "pga5az5",
+            "name": "Lokality Malaysia",
+            "tags": "whitelist, cars, crime, economy, wars",
+            "icon": "https://frontend.cfx-services.net/api/servers/icon/pga5az5/1586838435.png",
+            "gates": [],
+            "owner": {
+                "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/lokality.my/128/4581010_2.png",
+                "id": 18893719,
+                "name": "lokality.my",
+                "profile": "https://forum.cfx.re/u/lokality.my"
+            },
+            "banner": {
+                "connecting": "https://r2.fivemanage.com/rP5jH4PlkTszsUsFyx4vV/bannerconnecting.gif",
+                "detail": "https://cfx-server-metadata.cfx-services.net/images/5ea525f5-f87a-4039-969f-9bbaf1bdcab2"
+            },
+            "social": {
+                "tiktok": "",
+                "discord": "https://discord.gg/lokalitymalaysia",
+                "youtube": "",
+                "instagram": "",
+                "public_feed": "lokality@mastodon.social"
+            },
+            "details": {
+                "locale": "en-MY",
+                "onesync": "true",
+                "package": {
+                    "code": "ag",
+                    "name": "Argentum"
+                },
+                "framework": "Qbox Project",
+                "poolsizes": "",
+                "gamebuild": "3258",
+                "pure_level": {
+                    "type": "0",
+                    "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
+                },
+                "max_players": 54
+            },
+            "development": {
+                "connect_ip": "",
+                "connect_code": ""
+            },
+            "description": "Phase 1 Lokality!",
+            "updated_at": "2026-12-01T10:36:02Z"
+        },
+        "memories": {
+            "ip": "49.128.187.106:30120",
+            "code": "pgajg55",
+            "name": "MEMORIES ROLEPLAY",
+            "tags": "roleplay, indonesia",
+            "icon": "https://frontend.cfx-services.net/api/servers/icon/pgajg55/940187064.png",
+            "gates": [],
+            "owner": {
+                "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/memoriesrp/128/6453706_2.png",
+                "id": 271823,
+                "name": "MemoriesRP",
+                "profile": "https://forum.cfx.re/u/MemoriesRP"
+            },
+            "banner": {
+                "connecting": "https://r2.fivemanage.com/AfIDUpQnjIRzz22V5epcL/banner_connecting_memories.gif",
+                "detail": "https://cfx-server-metadata.cfx-services.net/images/8955530d-02c7-45fa-98a3-b6dd204980d6"
+            },
+            "social": {
+                "tiktok": "",
+                "discord": "https://discord.gg/6TYcupHbfr",
+                "youtube": "",
+                "instagram": "",
+                "public_feed": ""
+            },
+            "details": {
+                "locale": "id-ID",
+                "onesync": "true",
+                "package": {
+                    "code": "pt",
+                    "name": "Platinum"
+                },
+                "framework": "QBCore",
+                "poolsizes": "{\"AnimStore\":20480,\"FragmentStore\":14000,\"OcclusionPathNode\":5000,\"OcclusionPortalInfo\":750,\"ScaleformStore\":200,\"StaticBounds\":5000,\"TxdStore\":26000}",
+                "gamebuild": "2944",
+                "pure_level": {
+                    "type": "0",
+                    "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
+                },
+                "max_players": 1000
+            },
+            "development": {
+                "connect_ip": "",
+                "connect_code": ""
+            },
+            "description": "KOTA INI TAK SAMA TANPAMU",
+            "updated_at": "2026-12-01T10:36:07Z"
+        },
+        "kotakita": {
+            "ip": "49.128.187.90:30120",
+            "code": "r35px8",
+            "name": "KOTAKITA ROLEPLAY INDONESIA",
+            "tags": "roleplay, rp, indonesia, indo, malaysia, malay",
+            "icon": "https://frontend.cfx-services.net/api/servers/icon/r35px8/1396819953.png",
+            "gates": [],
+            "owner": {
+                "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/kotakitarp/128/1755492_2.png",
+                "id": 1777855,
+                "name": "KOTAKITARP",
+                "profile": "https://forum.cfx.re/u/KOTAKITARP"
+            },
+            "banner": {
+                "connecting": "https://cdn-img.kotakitarp.id/serverlist/connecting.gif",
+                "detail": "https://cfx-server-metadata.cfx-services.net/images/96e07f56-00b8-4e68-b22e-78f9a8558574"
+            },
+            "social": {
+                "tiktok": "",
+                "discord": "http://discord.gg/kotakita",
+                "youtube": "",
+                "instagram": "",
+                "public_feed": ""
+            },
+            "details": {
+                "locale": "id-ID",
+                "onesync": "true",
+                "package": {
+                    "code": "pt",
+                    "name": "Platinum"
+                },
+                "framework": "Standalone",
+                "poolsizes": "{\"AnimStore\":20480,\"AttachmentExtension\":430,\"CMoveObject\":600,\"CWeaponComponentInfo\":2048,\"EntityDescPool\":20480,\"FragmentStore\":14000,\"InteriorProxy\":450,\"LightEntity\":1000,\"Object\":2000,\"OcclusionInteriorInfo\":20,\"OcclusionPathNode\":5000,\"OcclusionPortalEntity\":750,\"OcclusionPortalInfo\":750,\"PortalInst\":225,\"ScaleformStore\":200,\"StaticBounds\":5000,\"TxdStore\":50000,\"fragInstGta\":2000,\"netGameEvent\":400}",
+                "gamebuild": "3258",
+                "pure_level": {
+                    "type": "0",
+                    "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
+                },
+                "max_players": 2048
+            },
+            "development": {
+                "connect_ip": "",
+                "connect_code": ""
+            },
+            "description": "#5TILLKOTAKITA",
+            "updated_at": "2026-12-01T10:36:20Z"
+        },
+        "executive": {
+            "ip": "49.128.187.50:30120",
+            "code": "roek67",
+            "name": "EXECUTIVE",
+            "tags": "roleplay, indonesia, indo, executive, executiverp",
+            "icon": "https://frontend.cfx-services.net/api/servers/icon/roek67/1203606197.png",
+            "gates": [],
+            "owner": {
+                "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/executiverp/128/5335010_2.png",
+                "id": 16764319,
+                "name": "ExecutiveRP",
+                "profile": "https://forum.cfx.re/u/ExecutiveRP"
+            },
+            "banner": {
+                "connecting": "https://img.tutustk.dev/exe/exe_banner_connecting.gif",
+                "detail": "https://cfx-server-metadata.cfx-services.net/images/36d274db-3d4c-45cb-bd2f-a5641677a6d1"
+            },
+            "social": {
+                "tiktok": "",
+                "discord": "",
+                "youtube": "",
+                "instagram": "",
+                "public_feed": ""
+            },
+            "details": {
+                "locale": "id-ID",
+                "onesync": "true",
+                "package": {
+                    "code": "pt",
+                    "name": "Platinum"
+                },
+                "framework": "Standalone",
+                "poolsizes": "{\"AnimStore\":20480,\"AttachmentExtension\":430,\"Building\":500,\"CDoorSyncData\":20,\"CMoveObject\":600,\"CNetObjDoor\":20,\"CWeaponComponentInfo\":2048,\"EntityDescPool\":20480,\"FragmentStore\":30000,\"InteriorProxy\":450,\"LightEntity\":1000,\"MapDataLoadedNode\":1500,\"Object\":2000,\"ObjectIntelligence\":512,\"OcclusionInteriorInfo\":20,\"OcclusionPathNode\":5000,\"OcclusionPortalEntity\":750,\"OcclusionPortalInfo\":750,\"PortalInst\":225,\"ScaleformStore\":200,\"StaticBounds\":5000,\"TxdStore\":50000,\"fragInstGta\":2000,\"fwDynamicArchetypeComponent\":30000,\"netGameEvent\":400}",
+                "gamebuild": "3095",
+                "pure_level": {
+                    "type": "0",
+                    "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
+                },
+                "max_players": 1024
+            },
+            "development": {
+                "connect_ip": "",
+                "connect_code": ""
+            },
+            "description": "Project Reborn",
+            "updated_at": "2026-12-01T10:36:27Z"
+        },
+        "kerta969a": {
+            "ip": "151.243.226.141:30120",
+            "code": "vq3m54e",
+            "name": "KERTA969A",
+            "tags": "esports, tdm, ffa, arena, pvp, indonesia, custom",
+            "icon": "https://frontend.cfx-services.net/api/servers/icon/vq3m54e/-2134970416.png",
+            "gates": [],
+            "owner": {
+                "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/morriss969/128/6301339_2.png",
+                "id": 14433652,
+                "name": "Morriss969",
+                "profile": "https://forum.cfx.re/u/Morriss969"
+            },
+            "banner": {
+                "connecting": "",
+                "detail": ""
+            },
+            "social": {
+                "tiktok": "",
+                "discord": "",
+                "youtube": "",
+                "instagram": "",
+                "public_feed": ""
+            },
+            "details": {
+                "locale": "id-ID",
+                "onesync": "true",
+                "package": {
+                    "code": "pt",
+                    "name": "Platinum"
+                },
+                "framework": "Ox Core",
+                "poolsizes": "",
+                "gamebuild": "3095",
+                "pure_level": {
+                    "type": "0",
+                    "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
+                },
+                "max_players": 969
+            },
+            "development": {
+                "connect_ip": "",
+                "connect_code": ""
+            },
+            "description": "ARENA INDONESIA",
+            "updated_at": "2026-12-01T10:36:40Z"
+        },
+        "v3pvp": {
+            "ip": "185.29.166.14:30120",
+            "code": "y84779",
+            "name": "V3 PVP #1 » 5v5 RANKED HOPOUTS",
+            "tags": "pvp, rz, ranked, 5v5, id",
+            "icon": "https://frontend.cfx-services.net/api/servers/icon/y84779/0.png",
+            "gates": [],
+            "owner": {
+                "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/v3sc/128/6727265_2.png",
+                "id": 1288091,
+                "name": "v3sc",
+                "profile": "https://forum.cfx.re/u/v3sc"
+            },
+            "banner": {
+                "connecting": "",
+                "detail": "https://cfx-server-metadata.cfx-services.net/images/4e44587d-95d1-4747-9a7b-47dd585527e8"
+            },
+            "social": {
+                "tiktok": "",
+                "discord": "",
+                "youtube": "",
+                "instagram": "",
+                "public_feed": "v3sc@social.v3pvp.com"
+            },
+            "details": {
+                "locale": "en-US",
+                "onesync": "true",
+                "package": {
+                    "code": "pt",
+                    "name": "Platinum"
+                },
+                "framework": "Standalone",
+                "poolsizes": "",
+                "gamebuild": "3095",
+                "pure_level": {
+                    "type": "0",
+                    "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
+                },
+                "max_players": 2048
+            },
+            "development": {
+                "connect_ip": "",
+                "connect_code": ""
+            },
+            "description": "Ranked 5v5 Hopouts & PvP Minigames | English • French • Indonesian • Spanish • Chinese • Arabic • German +12 More | Non-Roleplay | V3PVP",
+            "updated_at": "2026-12-01T10:36:49Z"
+        },
+        "hope": {
+            "ip": "https://private-placeholder.cfx.re/",
+            "code": "ymzj4j",
+            "name": "HOPE INDONESIA",
+            "tags": "dev, roleplay, rp",
+            "icon": "https://frontend.cfx-services.net/api/servers/icon/ymzj4j/0.png",
+            "gates": [
+                {
+                    "endpoint": "main.hopeindonesia.my.id",
+                    "label": "Utama"
+                },
+                {
+                    "endpoint": "global.hopeindonesia.my.id",
+                    "label": "Global"
+                },
+                {
+                    "endpoint": "global2.hopeindonesia.my.id",
+                    "label": "Global II"
+                },
+                {
+                    "endpoint": "indi.hopeindonesia.my.id",
+                    "label": "Indihome"
+                }
+            ],
+            "owner": {
+                "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/harapanindonesia/128/4583907_2.png",
+                "id": 17429639,
+                "name": "harapanindonesia",
+                "profile": "https://forum.cfx.re/u/harapanindonesia"
+            },
+            "banner": {
+                "connecting": "",
+                "detail": ""
+            },
+            "social": {
+                "tiktok": "",
+                "discord": "https://discord.gg/hopeindonesia",
+                "youtube": "",
+                "instagram": "",
+                "public_feed": ""
+            },
+            "details": {
+                "locale": "en-ID",
+                "onesync": "true",
+                "package": {
+                    "code": "pt",
+                    "name": "Platinum"
+                },
+                "framework": "Qbox Project",
+                "poolsizes": "{\"AnimStore\":20480,\"Building\":500,\"CMoveObject\":75,\"FragmentStore\":14000,\"MapDataLoadedNode\":500,\"OcclusionInteriorInfo\":20,\"OcclusionPathNode\":5000,\"OcclusionPortalEntity\":750,\"OcclusionPortalInfo\":750,\"PortalInst\":225,\"ScaleformStore\":200,\"StaticBounds\":5000,\"TxdStore\":26000}",
+                "gamebuild": "3258",
+                "pure_level": {
+                    "type": "0",
+                    "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
+                },
+                "max_players": 1000
+            },
+            "development": {
+                "connect_ip": "",
+                "connect_code": ""
+            },
+            "description": "Harapan untuk Indonesia",
+            "updated_at": "2026-12-01T10:37:02Z"
+        },
+        "ophelia": {
+            "ip": "104.234.180.241:30120",
+            "code": "zjjmbx5",
+            "name": "OPHELIA ROLEPLAY",
+            "tags": "ORP, OPHELIA, Serious n Fun RP, qbx",
+            "icon": "https://frontend.cfx-services.net/api/servers/icon/zjjmbx5/-2117100860.png",
+            "gates": [],
+            "owner": {
+                "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/opheliaroleplay/128/6905019_2.png",
+                "id": 6027582,
+                "name": "OPHELIAROLEPLAY",
+                "profile": "https://forum.cfx.re/u/OPHELIAROLEPLAY"
+            },
+            "banner": {
+                "connecting": "https://r2.fivemanage.com/x30Ad6781HY02tG4lFTvA/84zkhic.gif",
+                "detail": "https://cfx-server-metadata.cfx-services.net/images/805ae058-8dd6-47f8-94db-e5faf37ad80c"
+            },
+            "social": {
+                "tiktok": "",
+                "discord": "https://discord.gg/opheliarp",
+                "youtube": "",
+                "instagram": "",
+                "public_feed": "opheliaroleplay@fivem.social"
+            },
+            "details": {
+                "locale": "id-ID",
+                "onesync": "true",
+                "package": {
+                    "code": "pt",
+                    "name": "Platinum"
+                },
+                "framework": "Qbox Project",
+                "poolsizes": "{\"AnimStore\":20480,\"Building\":500,\"TxdStore\":26000}",
+                "gamebuild": "3095",
+                "pure_level": {
+                    "type": "0",
+                    "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
+                },
+                "max_players": 2048
+            },
+            "development": {
+                "connect_ip": "",
+                "connect_code": ""
+            },
+            "description": "A new story begins in Ophelia Roleplay. Your story starts here.",
+            "updated_at": "2026-12-01T10:37:07Z"
+        },
+        "imerp": {
+            "ip": "210.247.249.178:30120",
+            "code": "zrvmg4",
+            "name": "iMe RP",
+            "tags": "ime, rp, roleplay",
+            "icon": "https://frontend.cfx-services.net/api/servers/icon/zrvmg4/-796123261.png",
+            "gates": [
+                {
+                    "endpoint": "main.imeroleplay.com",
+                    "label": "Main Gate"
+                },
+                {
+                    "endpoint": "inter.imeroleplay.com",
+                    "label": "International Gate"
+                }
+            ],
+            "owner": {
+                "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/legacyindonesia/128/3605660_2.png",
+                "id": 11942132,
+                "name": "LegacyIndonesia",
+                "profile": "https://forum.cfx.re/u/LegacyIndonesia"
+            },
+            "banner": {
+                "connecting": "https://r2.fivemanage.com/3OwGU5Pi8eHUKktx99jNa/imebanner.gif",
+                "detail": "https://r2.fivemanage.com/3OwGU5Pi8eHUKktx99jNa/imebanner.gif"
+            },
+            "social": {
+                "tiktok": "",
+                "discord": "https://discord.gg/USUpSJhZWw",
+                "youtube": "",
+                "instagram": "",
+                "public_feed": ""
+            },
+            "details": {
+                "locale": "id-ID",
+                "onesync": "true",
+                "package": {
+                    "code": "pt",
+                    "name": "Platinum"
+                },
+                "framework": "Qbox Project",
+                "poolsizes": "{\"AnimStore\":20480,\"AttachmentExtension\":430,\"Building\":500,\"CDoorSyncData\":20,\"CMoveObject\":600,\"CNetObjDoor\":20,\"CWeaponComponentInfo\":2048,\"EntityDescPool\":20480,\"FragmentStore\":30000,\"InteriorProxy\":450,\"LightEntity\":1000,\"Object\":2000,\"ObjectIntelligence\":512,\"OcclusionInteriorInfo\":20,\"OcclusionPathNode\":5000,\"OcclusionPortalEntity\":750,\"OcclusionPortalInfo\":750,\"PortalInst\":225,\"ScaleformStore\":200,\"TxdStore\":50000,\"fragInstGta\":2000,\"fwDynamicArchetypeComponent\":30000,\"netGameEvent\":400}",
+                "gamebuild": "2612",
+                "pure_level": {
+                    "type": "0",
+                    "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
+                },
+                "max_players": 2048
+            },
+            "development": {
+                "connect_ip": "",
+                "connect_code": ""
+            },
+            "description": "iMe Roleplay",
+            "updated_at": "2026-12-01T10:37:11Z"
         }
     }
 }
