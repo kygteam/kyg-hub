@@ -638,16 +638,15 @@
   "g6brx9": {
     "banner": {
       "connecting": "",
-      "detail": ""
+      "detail": "https://cfx-server-metadata.cfx-services.net/images/caa05b6c-5715-4adf-9ce9-e162224c7796"
     },
     "code": "g6brx9",
     "description": "New Story",
     "discord": "",
     "framework": "Qbox Project",
-    "gamebuild": "2802",
-    "icon": "https://frontend.cfx-services.net/api/servers/icon/g6brx9/-517661413.png",
-    "id": "g6brx9",
-    "ip": "103.42.116.58:30120",
+    "gamebuild": "2944",
+    "icon": "https://frontend.cfx-services.net/api/servers/icon/g6brx9/0.png",
+    "ip": "38.46.204.180:30120",
     "locale": "id-ID",
     "max_players": 128,
     "name": "Solaris Roleplay",
@@ -663,7 +662,7 @@
     "proxy": [],
     "public_feed": "",
     "pure_level": "0",
-    "scraped_at": "2026-10-14T12:21:07Z"
+    "scraped_at": "2026-12-01T04:56:06Z"
   },
   "j44y59k": {
     "banner": {
