@@ -1,0 +1,23 @@
+{
+    "apps": {
+        "kyofive_tools_v2": {
+            "metadata": {
+                "display_name": "KyoFive Tools",
+                "status": "Stable / Active",
+                "tech_stack": "Svelte + Tauri (Rust)",
+                "developer_team": "Kyogo Development Team"
+            },
+            "latest_release": {
+                "version": "0.1.5",
+                "pub_date": "2026-05-22T14:03:19Z",
+                "notes": "feat about app",
+                "is_critical_update": false
+            },
+            "distribution": {
+                "discord_channel_id": "1531219190504099891",
+                "discord_message_id": "1531222677157838899",
+                "download_url": "https://discord.com/channels/1356249888802734132/1507068457676439622/1514630788509990974"
+            }
+        }
+    }
+}
