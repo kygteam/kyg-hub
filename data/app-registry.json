@@ -1,23 +1,40 @@
 {
+    "schema_version": 1,
     "apps": {
         "kyofive_tools_v2": {
             "metadata": {
                 "display_name": "KyoFive Tools",
-                "status": "Stable / Active",
+                "status": "active",
                 "tech_stack": "Svelte + Tauri (Rust)",
                 "developer_team": "Kyogo Development Team"
             },
             "latest_release": {
-                "version": "0.1.5",
-                "pub_date": "2026-05-22T14:03:19Z",
-                "notes": "feat about app",
-                "is_critical_update": false
+                "version": "1.0.0",
+                "pub_date": "2026-12-02T10:02:35Z",
+                "notes": "KyoFive v1.0.0 marks the first full release, evolving KyoFive from a lightweight launcher into an all-in-one FiveM companion utility. This major update introduces a new System Overview dashboard, endpoint route and DNS benchmarking (Connection Check), external Graphics and Client Config (fivem.cfg) editors with automatic backups, a FiveM Repair tool, and custom per-server Player Name overrides. Alongside these additions, the server list and overall experience have been revamped with favorites, an isolated Dev Server mode, searchable server resources, hide-to-tray support, localization across 5 languages, and smoother background file processing.",
+                "is_critical_update": true,
+                "min_supported_version": "1.0.0"
             },
             "distribution": {
-                "discord_channel_id": "1531219190504099891",
-                "discord_message_id": "1531222677157838899",
-                "download_url": "https://discord.com/channels/1356249888802734132/1507068457676439622/1514630788509990974"
-            }
+                "discord_channel_id": "1440818602625335386",
+                "discord_message_id": "1577363488819384351",
+                "download_url": "https://discord.com/channels/1356249888802734132/1507068457676439622/1577363488819384351"
+            },
+            "releases": [
+                {
+                    "version": "1.0.0",
+                    "pub_date": "2026-12-02T10:02:35Z",
+                    "notes": "KyoFive v1.0.0 marks the first full release, evolving KyoFive from a lightweight launcher into an all-in-one FiveM companion utility. This major update introduces a new System Overview dashboard, endpoint route and DNS benchmarking (Connection Check), external Graphics and Client Config (fivem.cfg) editors with automatic backups, a FiveM Repair tool, and custom per-server Player Name overrides. Alongside these additions, the server list and overall experience have been revamped with favorites, an isolated Dev Server mode, searchable server resources, hide-to-tray support, localization across 5 languages, and smoother background file processing.",
+                    "is_critical_update": true,
+                    "min_supported_version": "1.0.0"
+                },
+                {
+                    "version": "0.1.5",
+                    "pub_date": "2026-05-22T14:03:19Z",
+                    "notes": "feat about app",
+                    "is_critical_update": false
+                }
+            ]
         }
     }
 }
