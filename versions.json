@@ -1,7 +1,7 @@
 {
   "kyofive_tools_v2": {
     "notes": "• Update check: see new versions and what's new, and download them on Discord\n• System tray: close or minimize to tray, and join a favorite server from the tray menu\n• Resizable window that remembers its size and position, plus a collapsible sidebar\n• Storage Cleaner rebuilt: FiveM, RedM and Windows sections with 16 items to clean\n• DNS Manager rebuilt: a real speed test suggests the fastest DNS for you, plus your own DNS and IPv6 support\n• Switching DNS asks for administrator permission only once and checks that it worked\n• Fixed: \"Back to automatic\" in DNS Manager",
-    "pub_date": "2026-12-02T11:57:00Z",
+    "pub_date": "2026-12-02T11:57:59Z",
     "version": "1.1.0"
   },
   "kyogo_desk": {
