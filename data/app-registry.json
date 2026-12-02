@@ -35,6 +35,60 @@
                     "is_critical_update": false
                 }
             ]
+        },
+        "kyogo_desk": {
+            "metadata": {
+                "display_name": "Kyogo Desk",
+                "status": "active",
+                "tech_stack": "",
+                "developer_team": "Kyogo Development Team"
+            },
+            "latest_release": {
+                "version": "0.1.1",
+                "pub_date": "2026-05-24T02:20:30Z",
+                "notes": "Implement disk cleanup functionality with scanning and purging capabilities + Add additional buttons for Discord activity and improve input field accessibility",
+                "is_critical_update": false
+            },
+            "releases": [
+                {
+                    "version": "0.1.1",
+                    "pub_date": "2026-05-24T02:20:30Z",
+                    "notes": "Implement disk cleanup functionality with scanning and purging capabilities + Add additional buttons for Discord activity and improve input field accessibility",
+                    "is_critical_update": false
+                }
+            ],
+            "distribution": {
+                "discord_channel_id": "",
+                "discord_message_id": "",
+                "download_url": ""
+            }
+        },
+        "kyogo_dock": {
+            "metadata": {
+                "display_name": "Kyogo Dock",
+                "status": "active",
+                "tech_stack": "",
+                "developer_team": "Kyogo Development Team"
+            },
+            "latest_release": {
+                "version": "0.1.2",
+                "pub_date": "2026-05-23T16:12:58Z",
+                "notes": "update versioning and enhance version response structures for Apache, PHP, MySQL, and FXServer",
+                "is_critical_update": false
+            },
+            "releases": [
+                {
+                    "version": "0.1.2",
+                    "pub_date": "2026-05-23T16:12:58Z",
+                    "notes": "update versioning and enhance version response structures for Apache, PHP, MySQL, and FXServer",
+                    "is_critical_update": false
+                }
+            ],
+            "distribution": {
+                "discord_channel_id": "",
+                "discord_message_id": "",
+                "download_url": ""
+            }
         }
     }
 }
