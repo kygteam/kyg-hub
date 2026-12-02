@@ -2,11 +2,11 @@
     "redm": {},
     "fivem": {
         "aserp": {
-            "ip": "https://play.asestaterp.com/",
+            "ip": "38.46.204.122:30120",
             "code": "3ygjl5y",
             "name": "ASE STATE ROLEPLAY",
             "tags": "#ANAKNYONYABOSS, #ASESTATEROLEPLAY, #ASESTATERP, roleplay, indonesia, indo",
-            "icon": "https://frontend.cfx-services.net/api/servers/icon/3ygjl5y/-1780357544.png",
+            "icon": "https://cfx-server-metadata.cfx-services.net/images/ccd306d9-0416-4345-9ac2-c634fa9ff04d",
             "gates": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/asestate/128/6465473_2.png",
@@ -20,10 +20,10 @@
             },
             "social": {
                 "tiktok": "https://www.tiktok.com/@asestate.roleplay",
-                "discord": "https://discord.gg/aserp",
+                "discord": "https://discord.gg/asestaterp",
                 "youtube": "https://www.youtube.com/@ASESTATERP",
                 "instagram": "https://www.instagram.com/asestaterp/",
-                "public_feed": "asestaterp@mastodon.social"
+                "public_feed": "asestaterp@fivem.social"
             },
             "details": {
                 "locale": "id-ID",
@@ -39,21 +39,21 @@
                     "type": "0",
                     "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
                 },
-                "max_players": 2000
+                "max_players": 1024
             },
             "development": {
                 "connect_ip": "",
                 "connect_code": ""
             },
-            "description": "City with Realistic Roleplay. Three Culture One State. POWERED BY ASE GROUP COMPANY",
-            "updated_at": "2026-07-24T13:24:39Z"
+            "description": "POWERED BY ASE GROUP COMPANY, City with Realistic Roleplay.",
+            "updated_at": "2026-12-02T09:22:49Z"
         },
         "indopride": {
             "ip": "https://kota.indopride.id:30120/",
             "code": "237yxy",
             "name": "#INDOPRIDE ROLEPLAY INDONESIA",
             "tags": "idp, indopride, indonesia, roleplay",
-            "icon": "https://frontend.cfx-services.net/api/servers/icon/237yxy/-824144304.png",
+            "icon": "https://cfx-server-metadata.cfx-services.net/images/dc859e41-b04c-4b77-9629-d4f263b99b98",
             "gates": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/indopride/128/3052940_2.png",
@@ -93,14 +93,14 @@
                 "connect_code": ""
             },
             "description": "Respect & Good Attitude",
-            "updated_at": "2026-12-01T10:33:09Z"
+            "updated_at": "2026-12-02T09:22:34Z"
         },
         "retorika": {
             "ip": "31.58.143.69:30110",
             "code": "4ggj87q",
             "name": "RETORIKA ROLEPLAY INDONESIA",
             "tags": "retorika, indonesia, roleplay",
-            "icon": "https://frontend.cfx-services.net/api/servers/icon/4ggj87q/567916994.png",
+            "icon": "https://cfx-server-metadata.cfx-services.net/images/b2da8869-1136-4a4a-925a-ad4ed3ba9fcd",
             "gates": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/retorika/128/5380494_2.png",
@@ -114,7 +114,7 @@
             },
             "social": {
                 "tiktok": "",
-                "discord": "",
+                "discord": "https://discord.gg/retorika",
                 "youtube": "",
                 "instagram": "",
                 "public_feed": ""
@@ -140,14 +140,14 @@
                 "connect_code": ""
             },
             "description": "Brand New Day",
-            "updated_at": "2026-12-01T10:33:23Z"
+            "updated_at": "2026-12-02T09:24:48Z"
         },
         "satumimpi": {
             "ip": "49.128.187.46:30120",
             "code": "6gk4e4",
             "name": "Satu Mimpi Roleplay",
             "tags": "roleplay, satumimpi, indonesia, indo, SM, Satu Mimpi",
-            "icon": "https://frontend.cfx-services.net/api/servers/icon/6gk4e4/-2016215473.png",
+            "icon": "https://cfx-server-metadata.cfx-services.net/images/c34b6ec6-ceab-449d-ba12-53185753585c",
             "gates": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/satumimpi/128/4588832_2.png",
@@ -160,10 +160,10 @@
                 "detail": "https://cfx-server-metadata.cfx-services.net/images/d5f16734-932c-4589-985d-0a34eb4c4369"
             },
             "social": {
-                "tiktok": "",
+                "tiktok": "http://tiktok.com/@satumimpiroleplay",
                 "discord": "https://discord.gg/satumimpi",
-                "youtube": "",
-                "instagram": "",
+                "youtube": "https://www.youtube.com/@SatuMimpiRoleplay",
+                "instagram": "https://www.instagram.com/satumimpi.roleplay/",
                 "public_feed": "axxonz@mastodon.social"
             },
             "details": {
@@ -187,14 +187,14 @@
                 "connect_code": ""
             },
             "description": "Dream Big Live Twice",
-            "updated_at": "2026-12-01T10:33:34Z"
+            "updated_at": "2026-12-02T09:24:55Z"
         },
         "jing": {
             "ip": "204.10.193.102:30121",
             "code": "6gqrq4",
             "name": "JING",
             "tags": "pvp, indonesia, esx",
-            "icon": "https://frontend.cfx-services.net/api/servers/icon/6gqrq4/1064580742.png",
+            "icon": "https://cfx-server-metadata.cfx-services.net/images/6de8e66e-fb75-446a-9c12-2ae5c81f3fc2",
             "gates": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/jingarena77/128/4968302_2.png",
@@ -234,14 +234,14 @@
                 "connect_code": ""
             },
             "description": "MEDAN TEMPUR VERSI ARENA",
-            "updated_at": "2026-12-01T10:33:38Z"
+            "updated_at": "2026-12-02T09:23:56Z"
         },
         "echodistrict": {
             "ip": "104.234.180.154:30120",
             "code": "7qkjvr",
             "name": "Echo District",
             "tags": "district gang & crew",
-            "icon": "https://frontend.cfx-services.net/api/servers/icon/7qkjvr/-894235968.png",
+            "icon": "https://cfx-server-metadata.cfx-services.net/images/0a21ec43-ce26-415e-a33c-56e99cfd2720",
             "gates": [
                 {
                     "endpoint": "game.edrp.cc",
@@ -260,7 +260,7 @@
             },
             "social": {
                 "tiktok": "",
-                "discord": "",
+                "discord": "https://discord.gg/echodistrict",
                 "youtube": "",
                 "instagram": "",
                 "public_feed": ""
@@ -286,14 +286,14 @@
                 "connect_code": ""
             },
             "description": "Let It Echo",
-            "updated_at": "2026-12-01T10:33:48Z"
+            "updated_at": "2026-12-02T09:23:24Z"
         },
         "abrp": {
             "ip": "31.58.143.4:30120",
             "code": "7y66bb",
             "name": "ABRP",
             "tags": "Roleplay, Malaysia, Brunei, Singapore, Indonesia, Real Economy",
-            "icon": "https://frontend.cfx-services.net/api/servers/icon/7y66bb/-248060622.png",
+            "icon": "https://cfx-server-metadata.cfx-services.net/images/76d83166-132e-475f-885f-ab838630d364",
             "gates": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/abrpteam/128/3997135_2.png",
@@ -333,14 +333,14 @@
                 "connect_code": ""
             },
             "description": "ADIKBERADIK RP",
-            "updated_at": "2026-12-01T10:33:54Z"
+            "updated_at": "2026-12-02T09:22:40Z"
         },
         "nteam": {
             "ip": "40.160.136.11:30120",
             "code": "87k87b",
             "name": "NTeam Development Showcase",
             "tags": "default, deployer",
-            "icon": "https://frontend.cfx-services.net/api/servers/icon/87k87b/500511957.png",
+            "icon": "https://cfx-server-metadata.cfx-services.net/images/036201d4-da2f-45b3-9c3e-8199a1a565c7",
             "gates": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/nteamdevelopment/128/3619496_2.png",
@@ -380,14 +380,14 @@
                 "connect_code": ""
             },
             "description": "nteamdev.tebex.io - NTeam Development is a platform offering resources for the FiveM community, including maps, scripts, and other game assets.",
-            "updated_at": "2026-12-01T10:34:00Z"
+            "updated_at": "2026-12-02T09:24:24Z"
         },
         "jawara": {
             "ip": "104.234.180.152:1007",
             "code": "8ee7bdm",
             "name": "JAWARA ROLEPLAY",
             "tags": "roleplay, indonesia",
-            "icon": "https://frontend.cfx-services.net/api/servers/icon/8ee7bdm/-2093523011.png",
+            "icon": "https://cfx-server-metadata.cfx-services.net/images/91318e5e-f804-4455-9ae3-c61056071272",
             "gates": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/avenlo/128/6779267_2.png",
@@ -401,7 +401,7 @@
             },
             "social": {
                 "tiktok": "",
-                "discord": "",
+                "discord": "https://discord.gg/jawararp",
                 "youtube": "",
                 "instagram": "",
                 "public_feed": ""
@@ -427,14 +427,14 @@
                 "connect_code": ""
             },
             "description": "Jawara ID",
-            "updated_at": "2026-12-01T10:34:06Z"
+            "updated_at": "2026-12-02T09:23:50Z"
         },
         "duniakita": {
             "ip": "https://alternate.duniakitarp.id/",
             "code": "a44zzxe",
             "name": "DUNIA KITA",
             "tags": "INDONESIA, ROLEPLAY, RP, DKRP, DUNIAKITAROLEPLAY",
-            "icon": "https://frontend.cfx-services.net/api/servers/icon/a44zzxe/0.png",
+            "icon": "https://cfx-server-metadata.cfx-services.net/images/c6505236-2175-4b90-870a-7e42111467dd",
             "gates": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/duniakita/128/6995956_2.png",
@@ -447,10 +447,10 @@
                 "detail": "https://cfx-server-metadata.cfx-services.net/images/f372bdde-c460-4f20-a924-cebf78711015"
             },
             "social": {
-                "tiktok": "",
-                "discord": "",
+                "tiktok": "tiktok.com/@duniakitarp",
+                "discord": "https://discord.com/invite/duniakitarp",
                 "youtube": "",
-                "instagram": "",
+                "instagram": "instagram.com/duniakitaroleplay",
                 "public_feed": "duniakitarp@fivem.social"
             },
             "details": {
@@ -474,14 +474,14 @@
                 "connect_code": ""
             },
             "description": "KITA BUKAN CUMA MAIN, KITA BIKIN CERITA.",
-            "updated_at": "2026-12-01T10:34:10Z"
+            "updated_at": "2026-12-02T09:23:20Z"
         },
         "bedaalam": {
             "ip": "151.243.226.107:30120",
             "code": "amavek",
             "name": "BEDA ALAM",
             "tags": "indonesia, roleplay, rp",
-            "icon": "https://frontend.cfx-services.net/api/servers/icon/amavek/-1359723291.png",
+            "icon": "https://cfx-server-metadata.cfx-services.net/images/2999cfc6-c607-4b18-a7df-1372a210b47e",
             "gates": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/adsdas05/128/6280593_2.png",
@@ -521,14 +521,14 @@
                 "connect_code": ""
             },
             "description": "IC serius OOC misterius",
-            "updated_at": "2026-12-01T10:34:15Z"
+            "updated_at": "2026-12-02T09:22:57Z"
         },
         "7glory": {
             "ip": "103.93.130.149:30120",
             "code": "bjyd8b",
             "name": "Seven Glory Roleplay",
             "tags": "indonesia, roleplay",
-            "icon": "https://frontend.cfx-services.net/api/servers/icon/bjyd8b/155633711.png",
+            "icon": "https://cfx-server-metadata.cfx-services.net/images/01944f1b-5b79-45b9-8968-068ed943ce7c",
             "gates": [
                 {
                     "endpoint": "vii-main.seekertech.xyz",
@@ -562,10 +562,10 @@
                 "detail": ""
             },
             "social": {
-                "tiktok": "",
-                "discord": "",
+                "tiktok": "https://www.tiktok.com/@7gloryroleplay",
+                "discord": "https://discord.gg/7glory-roleplay",
                 "youtube": "",
-                "instagram": "",
+                "instagram": "https://www.instagram.com/7gloryroleplay/",
                 "public_feed": ""
             },
             "details": {
@@ -589,14 +589,14 @@
                 "connect_code": ""
             },
             "description": "Tempat Dimana Imajinasi Jadi Nyata.",
-            "updated_at": "2026-12-01T10:34:26Z"
+            "updated_at": "2026-12-02T09:24:59Z"
         },
         "kerispvp": {
             "ip": "31.58.143.92:30120",
             "code": "e66mr7a",
             "name": "KERIS PVP SEASON 3",
             "tags": "qbx, pvp, melee, airdrop, freeroam",
-            "icon": "https://frontend.cfx-services.net/api/servers/icon/e66mr7a/0.png",
+            "icon": "https://cfx-server-metadata.cfx-services.net/images/47d816bb-912d-4a84-b7da-461c943fceab",
             "gates": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/kerispvpx/128/6868747_2.png",
@@ -610,7 +610,7 @@
             },
             "social": {
                 "tiktok": "",
-                "discord": "",
+                "discord": "https://discord.gg/KERISPVP",
                 "youtube": "",
                 "instagram": "",
                 "public_feed": ""
@@ -636,14 +636,14 @@
                 "connect_code": ""
             },
             "description": "PVP, MELEE TRAINING, TDM, ZOMBIE, GANG FIGHT",
-            "updated_at": "2026-12-01T10:34:33Z"
+            "updated_at": "2026-12-02T09:24:06Z"
         },
         "jogjagamers": {
             "ip": "104.234.180.158:30120",
             "code": "e66oj6p",
             "name": "Jogjagamers V Roleplay",
             "tags": "roleplay, rp, text, erp",
-            "icon": "https://frontend.cfx-services.net/api/servers/icon/e66oj6p/-2048011142.png",
+            "icon": "https://cfx-server-metadata.cfx-services.net/images/17a49940-5ac3-409f-8745-0563c14b0c7b",
             "gates": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/tianmetal/128/6528622_2.png",
@@ -683,14 +683,14 @@
                 "connect_code": ""
             },
             "description": "Indonesian Text-Based Roleplay by Jogjagamers Community est. 2009",
-            "updated_at": "2026-12-01T10:34:42Z"
+            "updated_at": "2026-12-02T09:24:03Z"
         },
         "nusav": {
             "ip": "49.128.187.110:30120",
             "code": "ele3bm",
             "name": "NUSA V ROLEPLAY INDONESIA",
             "tags": "roleplay, indonesia, malaysia, nusa",
-            "icon": "https://frontend.cfx-services.net/api/servers/icon/ele3bm/-171954672.png",
+            "icon": "https://cfx-server-metadata.cfx-services.net/images/fc56e019-e8da-40f6-a3bc-66dc2b2cd3c3",
             "gates": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/nusa-interactive/128/6710873_2.png",
@@ -730,14 +730,14 @@
                 "connect_code": ""
             },
             "description": "Happiness never ends!",
-            "updated_at": "2026-12-01T10:34:46Z"
+            "updated_at": "2026-12-02T09:24:27Z"
         },
         "solaris": {
             "ip": "38.46.204.180:30120",
             "code": "g6brx9",
             "name": "Solaris Roleplay",
             "tags": "default, deployer, qbox",
-            "icon": "https://frontend.cfx-services.net/api/servers/icon/g6brx9/0.png",
+            "icon": "https://cfx-server-metadata.cfx-services.net/images/168c37ea-1347-4ff1-9c65-ceba55ca4b5c",
             "gates": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/solaris_roleplay99/128/4966281_2.png",
@@ -751,7 +751,7 @@
             },
             "social": {
                 "tiktok": "",
-                "discord": "",
+                "discord": "https://discord.gg/solarisroleplay",
                 "youtube": "",
                 "instagram": "",
                 "public_feed": ""
@@ -777,14 +777,14 @@
                 "connect_code": ""
             },
             "description": "New Story",
-            "updated_at": "2026-12-01T10:34:53Z"
+            "updated_at": "2026-12-02T09:25:02Z"
         },
         "rebornid": {
             "ip": "31.58.143.90:30120",
             "code": "j44y59k",
             "name": "REBORN ROLEPLAY",
             "tags": "rebornroleplay, rebornrp, roleplayindonesia",
-            "icon": "https://frontend.cfx-services.net/api/servers/icon/j44y59k/0.png",
+            "icon": "https://cfx-server-metadata.cfx-services.net/images/5b9f146e-f6d6-4fd2-972d-3ec19def3f6e",
             "gates": [
                 {
                     "endpoint": "reborn.dopminer.com",
@@ -806,8 +806,8 @@
                 "detail": "https://cfx-server-metadata.cfx-services.net/images/4cab3f5a-8140-40b6-8417-d8f93a87fb09"
             },
             "social": {
-                "tiktok": "",
-                "discord": "https://discord.gg/N7N2KtQwEC",
+                "tiktok": "https://www.tiktok.com/@rbrp__",
+                "discord": "https://discord.gg/BxFU9aFh7Y",
                 "youtube": "",
                 "instagram": "",
                 "public_feed": ""
@@ -833,14 +833,14 @@
                 "connect_code": "y999r8y"
             },
             "description": "Every Life Has A Story",
-            "updated_at": "2026-12-01T10:35:04Z"
+            "updated_at": "2026-12-02T09:24:39Z"
         },
         "dravos": {
             "ip": "104.234.180.194:30120",
             "code": "jadyla",
             "name": "#DRAVOS ROLEPLAY INDONESIA",
             "tags": "#AkuDravos, #AkuMainBersih",
-            "icon": "https://frontend.cfx-services.net/api/servers/icon/jadyla/-2089898421.png",
+            "icon": "https://cfx-server-metadata.cfx-services.net/images/1e138830-4f5c-40bd-8873-c16a505119eb",
             "gates": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/dravoscity-roleplay/128/6708132_2.png",
@@ -853,7 +853,7 @@
                 "detail": "https://imgproxy.cfx.re/1m05-YEmZj8ZnP3WC3XlsjjmPbF6D0jlCNQS-h5f-04/f:webp/q:70/aHR0cHM6Ly9tZWRpYS5kaXNjb3JkYXBwLm5ldC9hdHRhY2htZW50cy8xMzU3MzMzMTkyODI2NDIxNDIwLzE0MTI5MjIwNDcxODAzMDg0OTEvc3RhbmRhcmRfMi5naWY_d2lkdGg9MTAzMiZoZWlnaHQ9NjA.webp"
             },
             "social": {
-                "tiktok": "",
+                "tiktok": "https://www.tiktok.com/@dravoscityroleplay.id",
                 "discord": "https://discord.gg/jhZbpYZuQh",
                 "youtube": "",
                 "instagram": "",
@@ -880,14 +880,14 @@
                 "connect_code": ""
             },
             "description": "Buat Ceritamu Disini",
-            "updated_at": "2026-12-01T10:35:18Z"
+            "updated_at": "2026-12-02T09:22:29Z"
         },
         "coffeeshop": {
             "ip": "https://play.warkopfreeroam.com/",
             "code": "javo7a",
             "name": "Coffee Shop 45",
             "tags": "roleplay",
-            "icon": "https://frontend.cfx-services.net/api/servers/icon/javo7a/947293963.png",
+            "icon": "https://cfx-server-metadata.cfx-services.net/images/46713beb-0827-4609-943b-a1d7a2d750e6",
             "gates": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/fayvoidz/128/4581836_2.png",
@@ -901,7 +901,7 @@
             },
             "social": {
                 "tiktok": "",
-                "discord": "discord.gg/tQJmx44VF",
+                "discord": "https://discord.gg/c6CYGgChFY",
                 "youtube": "",
                 "instagram": "",
                 "public_feed": ""
@@ -915,7 +915,7 @@
                 },
                 "framework": "Ox Core",
                 "poolsizes": "{\"AnimStore\":20480,\"AttachmentExtension\":430,\"Building\":500,\"CDoorSyncData\":20,\"CMoveObject\":600,\"CNetObjDoor\":20,\"CWeaponComponentInfo\":2048,\"EntityDescPool\":20480,\"FragmentStore\":30000,\"InteriorProxy\":450,\"LightEntity\":1000,\"MapDataLoadedNode\":1500,\"Object\":2000,\"ObjectIntelligence\":512,\"OcclusionInteriorInfo\":20,\"OcclusionPathNode\":5000,\"OcclusionPortalEntity\":750,\"OcclusionPortalInfo\":750,\"PortalInst\":225,\"ScaleformStore\":200,\"StaticBounds\":5000,\"TxdStore\":50000,\"fragInstGta\":2000,\"fwDynamicArchetypeComponent\":30000,\"netGameEvent\":400}",
-                "gamebuild": "2802",
+                "gamebuild": "2612",
                 "pure_level": {
                     "type": "0",
                     "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
@@ -927,14 +927,14 @@
                 "connect_code": ""
             },
             "description": "We Wok De Tok",
-            "updated_at": "2026-12-01T10:35:28Z"
+            "updated_at": "2026-12-02T09:23:08Z"
         },
         "pbrp": {
             "ip": "31.58.143.16:30120",
             "code": "kblaja",
             "name": "PBRP",
             "tags": "malaysia, brunei, singapore, indonesia",
-            "icon": "https://frontend.cfx-services.net/api/servers/icon/kblaja/-1716358736.png",
+            "icon": "https://cfx-server-metadata.cfx-services.net/images/c9130f88-9178-4adc-b1c1-b6b8d16aabd4",
             "gates": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/pbnetwork/128/5616232_2.png",
@@ -974,14 +974,14 @@
                 "connect_code": ""
             },
             "description": "PORT BAEK ROLEPLAY",
-            "updated_at": "2026-12-01T10:35:38Z"
+            "updated_at": "2026-12-02T09:24:34Z"
         },
         "crrp": {
             "ip": "49.128.187.98:30120",
             "code": "kr7k7d",
             "name": "CR ROLEPLAY INDONESIA",
             "tags": "roleplay, indonesia",
-            "icon": "https://frontend.cfx-services.net/api/servers/icon/kr7k7d/577531329.png",
+            "icon": "https://cfx-server-metadata.cfx-services.net/images/077f36c4-0404-462e-a6cf-2af2bb0dd63e",
             "gates": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/cr_roleplay/128/6530882_2.png",
@@ -1021,7 +1021,7 @@
                 "connect_code": ""
             },
             "description": "Cerita Roleplayku - Your Roleplay Home with a New Experience 2.0",
-            "updated_at": "2026-12-01T10:35:44Z"
+            "updated_at": "2026-12-02T09:23:16Z"
         },
         "bintangrp": {
             "ip": "104.234.180.228:30120",
@@ -1075,7 +1075,7 @@
             "code": "pga5az5",
             "name": "Lokality Malaysia",
             "tags": "whitelist, cars, crime, economy, wars",
-            "icon": "https://frontend.cfx-services.net/api/servers/icon/pga5az5/1586838435.png",
+            "icon": "https://cfx-server-metadata.cfx-services.net/images/2b4e80af-332c-43f6-98cb-1782e25580b3",
             "gates": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/lokality.my/128/4581010_2.png",
@@ -1115,14 +1115,14 @@
                 "connect_code": ""
             },
             "description": "Phase 1 Lokality!",
-            "updated_at": "2026-12-01T10:36:02Z"
+            "updated_at": "2026-12-02T09:24:18Z"
         },
         "memories": {
             "ip": "49.128.187.106:30120",
             "code": "pgajg55",
             "name": "MEMORIES ROLEPLAY",
             "tags": "roleplay, indonesia",
-            "icon": "https://frontend.cfx-services.net/api/servers/icon/pgajg55/940187064.png",
+            "icon": "https://cfx-server-metadata.cfx-services.net/images/2ab140b5-223c-46e9-8975-e8a797606fd9",
             "gates": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/memoriesrp/128/6453706_2.png",
@@ -1162,14 +1162,14 @@
                 "connect_code": ""
             },
             "description": "KOTA INI TAK SAMA TANPAMU",
-            "updated_at": "2026-12-01T10:36:07Z"
+            "updated_at": "2026-12-02T09:24:21Z"
         },
         "kotakita": {
             "ip": "49.128.187.90:30120",
             "code": "r35px8",
             "name": "KOTAKITA ROLEPLAY INDONESIA",
             "tags": "roleplay, rp, indonesia, indo, malaysia, malay",
-            "icon": "https://frontend.cfx-services.net/api/servers/icon/r35px8/1396819953.png",
+            "icon": "https://cfx-server-metadata.cfx-services.net/images/7114644e-0c1d-4c8f-83a9-6b7ea2c5f774",
             "gates": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/kotakitarp/128/1755492_2.png",
@@ -1209,14 +1209,14 @@
                 "connect_code": ""
             },
             "description": "#5TILLKOTAKITA",
-            "updated_at": "2026-12-01T10:36:20Z"
+            "updated_at": "2026-12-02T09:24:15Z"
         },
         "executive": {
             "ip": "49.128.187.50:30120",
             "code": "roek67",
             "name": "EXECUTIVE",
             "tags": "roleplay, indonesia, indo, executive, executiverp",
-            "icon": "https://frontend.cfx-services.net/api/servers/icon/roek67/1203606197.png",
+            "icon": "https://cfx-server-metadata.cfx-services.net/images/02bac6d0-4084-4b8f-906c-ff3d2580c617",
             "gates": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/executiverp/128/5335010_2.png",
@@ -1229,10 +1229,10 @@
                 "detail": "https://cfx-server-metadata.cfx-services.net/images/36d274db-3d4c-45cb-bd2f-a5641677a6d1"
             },
             "social": {
-                "tiktok": "",
-                "discord": "",
-                "youtube": "",
-                "instagram": "",
+                "tiktok": "https://www.tiktok.com/@executiverp.id",
+                "discord": "https://discord.gg/executiverp",
+                "youtube": "https://www.youtube.com/@executive.roleplay",
+                "instagram": "https://www.instagram.com/executiveroleplay",
                 "public_feed": ""
             },
             "details": {
@@ -1256,14 +1256,14 @@
                 "connect_code": ""
             },
             "description": "Project Reborn",
-            "updated_at": "2026-12-01T10:36:27Z"
+            "updated_at": "2026-12-02T09:23:29Z"
         },
         "kerta969a": {
             "ip": "151.243.226.141:30120",
             "code": "vq3m54e",
             "name": "KERTA969A",
             "tags": "esports, tdm, ffa, arena, pvp, indonesia, custom",
-            "icon": "https://frontend.cfx-services.net/api/servers/icon/vq3m54e/-2134970416.png",
+            "icon": "https://cfx-server-metadata.cfx-services.net/images/60418f6d-c97d-45ca-a502-b987a8fe13fd",
             "gates": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/morriss969/128/6301339_2.png",
@@ -1303,14 +1303,14 @@
                 "connect_code": ""
             },
             "description": "ARENA INDONESIA",
-            "updated_at": "2026-12-01T10:36:40Z"
+            "updated_at": "2026-12-02T09:24:12Z"
         },
         "v3pvp": {
             "ip": "185.29.166.14:30120",
             "code": "y84779",
             "name": "V3 PVP #1 » 5v5 RANKED HOPOUTS",
             "tags": "pvp, rz, ranked, 5v5, id",
-            "icon": "https://frontend.cfx-services.net/api/servers/icon/y84779/0.png",
+            "icon": "https://cfx-server-metadata.cfx-services.net/images/d1bf75fe-dfa6-4b40-9068-d16cbda1d9f8",
             "gates": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/v3sc/128/6727265_2.png",
@@ -1324,7 +1324,7 @@
             },
             "social": {
                 "tiktok": "",
-                "discord": "",
+                "discord": "https://discord.gg/v3pvp",
                 "youtube": "",
                 "instagram": "",
                 "public_feed": "v3sc@social.v3pvp.com"
@@ -1350,7 +1350,7 @@
                 "connect_code": ""
             },
             "description": "Ranked 5v5 Hopouts & PvP Minigames | English • French • Indonesian • Spanish • Chinese • Arabic • German +12 More | Non-Roleplay | V3PVP",
-            "updated_at": "2026-12-01T10:36:49Z"
+            "updated_at": "2026-12-02T09:25:05Z"
         },
         "hope": {
             "ip": "https://private-placeholder.cfx.re/",
@@ -1417,11 +1417,11 @@
             "updated_at": "2026-12-01T10:37:02Z"
         },
         "ophelia": {
-            "ip": "104.234.180.241:30120",
+            "ip": "49.128.187.194:30120",
             "code": "zjjmbx5",
             "name": "OPHELIA ROLEPLAY",
             "tags": "ORP, OPHELIA, Serious n Fun RP, qbx",
-            "icon": "https://frontend.cfx-services.net/api/servers/icon/zjjmbx5/-2117100860.png",
+            "icon": "https://cfx-server-metadata.cfx-services.net/images/2c9989db-5fd6-46c2-a4bb-ab731cf699f8",
             "gates": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/opheliaroleplay/128/6905019_2.png",
@@ -1454,21 +1454,21 @@
                     "type": "0",
                     "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
                 },
-                "max_players": 2048
+                "max_players": 300
             },
             "development": {
                 "connect_ip": "",
                 "connect_code": ""
             },
             "description": "A new story begins in Ophelia Roleplay. Your story starts here.",
-            "updated_at": "2026-12-01T10:37:07Z"
+            "updated_at": "2026-12-02T09:24:32Z"
         },
         "imerp": {
             "ip": "210.247.249.178:30120",
             "code": "zrvmg4",
             "name": "iMe RP",
             "tags": "ime, rp, roleplay",
-            "icon": "https://frontend.cfx-services.net/api/servers/icon/zrvmg4/-796123261.png",
+            "icon": "https://cfx-server-metadata.cfx-services.net/images/be1c4813-568b-48b0-960e-7ab15a1bf6ae",
             "gates": [
                 {
                     "endpoint": "main.imeroleplay.com",
@@ -1517,7 +1517,101 @@
                 "connect_code": ""
             },
             "description": "iMe Roleplay",
-            "updated_at": "2026-12-01T10:37:11Z"
+            "updated_at": "2026-12-02T09:23:38Z"
+        },
+        "satucerita": {
+            "ip": "49.128.187.118:30120",
+            "code": "y9983gm",
+            "name": "Satu Cerita Roleplay Indonesia",
+            "tags": "roleplay, indonesia",
+            "icon": "https://cfx-server-metadata.cfx-services.net/images/da30ab05-0fbb-4ab8-8f1d-2837b81b3737",
+            "gates": [],
+            "owner": {
+                "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/satuceritaroleplay/128/6751197_2.png",
+                "id": 17168377,
+                "name": "satuceritaroleplay",
+                "profile": "https://forum.cfx.re/u/satuceritaroleplay"
+            },
+            "banner": {
+                "connecting": "",
+                "detail": "https://cfx-server-metadata.cfx-services.net/images/ce8bab6e-b829-452b-b4fa-944188683ab5"
+            },
+            "social": {
+                "tiktok": "https://tiktok.com/@satuceritaroleplay",
+                "discord": "https://discord.gg/satuceritaroleplay",
+                "youtube": "",
+                "instagram": "https://instagram.com/satuceritaroleplay",
+                "public_feed": ""
+            },
+            "details": {
+                "locale": "id-ID",
+                "onesync": "true",
+                "package": {
+                    "code": "pt",
+                    "name": "Platinum"
+                },
+                "framework": "Standalone",
+                "poolsizes": "{\"AnimStore\":20480,\"AttachmentExtension\":430,\"Building\":500,\"CDoorSyncData\":20,\"CMoveObject\":600,\"CNetObjDoor\":20,\"CWeaponComponentInfo\":2048,\"EntityDescPool\":20480,\"FragmentStore\":30000,\"InteriorProxy\":450,\"LightEntity\":1000,\"MapDataLoadedNode\":1500,\"Object\":2000,\"ObjectIntelligence\":512,\"OcclusionInteriorInfo\":20,\"OcclusionPathNode\":5000,\"OcclusionPortalEntity\":750,\"OcclusionPortalInfo\":750,\"PortalInst\":225,\"ScaleformStore\":200,\"StaticBounds\":5000,\"TxdStore\":50000,\"fragInstGta\":2000,\"fwDynamicArchetypeComponent\":30000,\"netGameEvent\":400}",
+                "gamebuild": "3889",
+                "pure_level": {
+                    "type": "0",
+                    "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
+                },
+                "max_players": 1024
+            },
+            "development": {
+                "connect_ip": "",
+                "connect_code": ""
+            },
+            "description": "Your Comfort Is Our Priority",
+            "updated_at": "2026-12-02T09:22:19Z"
+        },
+        "waktusenja": {
+            "ip": "103.42.116.171:30120",
+            "code": "oaapj87",
+            "name": "WAKTU SENJA ROLEPLAY",
+            "tags": "deployer, rp, indonesia",
+            "icon": "https://cfx-server-metadata.cfx-services.net/images/2951d6d4-b79d-4c73-a633-c95156052e65",
+            "gates": [],
+            "owner": {
+                "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/waktusenja/128/6898539_2.png",
+                "id": 12912066,
+                "name": "WaktuSenja",
+                "profile": "https://forum.cfx.re/u/WaktuSenja"
+            },
+            "banner": {
+                "connecting": "https://r2.fivemanage.com/ZMBgaP3tFMpN4f3lslUyI/rx_ws_benner1.gif",
+                "detail": "https://cfx-server-metadata.cfx-services.net/images/8f570351-b270-4943-a9fd-2c407dff2dda"
+            },
+            "social": {
+                "tiktok": "",
+                "discord": "https://discord.gg/waktusenjarp",
+                "youtube": "",
+                "instagram": "",
+                "public_feed": ""
+            },
+            "details": {
+                "locale": "id-ID",
+                "onesync": "true",
+                "package": {
+                    "code": "au",
+                    "name": "Aurum"
+                },
+                "framework": "Qbox Project",
+                "poolsizes": "{\"AnimStore\":20480}",
+                "gamebuild": "3258",
+                "pure_level": {
+                    "type": "0",
+                    "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
+                },
+                "max_players": 120
+            },
+            "development": {
+                "connect_ip": "",
+                "connect_code": ""
+            },
+            "description": "Dimana kita semua menikmati waktu luang",
+            "updated_at": "2026-12-02T09:26:58Z"
         }
     }
 }
