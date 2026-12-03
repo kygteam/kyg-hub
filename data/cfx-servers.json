@@ -41,7 +41,8 @@
                     "type": "0",
                     "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
                 },
-                "max_players": 1024
+                "max_players": 1024,
+                "peak_players": 71
             },
             "development": {
                 "connect_ip": "",
@@ -90,7 +91,8 @@
                     "type": "0",
                     "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
                 },
-                "max_players": 2000
+                "max_players": 2000,
+                "peak_players": 979
             },
             "development": {
                 "connect_ip": "",
@@ -139,7 +141,8 @@
                     "type": "0",
                     "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
                 },
-                "max_players": 125
+                "max_players": 125,
+                "peak_players": 16
             },
             "development": {
                 "connect_ip": "",
@@ -153,8 +156,10 @@
             "code": "6gk4e4",
             "name": "Satu Mimpi Roleplay",
             "tags": "roleplay, satumimpi, indonesia, indo, SM, Satu Mimpi",
+            "featured": false,
             "icon": "https://cfx-server-metadata.cfx-services.net/images/c34b6ec6-ceab-449d-ba12-53185753585c",
             "gates": [],
+            "cache": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/satumimpi/128/4588832_2.png",
                 "id": 17407184,
@@ -186,7 +191,8 @@
                     "type": "0",
                     "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
                 },
-                "max_players": 2048
+                "max_players": 2048,
+                "peak_players": 0
             },
             "development": {
                 "connect_ip": "",
@@ -235,7 +241,8 @@
                     "type": "0",
                     "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
                 },
-                "max_players": 600
+                "max_players": 600,
+                "peak_players": 76
             },
             "development": {
                 "connect_ip": "",
@@ -289,7 +296,8 @@
                     "type": "1",
                     "description": "Only graphics mods are allowed; audio and other client modifications are blocked."
                 },
-                "max_players": 600
+                "max_players": 600,
+                "peak_players": 314
             },
             "development": {
                 "connect_ip": "",
@@ -338,7 +346,8 @@
                     "type": "1",
                     "description": "Only graphics mods are allowed; audio and other client modifications are blocked."
                 },
-                "max_players": 2048
+                "max_players": 2048,
+                "peak_players": 1226
             },
             "development": {
                 "connect_ip": "",
@@ -387,7 +396,8 @@
                     "type": "0",
                     "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
                 },
-                "max_players": 15
+                "max_players": 15,
+                "peak_players": 3
             },
             "development": {
                 "connect_ip": "",
@@ -436,7 +446,8 @@
                     "type": "0",
                     "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
                 },
-                "max_players": 600
+                "max_players": 600,
+                "peak_players": 196
             },
             "development": {
                 "connect_ip": "",
@@ -485,7 +496,8 @@
                     "type": "0",
                     "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
                 },
-                "max_players": 456
+                "max_players": 456,
+                "peak_players": 371
             },
             "development": {
                 "connect_ip": "",
@@ -534,7 +546,8 @@
                     "type": "0",
                     "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
                 },
-                "max_players": 444
+                "max_players": 444,
+                "peak_players": 161
             },
             "development": {
                 "connect_ip": "",
@@ -604,7 +617,8 @@
                     "type": "0",
                     "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
                 },
-                "max_players": 600
+                "max_players": 600,
+                "peak_players": 310
             },
             "development": {
                 "connect_ip": "",
@@ -653,7 +667,8 @@
                     "type": "0",
                     "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
                 },
-                "max_players": 250
+                "max_players": 250,
+                "peak_players": 59
             },
             "development": {
                 "connect_ip": "",
@@ -702,7 +717,8 @@
                     "type": "0",
                     "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
                 },
-                "max_players": 512
+                "max_players": 512,
+                "peak_players": 58
             },
             "development": {
                 "connect_ip": "",
@@ -751,7 +767,8 @@
                     "type": "0",
                     "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
                 },
-                "max_players": 1000
+                "max_players": 1000,
+                "peak_players": 391
             },
             "development": {
                 "connect_ip": "",
@@ -800,7 +817,8 @@
                     "type": "0",
                     "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
                 },
-                "max_players": 128
+                "max_players": 128,
+                "peak_players": 60
             },
             "development": {
                 "connect_ip": "",
@@ -858,7 +876,8 @@
                     "type": "0",
                     "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
                 },
-                "max_players": 120
+                "max_players": 120,
+                "peak_players": 20
             },
             "development": {
                 "connect_ip": "45.198.155.223:30120",
@@ -907,7 +926,8 @@
                     "type": "0",
                     "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
                 },
-                "max_players": 64
+                "max_players": 64,
+                "peak_players": 40
             },
             "development": {
                 "connect_ip": "",
@@ -956,7 +976,8 @@
                     "type": "0",
                     "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
                 },
-                "max_players": 64
+                "max_players": 64,
+                "peak_players": 32
             },
             "development": {
                 "connect_ip": "",
@@ -1005,7 +1026,8 @@
                     "type": "1",
                     "description": "Only graphics mods are allowed; audio and other client modifications are blocked."
                 },
-                "max_players": 500
+                "max_players": 500,
+                "peak_players": 328
             },
             "development": {
                 "connect_ip": "",
@@ -1054,7 +1076,8 @@
                     "type": "0",
                     "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
                 },
-                "max_players": 1000
+                "max_players": 1000,
+                "peak_players": 63
             },
             "development": {
                 "connect_ip": "",
@@ -1068,8 +1091,10 @@
             "code": "lq35k4",
             "name": "BINTANG ROLEPLAY",
             "tags": "roleplay, indonesia, esx",
+            "featured": false,
             "icon": "https://frontend.cfx-services.net/api/servers/icon/lq35k4/-522742688.png",
             "gates": [],
+            "cache": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/bintangroleplay/128/6746481_2.png",
                 "id": 17468899,
@@ -1101,7 +1126,8 @@
                     "type": "0",
                     "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
                 },
-                "max_players": 350
+                "max_players": 350,
+                "peak_players": 0
             },
             "development": {
                 "connect_ip": "",
@@ -1150,7 +1176,8 @@
                     "type": "0",
                     "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
                 },
-                "max_players": 54
+                "max_players": 54,
+                "peak_players": 2
             },
             "development": {
                 "connect_ip": "",
@@ -1199,7 +1226,8 @@
                     "type": "0",
                     "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
                 },
-                "max_players": 1000
+                "max_players": 1000,
+                "peak_players": 281
             },
             "development": {
                 "connect_ip": "",
@@ -1248,7 +1276,8 @@
                     "type": "0",
                     "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
                 },
-                "max_players": 2048
+                "max_players": 2048,
+                "peak_players": 256
             },
             "development": {
                 "connect_ip": "",
@@ -1297,7 +1326,8 @@
                     "type": "0",
                     "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
                 },
-                "max_players": 1024
+                "max_players": 1024,
+                "peak_players": 344
             },
             "development": {
                 "connect_ip": "",
@@ -1346,7 +1376,8 @@
                     "type": "0",
                     "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
                 },
-                "max_players": 969
+                "max_players": 969,
+                "peak_players": 7
             },
             "development": {
                 "connect_ip": "",
@@ -1395,7 +1426,8 @@
                     "type": "0",
                     "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
                 },
-                "max_players": 2048
+                "max_players": 2048,
+                "peak_players": 939
             },
             "development": {
                 "connect_ip": "",
@@ -1461,7 +1493,8 @@
                     "type": "0",
                     "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
                 },
-                "max_players": 1000
+                "max_players": 1000,
+                "peak_players": 240
             },
             "development": {
                 "connect_ip": "",
@@ -1510,7 +1543,8 @@
                     "type": "0",
                     "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
                 },
-                "max_players": 300
+                "max_players": 300,
+                "peak_players": 39
             },
             "development": {
                 "connect_ip": "",
@@ -1568,7 +1602,8 @@
                     "type": "0",
                     "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
                 },
-                "max_players": 2048
+                "max_players": 2048,
+                "peak_players": 1346
             },
             "development": {
                 "connect_ip": "",
@@ -1617,7 +1652,8 @@
                     "type": "0",
                     "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
                 },
-                "max_players": 1024
+                "max_players": 1024,
+                "peak_players": 469
             },
             "development": {
                 "connect_ip": "",
@@ -1676,7 +1712,8 @@
                     "type": "0",
                     "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
                 },
-                "max_players": 120
+                "max_players": 120,
+                "peak_players": 10
             },
             "development": {
                 "connect_ip": "",
@@ -1725,7 +1762,8 @@
                     "type": "0",
                     "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
                 },
-                "max_players": 200
+                "max_players": 200,
+                "peak_players": 58
             },
             "development": {
                 "connect_ip": "",
@@ -1774,7 +1812,8 @@
                     "type": "0",
                     "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
                 },
-                "max_players": 1036
+                "max_players": 1036,
+                "peak_players": 519
             },
             "development": {
                 "connect_ip": "",
@@ -1823,7 +1862,8 @@
                     "type": "0",
                     "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
                 },
-                "max_players": 368
+                "max_players": 368,
+                "peak_players": 168
             },
             "development": {
                 "connect_ip": "",
@@ -1872,7 +1912,8 @@
                     "type": "0",
                     "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
                 },
-                "max_players": 348
+                "max_players": 348,
+                "peak_players": 130
             },
             "development": {
                 "connect_ip": "",
@@ -1921,7 +1962,8 @@
                     "type": "0",
                     "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
                 },
-                "max_players": 128
+                "max_players": 128,
+                "peak_players": 72
             },
             "development": {
                 "connect_ip": "",
@@ -1970,7 +2012,8 @@
                     "type": "0",
                     "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
                 },
-                "max_players": 62
+                "max_players": 62,
+                "peak_players": 24
             },
             "development": {
                 "connect_ip": "",
@@ -2019,7 +2062,8 @@
                     "type": "0",
                     "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
                 },
-                "max_players": 128
+                "max_players": 128,
+                "peak_players": 47
             },
             "development": {
                 "connect_ip": "",
@@ -2068,7 +2112,8 @@
                     "type": "0",
                     "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
                 },
-                "max_players": 128
+                "max_players": 128,
+                "peak_players": 43
             },
             "development": {
                 "connect_ip": "",
@@ -2117,7 +2162,8 @@
                     "type": "0",
                     "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
                 },
-                "max_players": 64
+                "max_players": 64,
+                "peak_players": 40
             },
             "development": {
                 "connect_ip": "",
@@ -2166,7 +2212,8 @@
                     "type": "0",
                     "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
                 },
-                "max_players": 120
+                "max_players": 120,
+                "peak_players": 9
             },
             "development": {
                 "connect_ip": "",
@@ -2215,7 +2262,8 @@
                     "type": "0",
                     "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
                 },
-                "max_players": 64
+                "max_players": 64,
+                "peak_players": 8
             },
             "development": {
                 "connect_ip": "",
@@ -2264,7 +2312,8 @@
                     "type": "0",
                     "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
                 },
-                "max_players": 128
+                "max_players": 128,
+                "peak_players": 11
             },
             "development": {
                 "connect_ip": "",
@@ -2313,7 +2362,8 @@
                     "type": "0",
                     "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
                 },
-                "max_players": 61
+                "max_players": 61,
+                "peak_players": 8
             },
             "development": {
                 "connect_ip": "",
