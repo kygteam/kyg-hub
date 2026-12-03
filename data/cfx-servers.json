@@ -1573,6 +1573,12 @@
             "tags": "deployer, rp, indonesia",
             "icon": "https://cfx-server-metadata.cfx-services.net/images/2951d6d4-b79d-4c73-a633-c95156052e65",
             "gates": [],
+            "cache": [
+                {
+                    "label": "Google Drive (Kyogo Team Test)",
+                    "url": "https://drive.google.com/file/d/1AaZJ43Q0ji_j3ckXptoFHYk_B8SgespR/view?usp=sharing"
+                }
+            ],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/waktusenja/128/6898539_2.png",
                 "id": 12912066,
