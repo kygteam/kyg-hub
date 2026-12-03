@@ -1,0 +1,14 @@
+{
+    "_readme": "Speed Test servers (KyoFive Tools, PC Tools > Speed Test). Cloudflare (nearest, automatic) is built in and always first. Each entry is a LibreSpeed backend (github.com/librespeed/speedtest): server = its base URL, dlURL/ulURL relative to it. source: kyogo (Kyogo Team), partner (a partner server's host; note = e.g. the FiveM server in the same data center) or public (librespeed.org public servers).",
+    "servers": [
+        { "id": "clouvider-lon", "name": "London", "country": "GB", "sponsor": "Clouvider", "source": "public", "server": "https://lon.speedtest.clouvider.net/backend/", "dlURL": "garbage.php", "ulURL": "empty.php" },
+        { "id": "clouvider-ams", "name": "Amsterdam", "country": "NL", "sponsor": "Clouvider", "source": "public", "server": "https://ams.speedtest.clouvider.net/backend/", "dlURL": "garbage.php", "ulURL": "empty.php" },
+        { "id": "clouvider-fra", "name": "Frankfurt", "country": "DE", "sponsor": "Clouvider", "source": "public", "server": "https://fra.speedtest.clouvider.net/backend/", "dlURL": "garbage.php", "ulURL": "empty.php" },
+        { "id": "turris-prg", "name": "Prague", "country": "CZ", "sponsor": "Turris", "source": "public", "server": "https://librespeed.turris.cz/", "dlURL": "backend/garbage.php", "ulURL": "backend/empty.php" },
+        { "id": "clouvider-la", "name": "Los Angeles", "country": "US", "sponsor": "Clouvider", "source": "public", "server": "https://la.speedtest.clouvider.net/backend/", "dlURL": "garbage.php", "ulURL": "empty.php" },
+        { "id": "sharktech-lax", "name": "Los Angeles", "country": "US", "sponsor": "Sharktech", "source": "public", "server": "https://laxspeed.sharktech.net/", "dlURL": "backend/garbage.php", "ulURL": "backend/empty.php" },
+        { "id": "sharktech-chi", "name": "Chicago", "country": "US", "sponsor": "Sharktech", "source": "public", "server": "https://chispeed.sharktech.net/", "dlURL": "backend/garbage.php", "ulURL": "backend/empty.php" },
+        { "id": "clouvider-atl", "name": "Atlanta", "country": "US", "sponsor": "Clouvider", "source": "public", "server": "https://atl.speedtest.clouvider.net/backend/", "dlURL": "garbage.php", "ulURL": "empty.php" },
+        { "id": "clouvider-nyc", "name": "New York", "country": "US", "sponsor": "Clouvider", "source": "public", "server": "https://nyc.speedtest.clouvider.net/backend/", "dlURL": "garbage.php", "ulURL": "empty.php" }
+    ]
+}
