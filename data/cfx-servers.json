@@ -737,8 +737,10 @@
             "code": "g6brx9",
             "name": "Solaris Roleplay",
             "tags": "default, deployer, qbox",
+            "featured": true,
             "icon": "https://cfx-server-metadata.cfx-services.net/images/168c37ea-1347-4ff1-9c65-ceba55ca4b5c",
             "gates": [],
+            "cache": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/solaris_roleplay99/128/4966281_2.png",
                 "id": 18490734,
@@ -784,7 +786,7 @@
             "code": "j44y59k",
             "name": "REBORN ROLEPLAY",
             "tags": "rebornroleplay, rebornrp, roleplayindonesia",
-            "featured": true,
+            "featured": false,
             "icon": "https://cfx-server-metadata.cfx-services.net/images/5b9f146e-f6d6-4fd2-972d-3ec19def3f6e",
             "gates": [
                 {
@@ -796,6 +798,7 @@
                     "label": "Portal"
                 }
             ],
+            "cache": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/rebornroleplay.id/128/6988459_2.png",
                 "id": 17875263,
