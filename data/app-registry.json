@@ -9,9 +9,9 @@
                 "developer_team": "Kyogo Development Team"
             },
             "latest_release": {
-                "version": "1.2.0",
-                "pub_date": "2026-12-03T13:45:07Z",
-                "notes": "• One-click update: \"Update now\" downloads the new version, checks that the Kyogo Team published it, and restarts KyoFive. Your settings stay as they are.\n• From this version on, you never have to download updates from Discord by hand again.",
+                "version": "1.3.0",
+                "pub_date": "2026-12-03T18:13:50Z",
+                "notes": "• Cache download: get a ready-made cache for a server from the server list (CACHE badge or ⋯ → Download cache), so your first join loads much faster. Links come from the official server, the Kyogo Team or trusted players. Downloads run in the background, can be paused, and continue where they stopped, even after closing KyoFive.\n• Cache export: save any cache as one ZIP file to share, and see all your exports with their size and SHA-256 in the Cache Manager.\n• Speed Test (PC Tools): download, upload, ping, jitter and lag under load, with a verdict for playing FiveM. Choose the nearest Cloudflare server or another test server.\n• Server list: player peak with a live check of who's online now, featured servers, a \"Has cache\" filter, and \"Played 5 hours ago\" instead of raw timestamps.\n• Right-click menus everywhere: play, copy the join code or F8 connect command, copy a crash summary to ask for help, and more. The browser's Reload menu is gone.",
                 "is_critical_update": false,
                 "min_supported_version": "1.0.0"
             },
@@ -20,14 +20,21 @@
                 "discord_message_id": "1507068457676439622",
                 "download_url": "https://discord.com/channels/1356249888802734132/1507068457676439622",
                 "update": {
-                    "version": "1.2.0",
-                    "url": "https://raw.githubusercontent.com/kygteam/kyg-hub/main/kyofive_tools_v2/kyofive_tools_v2_1.2.0.zip",
-                    "sha256": "9f939fe97af65e4931789ce4b1cb6e69544070c5a0df5ce298a612a26a066423",
-                    "size": 6091386,
-                    "signature": "5CMswRB03cvGpUHX/3hTQ229CKSBNzKDQlC2KPzMGaVuvUc7HkSdW8xSN5HLV+IFVQDLsi9o7GZuGe5j3+YmAQ=="
+                    "version": "1.3.0",
+                    "url": "https://raw.githubusercontent.com/kygteam/kyg-hub/main/kyofive_tools_v2/kyofive_tools_v2_1.3.0.zip",
+                    "sha256": "3ddc53425ce0271cde0de9f718682744c4af294586aa3d5be944e37debc433ce",
+                    "size": 6392808,
+                    "signature": "UpydrNM57Ngc3T+QjNvH0g7YQL8HXyr3XMCsBdBzaMd805sjw/kIpkkMRFGdeQJP2BVeUSIjrtgPbnzY+Vw3Bg=="
                 }
             },
             "releases": [
+                {
+                    "version": "1.3.0",
+                    "pub_date": "2026-12-03T18:13:50Z",
+                    "notes": "• Cache download: get a ready-made cache for a server from the server list (CACHE badge or ⋯ → Download cache), so your first join loads much faster. Links come from the official server, the Kyogo Team or trusted players. Downloads run in the background, can be paused, and continue where they stopped, even after closing KyoFive.\n• Cache export: save any cache as one ZIP file to share, and see all your exports with their size and SHA-256 in the Cache Manager.\n• Speed Test (PC Tools): download, upload, ping, jitter and lag under load, with a verdict for playing FiveM. Choose the nearest Cloudflare server or another test server.\n• Server list: player peak with a live check of who's online now, featured servers, a \"Has cache\" filter, and \"Played 5 hours ago\" instead of raw timestamps.\n• Right-click menus everywhere: play, copy the join code or F8 connect command, copy a crash summary to ask for help, and more. The browser's Reload menu is gone.",
+                    "is_critical_update": false,
+                    "min_supported_version": "1.0.0"
+                },
                 {
                     "version": "1.2.0",
                     "pub_date": "2026-12-03T13:45:07Z",
