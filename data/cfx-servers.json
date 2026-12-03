@@ -6,8 +6,10 @@
             "code": "3ygjl5y",
             "name": "ASE STATE ROLEPLAY",
             "tags": "#ANAKNYONYABOSS, #ASESTATEROLEPLAY, #ASESTATERP, roleplay, indonesia, indo",
+            "featured": false,
             "icon": "https://cfx-server-metadata.cfx-services.net/images/ccd306d9-0416-4345-9ac2-c634fa9ff04d",
             "gates": [],
+            "cache": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/asestate/128/6465473_2.png",
                 "id": 18900366,
@@ -46,15 +48,17 @@
                 "connect_code": ""
             },
             "description": "POWERED BY ASE GROUP COMPANY, City with Realistic Roleplay.",
-            "updated_at": "2026-12-02T09:22:49Z"
+            "updated_at": "2026-12-03T15:26:08Z"
         },
         "indopride": {
             "ip": "https://kota.indopride.id:30120/",
             "code": "237yxy",
             "name": "#INDOPRIDE ROLEPLAY INDONESIA",
             "tags": "idp, indopride, indonesia, roleplay",
+            "featured": false,
             "icon": "https://cfx-server-metadata.cfx-services.net/images/dc859e41-b04c-4b77-9629-d4f263b99b98",
             "gates": [],
+            "cache": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/indopride/128/3052940_2.png",
                 "id": 413901,
@@ -93,15 +97,17 @@
                 "connect_code": ""
             },
             "description": "Respect & Good Attitude",
-            "updated_at": "2026-12-02T09:22:34Z"
+            "updated_at": "2026-12-03T15:26:10Z"
         },
         "retorika": {
             "ip": "31.58.143.69:30110",
             "code": "4ggj87q",
             "name": "RETORIKA ROLEPLAY INDONESIA",
             "tags": "retorika, indonesia, roleplay",
+            "featured": false,
             "icon": "https://cfx-server-metadata.cfx-services.net/images/b2da8869-1136-4a4a-925a-ad4ed3ba9fcd",
             "gates": [],
+            "cache": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/retorika/128/5380494_2.png",
                 "id": 14409131,
@@ -140,7 +146,7 @@
                 "connect_code": ""
             },
             "description": "Brand New Day",
-            "updated_at": "2026-12-02T09:24:48Z"
+            "updated_at": "2026-12-03T15:26:12Z"
         },
         "satumimpi": {
             "ip": "49.128.187.46:30120",
@@ -194,8 +200,10 @@
             "code": "6gqrq4",
             "name": "JING",
             "tags": "pvp, indonesia, esx",
+            "featured": false,
             "icon": "https://cfx-server-metadata.cfx-services.net/images/6de8e66e-fb75-446a-9c12-2ae5c81f3fc2",
             "gates": [],
+            "cache": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/jingarena77/128/4968302_2.png",
                 "id": 17350562,
@@ -234,13 +242,14 @@
                 "connect_code": ""
             },
             "description": "MEDAN TEMPUR VERSI ARENA",
-            "updated_at": "2026-12-02T09:23:56Z"
+            "updated_at": "2026-12-03T15:26:16Z"
         },
         "echodistrict": {
             "ip": "104.234.180.154:30120",
             "code": "7qkjvr",
             "name": "Echo District",
             "tags": "district gang & crew",
+            "featured": false,
             "icon": "https://cfx-server-metadata.cfx-services.net/images/0a21ec43-ce26-415e-a33c-56e99cfd2720",
             "gates": [
                 {
@@ -248,6 +257,7 @@
                     "label": "Gate 1"
                 }
             ],
+            "cache": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/echodistrict/128/4967447_2.png",
                 "id": 18177953,
@@ -286,15 +296,17 @@
                 "connect_code": ""
             },
             "description": "Let It Echo",
-            "updated_at": "2026-12-02T09:23:24Z"
+            "updated_at": "2026-12-03T15:26:19Z"
         },
         "abrp": {
             "ip": "31.58.143.4:30120",
             "code": "7y66bb",
             "name": "ABRP",
             "tags": "Roleplay, Malaysia, Brunei, Singapore, Indonesia, Real Economy",
+            "featured": false,
             "icon": "https://cfx-server-metadata.cfx-services.net/images/76d83166-132e-475f-885f-ab838630d364",
             "gates": [],
+            "cache": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/abrpteam/128/3997135_2.png",
                 "id": 2890939,
@@ -333,15 +345,17 @@
                 "connect_code": ""
             },
             "description": "ADIKBERADIK RP",
-            "updated_at": "2026-12-02T09:22:40Z"
+            "updated_at": "2026-12-03T15:26:21Z"
         },
         "nteam": {
             "ip": "40.160.136.11:30120",
             "code": "87k87b",
             "name": "NTeam Development Showcase",
             "tags": "default, deployer",
+            "featured": false,
             "icon": "https://cfx-server-metadata.cfx-services.net/images/036201d4-da2f-45b3-9c3e-8199a1a565c7",
             "gates": [],
+            "cache": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/nteamdevelopment/128/3619496_2.png",
                 "id": 147138,
@@ -380,15 +394,17 @@
                 "connect_code": ""
             },
             "description": "nteamdev.tebex.io - NTeam Development is a platform offering resources for the FiveM community, including maps, scripts, and other game assets.",
-            "updated_at": "2026-12-02T09:24:24Z"
+            "updated_at": "2026-12-03T15:26:24Z"
         },
         "jawara": {
             "ip": "104.234.180.152:1007",
             "code": "8ee7bdm",
             "name": "JAWARA ROLEPLAY",
             "tags": "roleplay, indonesia",
+            "featured": false,
             "icon": "https://cfx-server-metadata.cfx-services.net/images/91318e5e-f804-4455-9ae3-c61056071272",
             "gates": [],
+            "cache": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/avenlo/128/6779267_2.png",
                 "id": 7097869,
@@ -427,15 +443,17 @@
                 "connect_code": ""
             },
             "description": "Jawara ID",
-            "updated_at": "2026-12-02T09:23:50Z"
+            "updated_at": "2026-12-03T15:26:26Z"
         },
         "duniakita": {
             "ip": "https://alternate.duniakitarp.id/",
             "code": "a44zzxe",
             "name": "DUNIA KITA",
             "tags": "INDONESIA, ROLEPLAY, RP, DKRP, DUNIAKITAROLEPLAY",
+            "featured": false,
             "icon": "https://cfx-server-metadata.cfx-services.net/images/c6505236-2175-4b90-870a-7e42111467dd",
             "gates": [],
+            "cache": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/duniakita/128/6995956_2.png",
                 "id": 8046649,
@@ -474,15 +492,17 @@
                 "connect_code": ""
             },
             "description": "KITA BUKAN CUMA MAIN, KITA BIKIN CERITA.",
-            "updated_at": "2026-12-02T09:23:20Z"
+            "updated_at": "2026-12-03T15:26:28Z"
         },
         "bedaalam": {
             "ip": "151.243.226.107:30120",
             "code": "amavek",
             "name": "BEDA ALAM",
             "tags": "indonesia, roleplay, rp",
+            "featured": false,
             "icon": "https://cfx-server-metadata.cfx-services.net/images/2999cfc6-c607-4b18-a7df-1372a210b47e",
             "gates": [],
+            "cache": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/adsdas05/128/6280593_2.png",
                 "id": 7486916,
@@ -521,13 +541,14 @@
                 "connect_code": ""
             },
             "description": "IC serius OOC misterius",
-            "updated_at": "2026-12-02T09:22:57Z"
+            "updated_at": "2026-12-03T15:26:30Z"
         },
         "7glory": {
             "ip": "103.93.130.149:30120",
             "code": "bjyd8b",
             "name": "Seven Glory Roleplay",
             "tags": "indonesia, roleplay",
+            "featured": false,
             "icon": "https://cfx-server-metadata.cfx-services.net/images/01944f1b-5b79-45b9-8968-068ed943ce7c",
             "gates": [
                 {
@@ -551,6 +572,7 @@
                     "label": "Alternative 2"
                 }
             ],
+            "cache": [],
             "owner": {
                 "avatar": "https://avatars.discourse.org/v4/letter/g/7933a0/128.png",
                 "id": 17837127,
@@ -589,15 +611,17 @@
                 "connect_code": ""
             },
             "description": "Tempat Dimana Imajinasi Jadi Nyata.",
-            "updated_at": "2026-12-02T09:24:59Z"
+            "updated_at": "2026-12-03T15:26:32Z"
         },
         "kerispvp": {
             "ip": "31.58.143.92:30120",
             "code": "e66mr7a",
             "name": "KERIS PVP SEASON 3",
             "tags": "qbx, pvp, melee, airdrop, freeroam",
+            "featured": false,
             "icon": "https://cfx-server-metadata.cfx-services.net/images/47d816bb-912d-4a84-b7da-461c943fceab",
             "gates": [],
+            "cache": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/kerispvpx/128/6868747_2.png",
                 "id": 19783954,
@@ -636,15 +660,17 @@
                 "connect_code": ""
             },
             "description": "PVP, MELEE TRAINING, TDM, ZOMBIE, GANG FIGHT",
-            "updated_at": "2026-12-02T09:24:06Z"
+            "updated_at": "2026-12-03T15:26:34Z"
         },
         "jogjagamers": {
             "ip": "104.234.180.158:30120",
             "code": "e66oj6p",
             "name": "Jogjagamers V Roleplay",
             "tags": "roleplay, rp, text, erp",
+            "featured": false,
             "icon": "https://cfx-server-metadata.cfx-services.net/images/17a49940-5ac3-409f-8745-0563c14b0c7b",
             "gates": [],
+            "cache": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/tianmetal/128/6528622_2.png",
                 "id": 19116398,
@@ -683,15 +709,17 @@
                 "connect_code": ""
             },
             "description": "Indonesian Text-Based Roleplay by Jogjagamers Community est. 2009",
-            "updated_at": "2026-12-02T09:24:03Z"
+            "updated_at": "2026-12-03T15:26:37Z"
         },
         "nusav": {
             "ip": "49.128.187.110:30120",
             "code": "ele3bm",
             "name": "NUSA V ROLEPLAY INDONESIA",
             "tags": "roleplay, indonesia, malaysia, nusa",
+            "featured": false,
             "icon": "https://cfx-server-metadata.cfx-services.net/images/fc56e019-e8da-40f6-a3bc-66dc2b2cd3c3",
             "gates": [],
+            "cache": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/nusa-interactive/128/6710873_2.png",
                 "id": 16595063,
@@ -730,7 +758,7 @@
                 "connect_code": ""
             },
             "description": "Happiness never ends!",
-            "updated_at": "2026-12-02T09:24:27Z"
+            "updated_at": "2026-12-03T15:26:38Z"
         },
         "solaris": {
             "ip": "38.46.204.180:30120",
@@ -844,8 +872,10 @@
             "code": "jadyla",
             "name": "#DRAVOS ROLEPLAY INDONESIA",
             "tags": "#AkuDravos, #AkuMainBersih",
+            "featured": false,
             "icon": "https://cfx-server-metadata.cfx-services.net/images/1e138830-4f5c-40bd-8873-c16a505119eb",
             "gates": [],
+            "cache": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/dravoscity-roleplay/128/6708132_2.png",
                 "id": 17550174,
@@ -884,15 +914,17 @@
                 "connect_code": ""
             },
             "description": "Buat Ceritamu Disini",
-            "updated_at": "2026-12-02T09:22:29Z"
+            "updated_at": "2026-12-03T15:26:44Z"
         },
         "coffeeshop": {
             "ip": "https://play.warkopfreeroam.com/",
             "code": "javo7a",
             "name": "Coffee Shop 45",
             "tags": "roleplay",
+            "featured": false,
             "icon": "https://cfx-server-metadata.cfx-services.net/images/46713beb-0827-4609-943b-a1d7a2d750e6",
             "gates": [],
+            "cache": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/fayvoidz/128/4581836_2.png",
                 "id": 17191377,
@@ -931,15 +963,17 @@
                 "connect_code": ""
             },
             "description": "We Wok De Tok",
-            "updated_at": "2026-12-02T09:23:08Z"
+            "updated_at": "2026-12-03T15:26:46Z"
         },
         "pbrp": {
             "ip": "31.58.143.16:30120",
             "code": "kblaja",
             "name": "PBRP",
             "tags": "malaysia, brunei, singapore, indonesia",
+            "featured": false,
             "icon": "https://cfx-server-metadata.cfx-services.net/images/c9130f88-9178-4adc-b1c1-b6b8d16aabd4",
             "gates": [],
+            "cache": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/pbnetwork/128/5616232_2.png",
                 "id": 17295949,
@@ -978,15 +1012,17 @@
                 "connect_code": ""
             },
             "description": "PORT BAEK ROLEPLAY",
-            "updated_at": "2026-12-02T09:24:34Z"
+            "updated_at": "2026-12-03T15:26:49Z"
         },
         "crrp": {
             "ip": "49.128.187.98:30120",
             "code": "kr7k7d",
             "name": "CR ROLEPLAY INDONESIA",
             "tags": "roleplay, indonesia",
+            "featured": false,
             "icon": "https://cfx-server-metadata.cfx-services.net/images/077f36c4-0404-462e-a6cf-2af2bb0dd63e",
             "gates": [],
+            "cache": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/cr_roleplay/128/6530882_2.png",
                 "id": 18668186,
@@ -1025,7 +1061,7 @@
                 "connect_code": ""
             },
             "description": "Cerita Roleplayku - Your Roleplay Home with a New Experience 2.0",
-            "updated_at": "2026-12-02T09:23:16Z"
+            "updated_at": "2026-12-03T15:26:51Z"
         },
         "bintangrp": {
             "ip": "104.234.180.228:30120",
@@ -1079,8 +1115,10 @@
             "code": "pga5az5",
             "name": "Lokality Malaysia",
             "tags": "whitelist, cars, crime, economy, wars",
+            "featured": false,
             "icon": "https://cfx-server-metadata.cfx-services.net/images/2b4e80af-332c-43f6-98cb-1782e25580b3",
             "gates": [],
+            "cache": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/lokality.my/128/4581010_2.png",
                 "id": 18893719,
@@ -1119,15 +1157,17 @@
                 "connect_code": ""
             },
             "description": "Phase 1 Lokality!",
-            "updated_at": "2026-12-02T09:24:18Z"
+            "updated_at": "2026-12-03T15:26:55Z"
         },
         "memories": {
             "ip": "49.128.187.106:30120",
             "code": "pgajg55",
             "name": "MEMORIES ROLEPLAY",
             "tags": "roleplay, indonesia",
+            "featured": false,
             "icon": "https://cfx-server-metadata.cfx-services.net/images/2ab140b5-223c-46e9-8975-e8a797606fd9",
             "gates": [],
+            "cache": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/memoriesrp/128/6453706_2.png",
                 "id": 271823,
@@ -1166,15 +1206,17 @@
                 "connect_code": ""
             },
             "description": "KOTA INI TAK SAMA TANPAMU",
-            "updated_at": "2026-12-02T09:24:21Z"
+            "updated_at": "2026-12-03T15:26:57Z"
         },
         "kotakita": {
             "ip": "49.128.187.90:30120",
             "code": "r35px8",
             "name": "KOTAKITA ROLEPLAY INDONESIA",
             "tags": "roleplay, rp, indonesia, indo, malaysia, malay",
+            "featured": false,
             "icon": "https://cfx-server-metadata.cfx-services.net/images/7114644e-0c1d-4c8f-83a9-6b7ea2c5f774",
             "gates": [],
+            "cache": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/kotakitarp/128/1755492_2.png",
                 "id": 1777855,
@@ -1213,15 +1255,17 @@
                 "connect_code": ""
             },
             "description": "#5TILLKOTAKITA",
-            "updated_at": "2026-12-02T09:24:15Z"
+            "updated_at": "2026-12-03T15:26:59Z"
         },
         "executive": {
             "ip": "49.128.187.50:30120",
             "code": "roek67",
             "name": "EXECUTIVE",
             "tags": "roleplay, indonesia, indo, executive, executiverp",
+            "featured": false,
             "icon": "https://cfx-server-metadata.cfx-services.net/images/02bac6d0-4084-4b8f-906c-ff3d2580c617",
             "gates": [],
+            "cache": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/executiverp/128/5335010_2.png",
                 "id": 16764319,
@@ -1260,15 +1304,17 @@
                 "connect_code": ""
             },
             "description": "Project Reborn",
-            "updated_at": "2026-12-02T09:23:29Z"
+            "updated_at": "2026-12-03T15:27:01Z"
         },
         "kerta969a": {
             "ip": "151.243.226.141:30120",
             "code": "vq3m54e",
             "name": "KERTA969A",
             "tags": "esports, tdm, ffa, arena, pvp, indonesia, custom",
+            "featured": false,
             "icon": "https://cfx-server-metadata.cfx-services.net/images/60418f6d-c97d-45ca-a502-b987a8fe13fd",
             "gates": [],
+            "cache": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/morriss969/128/6301339_2.png",
                 "id": 14433652,
@@ -1307,15 +1353,17 @@
                 "connect_code": ""
             },
             "description": "ARENA INDONESIA",
-            "updated_at": "2026-12-02T09:24:12Z"
+            "updated_at": "2026-12-03T15:27:04Z"
         },
         "v3pvp": {
             "ip": "185.29.166.14:30120",
             "code": "y84779",
             "name": "V3 PVP #1 » 5v5 RANKED HOPOUTS",
             "tags": "pvp, rz, ranked, 5v5, id",
+            "featured": false,
             "icon": "https://cfx-server-metadata.cfx-services.net/images/d1bf75fe-dfa6-4b40-9068-d16cbda1d9f8",
             "gates": [],
+            "cache": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/v3sc/128/6727265_2.png",
                 "id": 1288091,
@@ -1354,13 +1402,14 @@
                 "connect_code": ""
             },
             "description": "Ranked 5v5 Hopouts & PvP Minigames | English • French • Indonesian • Spanish • Chinese • Arabic • German +12 More | Non-Roleplay | V3PVP",
-            "updated_at": "2026-12-02T09:25:05Z"
+            "updated_at": "2026-12-03T15:27:06Z"
         },
         "hope": {
             "ip": "https://private-placeholder.cfx.re/",
             "code": "ymzj4j",
             "name": "HOPE INDONESIA",
             "tags": "dev, roleplay, rp",
+            "featured": false,
             "icon": "https://frontend.cfx-services.net/api/servers/icon/ymzj4j/0.png",
             "gates": [
                 {
@@ -1380,6 +1429,7 @@
                     "label": "Indihome"
                 }
             ],
+            "cache": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/harapanindonesia/128/4583907_2.png",
                 "id": 17429639,
@@ -1418,15 +1468,17 @@
                 "connect_code": ""
             },
             "description": "Harapan untuk Indonesia",
-            "updated_at": "2026-12-01T10:37:02Z"
+            "updated_at": "2026-12-03T15:27:08Z"
         },
         "ophelia": {
             "ip": "49.128.187.194:30120",
             "code": "zjjmbx5",
             "name": "OPHELIA ROLEPLAY",
             "tags": "ORP, OPHELIA, Serious n Fun RP, qbx",
+            "featured": false,
             "icon": "https://cfx-server-metadata.cfx-services.net/images/2c9989db-5fd6-46c2-a4bb-ab731cf699f8",
             "gates": [],
+            "cache": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/opheliaroleplay/128/6905019_2.png",
                 "id": 6027582,
@@ -1465,13 +1517,14 @@
                 "connect_code": ""
             },
             "description": "A new story begins in Ophelia Roleplay. Your story starts here.",
-            "updated_at": "2026-12-02T09:24:32Z"
+            "updated_at": "2026-12-03T15:27:10Z"
         },
         "imerp": {
             "ip": "210.247.249.178:30120",
             "code": "zrvmg4",
             "name": "iMe RP",
             "tags": "ime, rp, roleplay",
+            "featured": false,
             "icon": "https://cfx-server-metadata.cfx-services.net/images/be1c4813-568b-48b0-960e-7ab15a1bf6ae",
             "gates": [
                 {
@@ -1483,6 +1536,7 @@
                     "label": "International Gate"
                 }
             ],
+            "cache": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/legacyindonesia/128/3605660_2.png",
                 "id": 11942132,
@@ -1521,15 +1575,17 @@
                 "connect_code": ""
             },
             "description": "iMe Roleplay",
-            "updated_at": "2026-12-02T09:23:38Z"
+            "updated_at": "2026-12-03T15:27:12Z"
         },
         "satucerita": {
             "ip": "49.128.187.118:30120",
             "code": "y9983gm",
             "name": "Satu Cerita Roleplay Indonesia",
             "tags": "roleplay, indonesia",
+            "featured": false,
             "icon": "https://cfx-server-metadata.cfx-services.net/images/da30ab05-0fbb-4ab8-8f1d-2837b81b3737",
             "gates": [],
+            "cache": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/satuceritaroleplay/128/6751197_2.png",
                 "id": 17168377,
@@ -1568,19 +1624,25 @@
                 "connect_code": ""
             },
             "description": "Your Comfort Is Our Priority",
-            "updated_at": "2026-12-02T09:22:19Z"
+            "updated_at": "2026-12-03T15:27:14Z"
         },
         "waktusenja": {
             "ip": "103.42.116.171:30120",
             "code": "oaapj87",
             "name": "WAKTU SENJA ROLEPLAY",
             "tags": "deployer, rp, indonesia",
+            "featured": false,
             "icon": "https://cfx-server-metadata.cfx-services.net/images/2951d6d4-b79d-4c73-a633-c95156052e65",
             "gates": [],
             "cache": [
                 {
                     "label": "Google Drive (Kyogo Team Test)",
-                    "url": "https://drive.google.com/file/d/1AaZJ43Q0ji_j3ckXptoFHYk_B8SgespR/view?usp=sharing"
+                    "url": "https://drive.google.com/file/d/1AaZJ43Q0ji_j3ckXptoFHYk_B8SgespR/view?usp=sharing",
+                    "source": "",
+                    "size": 0,
+                    "sha256": "",
+                    "gamebuild": "",
+                    "updated_at": ""
                 }
             ],
             "owner": {
@@ -1621,15 +1683,17 @@
                 "connect_code": ""
             },
             "description": "Dimana kita semua menikmati waktu luang",
-            "updated_at": "2026-12-02T09:26:58Z"
+            "updated_at": "2026-12-03T15:27:16Z"
         },
         "alurahs": {
             "ip": "103.20.235.213:30120",
             "code": "j447dda",
             "name": "ALURA HIGH SCHOOL",
             "tags": "alura, alurahighschool, aluraroleplay, indonesia, roleplay",
+            "featured": false,
             "icon": "https://cfx-server-metadata.cfx-services.net/images/421dac9e-b725-4807-a299-a3b2a823c681",
             "gates": [],
+            "cache": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/aura_high_school/128/6810010_2.png",
                 "id": 16833589,
@@ -1668,15 +1732,17 @@
                 "connect_code": "9jbv4y"
             },
             "description": "Sekolah jepang",
-            "updated_at": "2026-12-02T09:30:19Z"
+            "updated_at": "2026-12-03T15:27:18Z"
         },
         "narasi": {
             "ip": "https://49.128.187.86:30120/",
             "code": "4ggjqg9",
             "name": "NARASI ROLEPLAY INDONESIA",
             "tags": "roleplay, indonesia, indo",
+            "featured": false,
             "icon": "https://cfx-server-metadata.cfx-services.net/images/36375cb0-6918-4943-a9d0-ac3f4054f06a",
             "gates": [],
+            "cache": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/narasi/128/4584679_2.png",
                 "id": 18864287,
@@ -1715,15 +1781,17 @@
                 "connect_code": ""
             },
             "description": "Your Time. Your Story. Your Narrative.",
-            "updated_at": "2026-12-02T09:31:43Z"
+            "updated_at": "2026-12-03T15:27:20Z"
         },
         "kotabaru": {
             "ip": "49.128.187.126:30120",
             "code": "mez5p7",
             "name": "KOTABARU ROLEPLAY",
             "tags": "rp, roleplay, kbrp, indonesia",
+            "featured": false,
             "icon": "https://cfx-server-metadata.cfx-services.net/images/69e61126-23e1-461d-b9c7-fca3647c8b60",
             "gates": [],
+            "cache": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/kotabaruroleplay/128/4429463_2.png",
                 "id": 5197007,
@@ -1762,15 +1830,17 @@
                 "connect_code": ""
             },
             "description": "let's Make a good community",
-            "updated_at": "2026-12-03T14:57:44Z"
+            "updated_at": "2026-12-03T15:27:22Z"
         },
         "magicalfh": {
             "ip": "104.234.180.139:30120",
             "code": "vqqablk",
             "name": "Magical Fantasy Hollows",
             "tags": "Roleplay, Fantasy, Magical, School, Adventure",
+            "featured": false,
             "icon": "https://cfx-server-metadata.cfx-services.net/images/6711a1eb-40cc-4b25-baca-d07ffa2f4b10",
             "gates": [],
+            "cache": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/lastproject/128/6926666_2.png",
                 "id": 19947118,
@@ -1809,15 +1879,17 @@
                 "connect_code": ""
             },
             "description": "By Last Project Team\n\nDev iQuee",
-            "updated_at": "2026-12-02T09:33:13Z"
+            "updated_at": "2026-12-03T15:27:24Z"
         },
         "dakiarena": {
             "ip": "151.243.226.76:30120",
             "code": "8ee6gm4",
             "name": "DAKI ARENA",
             "tags": "daki arena, arena, pvp, indonesia",
+            "featured": false,
             "icon": "https://cfx-server-metadata.cfx-services.net/images/b521b47f-1150-4696-a1a4-9ca7bf78ffe7",
             "gates": [],
+            "cache": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/daki_ontop/128/3324856_2.png",
                 "id": 9435950,
@@ -1856,15 +1928,17 @@
                 "connect_code": ""
             },
             "description": "Satu Server Satu Keluarga - Server Indonesia",
-            "updated_at": "2026-12-02T09:33:43Z"
+            "updated_at": "2026-12-03T15:27:26Z"
         },
         "paletoraceway": {
             "ip": "38.46.204.186:30120",
             "code": "adla85",
             "name": "PALETO RACEWAY",
             "tags": "freeroam, carmeet, race, indonesia",
+            "featured": false,
             "icon": "https://cfx-server-metadata.cfx-services.net/images/50a682b3-e7c0-4c49-9d2e-048e3b3b6eaf",
             "gates": [],
+            "cache": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/paleto_raceway/128/4584919_2.png",
                 "id": 17985444,
@@ -1903,15 +1977,17 @@
                 "connect_code": ""
             },
             "description": "PALETOBAY FREEROAM",
-            "updated_at": "2026-12-02T09:34:08Z"
+            "updated_at": "2026-12-03T15:27:28Z"
         },
         "satunegeri": {
             "ip": "204.10.193.124:30120",
             "code": "qqqxgxp",
             "name": "SATU NEGERI ROLEPLAY",
             "tags": "default, roleplay, framework, indonesia, esx",
+            "featured": false,
             "icon": "https://cfx-server-metadata.cfx-services.net/images/d874a7f2-e724-408a-a754-a4962fd41009",
             "gates": [],
+            "cache": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/satu_negeri/128/6925030_2.png",
                 "id": 19972033,
@@ -1950,15 +2026,17 @@
                 "connect_code": ""
             },
             "description": "JANGAN LUPA BAHAGIA",
-            "updated_at": "2026-12-02T09:34:26Z"
+            "updated_at": "2026-12-03T15:27:30Z"
         },
         "lumora": {
             "ip": "151.243.226.89:30120",
             "code": "zjovk4d",
             "name": "LUMORA ROLEPLAY",
             "tags": "LMRP, INDONESIA",
+            "featured": false,
             "icon": "https://cfx-server-metadata.cfx-services.net/images/153d6c8f-4406-4393-a0ea-9bae80346862",
             "gates": [],
+            "cache": [],
             "owner": {
                 "avatar": "https://avatars.discourse.org/v4/letter/l/7933a0/128.png",
                 "id": 20091482,
@@ -1997,15 +2075,17 @@
                 "connect_code": ""
             },
             "description": "Make the best story ever!",
-            "updated_at": "2026-12-02T09:34:45Z"
+            "updated_at": "2026-12-03T15:27:32Z"
         },
         "indocrime": {
             "ip": "151.243.226.37:30120",
             "code": "e66mk3b",
             "name": "INDOCRIME ROLEPLAY",
             "tags": "default, qbox",
+            "featured": false,
             "icon": "https://cfx-server-metadata.cfx-services.net/images/c1fbe446-9b4c-4ed8-a358-3fdd91a6f662",
             "gates": [],
+            "cache": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/masjorr/128/6870822_2.png",
                 "id": 15517958,
@@ -2044,15 +2124,17 @@
                 "connect_code": ""
             },
             "description": "INDOCRIME ROLEPLAY",
-            "updated_at": "2026-12-02T09:35:11Z"
+            "updated_at": "2026-12-03T15:27:34Z"
         },
         "have": {
             "ip": "38.46.204.156:33859",
             "code": "j44rv5m",
             "name": "H A V E",
             "tags": "Haveteam, Semuahave, HaveFun, HaveRoleplay",
+            "featured": false,
             "icon": "https://cfx-server-metadata.cfx-services.net/images/05a6421e-d38b-46ca-9817-8a5b9074bdcf",
             "gates": [],
+            "cache": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/riont/128/4966051_2.png",
                 "id": 18609659,
@@ -2091,15 +2173,17 @@
                 "connect_code": ""
             },
             "description": "Semua Wajib HAVE, Kamu Have, Kita Have",
-            "updated_at": "2026-12-02T09:35:28Z"
+            "updated_at": "2026-12-03T15:27:36Z"
         },
         "dprdramaplayer": {
             "ip": "103.253.27.27:30120",
             "code": "leekopj",
             "name": "DPR Drama Player RoleplayIndonesia",
             "tags": "Rakit Mobil • Pet System • Business RP, Indonesia",
+            "featured": false,
             "icon": "https://cfx-server-metadata.cfx-services.net/images/be84cad8-8879-4ac0-bce8-e87da93fc3ee",
             "gates": [],
+            "cache": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/heldan_ariya/128/262476_2.png",
                 "id": 496517,
@@ -2138,15 +2222,17 @@
                 "connect_code": ""
             },
             "description": "Bangun bisnismu sendiri, rakit kendaraan, kembangkan pet, dan ciptakan kehidupanmu di DPR Roleplay!",
-            "updated_at": "2026-12-03T14:58:02Z"
+            "updated_at": "2026-12-03T15:27:38Z"
         },
         "statereborn": {
             "ip": "104.234.180.19:20002",
             "code": "e663qom",
             "name": "STATE REBORN INDONESIA",
             "tags": "#MAMIWxSHIMACU, #SRID, #SRONTOP, #STATEREBORNID, #STATEREBORNRP",
+            "featured": false,
             "icon": "https://cfx-server-metadata.cfx-services.net/images/2285ee79-8837-4523-9fb0-fcb87cc36d6c",
             "gates": [],
+            "cache": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/devstrixx/128/4966271_2.png",
                 "id": 1734692,
@@ -2185,15 +2271,17 @@
                 "connect_code": ""
             },
             "description": "#SRI - MAKE YOUR STORY WITH LOVE",
-            "updated_at": "2026-12-03T14:58:04Z"
+            "updated_at": "2026-12-03T15:27:40Z"
         },
         "thememories": {
             "ip": "31.58.143.102:30120",
             "code": "vgqdp5",
             "name": "#THE MEMORIES",
             "tags": "roleplay, indonesia, survival, couple, home",
+            "featured": false,
             "icon": "https://cfx-server-metadata.cfx-services.net/images/374845ca-922f-4bfc-b548-35346ec3bff1",
             "gates": [],
+            "cache": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/stdserver/128/4979610_2.png",
                 "id": 3872705,
@@ -2232,7 +2320,7 @@
                 "connect_code": ""
             },
             "description": "Roleplay Indonesia • Custom Economy • Active Development • Fresh Start • Beginner Friendly",
-            "updated_at": "2026-12-02T09:37:22Z"
+            "updated_at": "2026-12-03T15:27:42Z"
         }
     }
 }
