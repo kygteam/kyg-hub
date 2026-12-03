@@ -9,18 +9,32 @@
                 "developer_team": "Kyogo Development Team"
             },
             "latest_release": {
-                "version": "1.1.0",
-                "pub_date": "2026-12-02T11:57:59Z",
-                "notes": "• Update check: see new versions and what's new, and download them on Discord\n• System tray: close or minimize to tray, and join a favorite server from the tray menu\n• Resizable window that remembers its size and position, plus a collapsible sidebar\n• Storage Cleaner rebuilt: FiveM, RedM and Windows sections with 16 items to clean\n• DNS Manager rebuilt: a real speed test suggests the fastest DNS for you, plus your own DNS and IPv6 support\n• Switching DNS asks for administrator permission only once and checks that it worked\n• Fixed: \"Back to automatic\" in DNS Manager",
+                "version": "1.2.0",
+                "pub_date": "2026-12-03T13:45:07Z",
+                "notes": "• One-click update: \"Update now\" downloads the new version, checks that the Kyogo Team published it, and restarts KyoFive. Your settings stay as they are.\n• From this version on, you never have to download updates from Discord by hand again.",
                 "is_critical_update": false,
                 "min_supported_version": "1.0.0"
             },
             "distribution": {
-                "discord_channel_id": "1440818602625335386",
+                "discord_channel_id": "1507068457676439622",
                 "discord_message_id": "1507068457676439622",
-                "download_url": "https://discord.com/channels/1356249888802734132/1507068457676439622"
+                "download_url": "https://discord.com/channels/1356249888802734132/1507068457676439622",
+                "update": {
+                    "version": "1.2.0",
+                    "url": "https://raw.githubusercontent.com/kygteam/kyg-hub/main/kyofive_tools_v2/kyofive_tools_v2_1.2.0.zip",
+                    "sha256": "9f939fe97af65e4931789ce4b1cb6e69544070c5a0df5ce298a612a26a066423",
+                    "size": 6091386,
+                    "signature": "5CMswRB03cvGpUHX/3hTQ229CKSBNzKDQlC2KPzMGaVuvUc7HkSdW8xSN5HLV+IFVQDLsi9o7GZuGe5j3+YmAQ=="
+                }
             },
             "releases": [
+                {
+                    "version": "1.2.0",
+                    "pub_date": "2026-12-03T13:45:07Z",
+                    "notes": "• One-click update: \"Update now\" downloads the new version, checks that the Kyogo Team published it, and restarts KyoFive. Your settings stay as they are.\n• From this version on, you never have to download updates from Discord by hand again.",
+                    "is_critical_update": false,
+                    "min_supported_version": "1.0.0"
+                },
                 {
                     "version": "1.1.0",
                     "pub_date": "2026-12-02T11:57:59Z",
