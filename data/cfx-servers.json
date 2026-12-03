@@ -782,7 +782,7 @@
             "code": "g6brx9",
             "name": "Solaris Roleplay",
             "tags": "default, deployer, qbox",
-            "featured": true,
+            "featured": false,
             "icon": "https://cfx-server-metadata.cfx-services.net/images/168c37ea-1347-4ff1-9c65-ceba55ca4b5c",
             "gates": [],
             "cache": [],
@@ -1670,17 +1670,7 @@
             "featured": false,
             "icon": "https://cfx-server-metadata.cfx-services.net/images/2951d6d4-b79d-4c73-a633-c95156052e65",
             "gates": [],
-            "cache": [
-                {
-                    "label": "Google Drive (Kyogo Team Test)",
-                    "url": "https://drive.google.com/file/d/1AaZJ43Q0ji_j3ckXptoFHYk_B8SgespR/view?usp=sharing",
-                    "source": "kyogo",
-                    "size": 1459769575,
-                    "sha256": "e2b4f0ce039d1cd7c1edc129559cc5f534803989453a62282285e74846997cf2",
-                    "gamebuild": "3258",
-                    "updated_at": "2026-12-03"
-                }
-            ],
+            "cache": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/waktusenja/128/6898539_2.png",
                 "id": 12912066,
