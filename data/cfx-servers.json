@@ -1638,11 +1638,11 @@
                 {
                     "label": "Google Drive (Kyogo Team Test)",
                     "url": "https://drive.google.com/file/d/1AaZJ43Q0ji_j3ckXptoFHYk_B8SgespR/view?usp=sharing",
-                    "source": "",
-                    "size": 0,
-                    "sha256": "",
-                    "gamebuild": "",
-                    "updated_at": ""
+                    "source": "kyogo",
+                    "size": 1459769575,
+                    "sha256": "e2b4f0ce039d1cd7c1edc129559cc5f534803989453a62282285e74846997cf2",
+                    "gamebuild": "3258",
+                    "updated_at": "2026-12-03"
                 }
             ],
             "owner": {
