@@ -10,8 +10,8 @@
     "version": "0.1.1"
   },
   "kyogo_dock": {
-    "notes": "update versioning and enhance version response structures for Apache, PHP, MySQL, and FXServer",
-    "pub_date": "2026-05-23T16:12:58Z",
-    "version": "0.1.2"
+    "notes": "Big update: Kyogo Dock is now a portable, Laragon-style server manager.\n• New look: sidebar pages and a Settings page\n• One-click PHP, MariaDB and Node.js downloads; Composer included\n• New site: blank or Laravel with its own database, served at <name>.test\n• Databases page: backups, restore, import, root password, HeidiSQL\n• Tray menu, Start with Windows, log viewer, PHP extensions, Reset",
+    "pub_date": "2026-12-03T08:22:42Z",
+    "version": "0.2.0"
   }
 }
