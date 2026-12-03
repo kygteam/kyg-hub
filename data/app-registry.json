@@ -78,12 +78,18 @@
                 "developer_team": "Kyogo Development Team"
             },
             "latest_release": {
-                "version": "0.2.0",
-                "pub_date": "2026-12-03T08:22:42Z",
-                "notes": "Big update: Kyogo Dock is now a portable, Laragon-style server manager.\n• New look: sidebar pages and a Settings page\n• One-click PHP, MariaDB and Node.js downloads; Composer included\n• New site: blank or Laravel with its own database, served at <name>.test\n• Databases page: backups, restore, import, root password, HeidiSQL\n• Tray menu, Start with Windows, log viewer, PHP extensions, Reset",
-                "is_critical_update": true
+                "version": "0.2.5",
+                "pub_date": "2026-12-03T12:54:40Z",
+                "notes": "The biggest update so far: Kyogo Dock is now a portable, Laragon-style server manager.\n- New look: Dashboard, Sites, Databases, Logs and Settings pages.\n- Download and update PHP, MariaDB, Node.js and Python in one click; Composer included.\n- New site: Blank or Laravel, with its own database and a <name>.test address.\n- Databases page with backups, restore and import; optional MySQL root password; HeidiSQL.\n- FXServer console inside the app, with the txAdmin PIN on the Dashboard.\n- Network & Ports: open the game server port in Windows Firewall with one click.\n- From now on, Kyogo Dock updates itself: just click Update.",
+                "is_critical_update": false
             },
             "releases": [
+                {
+                    "version": "0.2.5",
+                    "pub_date": "2026-12-03T12:54:40Z",
+                    "notes": "The biggest update so far: Kyogo Dock is now a portable, Laragon-style server manager.\n- New look: Dashboard, Sites, Databases, Logs and Settings pages.\n- Download and update PHP, MariaDB, Node.js and Python in one click; Composer included.\n- New site: Blank or Laravel, with its own database and a <name>.test address.\n- Databases page with backups, restore and import; optional MySQL root password; HeidiSQL.\n- FXServer console inside the app, with the txAdmin PIN on the Dashboard.\n- Network & Ports: open the game server port in Windows Firewall with one click.\n- From now on, Kyogo Dock updates itself: just click Update.",
+                    "is_critical_update": false
+                },
                 {
                     "version": "0.2.0",
                     "pub_date": "2026-12-03T08:22:42Z",
@@ -100,7 +106,14 @@
             "distribution": {
                 "discord_channel_id": "",
                 "discord_message_id": "",
-                "download_url": ""
+                "download_url": "https://discord.gg/bfdmZCNmMp",
+                "update": {
+                    "version": "0.2.5",
+                    "url": "https://raw.githubusercontent.com/kygteam/kyg-hub/main/kyogo_dock/kyogo_dock_0.2.5.zip",
+                    "sha256": "da44b5b756a9db17552cc36369dd249e948acb8ba832f7d0735efe556a63a2b5",
+                    "size": 6099290,
+                    "signature": "HMreY5VmA4If826JAxMd4E4AUljT6PVMDuEci+7079z3On1bbiqWZjfIYUmvHIKYOx5aVaIA8kWUaySki02+DA=="
+                }
             }
         }
     }
