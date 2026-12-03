@@ -1714,7 +1714,7 @@
             "updated_at": "2026-12-02T09:31:43Z"
         },
         "kotabaru": {
-            "ip": "182.253.123.195:30120",
+            "ip": "49.128.187.126:30120",
             "code": "mez5p7",
             "name": "KOTABARU ROLEPLAY",
             "tags": "rp, roleplay, kbrp, indonesia",
@@ -1745,20 +1745,20 @@
                     "name": "Platinum"
                 },
                 "framework": "Qbox Project",
-                "poolsizes": "{\"AnimStore\":5000,\"TxdStore\":50000}",
+                "poolsizes": "{\"AnimStore\":20480,\"TxdStore\":50000}",
                 "gamebuild": "3258",
                 "pure_level": {
                     "type": "0",
                     "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
                 },
-                "max_players": 8
+                "max_players": 368
             },
             "development": {
                 "connect_ip": "",
                 "connect_code": ""
             },
             "description": "let's Make a good community",
-            "updated_at": "2026-12-02T09:32:53Z"
+            "updated_at": "2026-12-03T14:57:44Z"
         },
         "magicalfh": {
             "ip": "104.234.180.139:30120",
@@ -2092,8 +2092,8 @@
         "dprdramaplayer": {
             "ip": "103.253.27.27:30120",
             "code": "leekopj",
-            "name": "DPR Drama Player Roleplay",
-            "tags": "Rakit Mobil • Pet System • Business RP",
+            "name": "DPR Drama Player RoleplayIndonesia",
+            "tags": "Rakit Mobil • Pet System • Business RP, Indonesia",
             "icon": "https://cfx-server-metadata.cfx-services.net/images/be84cad8-8879-4ac0-bce8-e87da93fc3ee",
             "gates": [],
             "owner": {
@@ -2134,7 +2134,7 @@
                 "connect_code": ""
             },
             "description": "Bangun bisnismu sendiri, rakit kendaraan, kembangkan pet, dan ciptakan kehidupanmu di DPR Roleplay!",
-            "updated_at": "2026-12-02T09:35:51Z"
+            "updated_at": "2026-12-03T14:58:02Z"
         },
         "statereborn": {
             "ip": "104.234.180.19:20002",
@@ -2158,7 +2158,7 @@
                 "discord": "http://discord.gg/syxddAdbgY",
                 "youtube": "",
                 "instagram": "",
-                "public_feed": ""
+                "public_feed": "mikeee@fivem.social"
             },
             "details": {
                 "locale": "id-ID",
@@ -2181,7 +2181,7 @@
                 "connect_code": ""
             },
             "description": "#SRI - MAKE YOUR STORY WITH LOVE",
-            "updated_at": "2026-12-02T09:36:06Z"
+            "updated_at": "2026-12-03T14:58:04Z"
         },
         "thememories": {
             "ip": "31.58.143.102:30120",
