@@ -146,29 +146,29 @@
             },
             "development": {
                 "connect_ip": "",
-                "connect_code": ""
+                "connect_code": "oaardlr"
             },
             "description": "Brand New Day",
             "updated_at": "2026-12-03T15:26:12Z"
         },
         "satumimpi": {
             "ip": "49.128.187.46:30120",
-            "code": "6gk4e4",
-            "name": "Satu Mimpi Roleplay",
-            "tags": "roleplay, satumimpi, indonesia, indo, SM, Satu Mimpi",
+            "code": "3e3gdb",
+            "name": "Satu Mimpi",
+            "tags": "roleplay, satumimpi, indonesia, indo, SM",
             "featured": false,
-            "icon": "https://cfx-server-metadata.cfx-services.net/images/c34b6ec6-ceab-449d-ba12-53185753585c",
+            "icon": "https://cfx-server-metadata.cfx-services.net/images/8a7d7375-ff06-46c6-8840-812c0f836463",
             "gates": [],
             "cache": [],
             "owner": {
-                "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/satumimpi/128/4588832_2.png",
-                "id": 17407184,
-                "name": "SatuMimpi",
-                "profile": "https://forum.cfx.re/u/SatuMimpi"
+                "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/satumimpiroleplay/128/4966244_2.png",
+                "id": 17836221,
+                "name": "SatuMimpiRoleplay",
+                "profile": "https://forum.cfx.re/u/SatuMimpiRoleplay"
             },
             "banner": {
                 "connecting": "https://r2.fivemanage.com/czuZLG3uaQe5BXO15Kkdq/connect.gif",
-                "detail": "https://cfx-server-metadata.cfx-services.net/images/d5f16734-932c-4589-985d-0a34eb4c4369"
+                "detail": "https://cfx-server-metadata.cfx-services.net/images/bb603b44-1b71-4cd4-80a5-1403b4f94b56"
             },
             "social": {
                 "tiktok": "http://tiktok.com/@satumimpiroleplay",
@@ -192,14 +192,14 @@
                     "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
                 },
                 "max_players": 2048,
-                "peak_players": 0
+                "peak_players": 1052
             },
             "development": {
                 "connect_ip": "",
                 "connect_code": ""
             },
             "description": "Dream Big Live Twice",
-            "updated_at": "2026-12-02T09:24:55Z"
+            "updated_at": "2026-12-04T04:44:57Z"
         },
         "jing": {
             "ip": "204.10.193.102:30121",
@@ -622,7 +622,7 @@
             },
             "development": {
                 "connect_ip": "",
-                "connect_code": ""
+                "connect_code": "q9zqbp"
             },
             "description": "Tempat Dimana Imajinasi Jadi Nyata.",
             "updated_at": "2026-12-03T15:26:32Z"
@@ -822,7 +822,7 @@
             },
             "development": {
                 "connect_ip": "",
-                "connect_code": ""
+                "connect_code": "da5dzj"
             },
             "description": "New Story",
             "updated_at": "2026-12-02T09:25:02Z"
