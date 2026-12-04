@@ -2371,6 +2371,56 @@
             },
             "description": "Roleplay Indonesia • Custom Economy • Active Development • Fresh Start • Beginner Friendly",
             "updated_at": "2026-12-03T15:27:42Z"
+        },
+        "ruangcerita": {
+            "ip": "31.58.143.110:30120",
+            "code": "a4x4bdz",
+            "name": "RUANG CERITA",
+            "tags": "rc_core, new",
+            "featured": false,
+            "icon": "https://cfx-server-metadata.cfx-services.net/images/d0039628-fb47-4ba4-88e1-fa7cc14b8a5b",
+            "gates": [],
+            "cache": [],
+            "owner": {
+                "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/ruangcerita/128/7049685_2.png",
+                "id": 14169929,
+                "name": "RUANGCERITA",
+                "profile": "https://forum.cfx.re/u/RUANGCERITA"
+            },
+            "banner": {
+                "connecting": "",
+                "detail": "https://cfx-server-metadata.cfx-services.net/images/dcdc42c4-d36f-4253-a35a-15013a946dc0"
+            },
+            "social": {
+                "tiktok": "",
+                "discord": "https://discord.gg/ruangcerita",
+                "youtube": "",
+                "instagram": "",
+                "public_feed": "ruang_ceritaa@fivem.social"
+            },
+            "details": {
+                "locale": "id-ID",
+                "onesync": "true",
+                "package": {
+                    "code": "pt",
+                    "name": "Platinum"
+                },
+                "framework": "QBCore",
+                "poolsizes": "{\"AnimStore\":20480,\"AttachmentExtension\":430,\"CMoveObject\":600,\"EntityDescPool\":20480,\"FragmentStore\":14000,\"InteriorProxy\":450,\"LightEntity\":1000,\"Object\":2000,\"ObjectIntelligence\":512,\"OcclusionInteriorInfo\":20,\"OcclusionPathNode\":5000,\"OcclusionPortalEntity\":750,\"OcclusionPortalInfo\":750,\"PortalInst\":225,\"ScaleformStore\":200,\"StaticBounds\":5000,\"netGameEvent\":400}",
+                "gamebuild": "2944",
+                "pure_level": {
+                    "type": "0",
+                    "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
+                },
+                "max_players": 600,
+                "peak_players": 10
+            },
+            "development": {
+                "connect_ip": "",
+                "connect_code": ""
+            },
+            "description": "RUANG CERITA — Ruang terbaik untuk berekspresi.",
+            "updated_at": "2026-12-04T14:30:13Z"
         }
     }
 }
