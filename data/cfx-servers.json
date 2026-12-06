@@ -8,7 +8,20 @@
             "tags": "#ANAKNYONYABOSS, #ASESTATEROLEPLAY, #ASESTATERP, roleplay, indonesia, indo",
             "featured": false,
             "icon": "https://cfx-server-metadata.cfx-services.net/images/ccd306d9-0416-4345-9ac2-c634fa9ff04d",
-            "gates": [],
+            "gates": [
+                {
+                    "endpoint": "cfx-ase-sg.raznar.net",
+                    "label": "International"
+                },
+                {
+                    "endpoint": "cfx-ase-indo.raznar.net",
+                    "label": "Domestic"
+                },
+                {
+                    "endpoint": "play.asestaterp.com",
+                    "label": "Main"
+                }
+            ],
             "cache": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/asestate/128/6465473_2.png",
@@ -537,7 +550,17 @@
             "featured": false,
             "icon": "https://cfx-server-metadata.cfx-services.net/images/2999cfc6-c607-4b18-a7df-1372a210b47e",
             "gates": [],
-            "cache": [],
+            "cache": [
+                {
+                    "label": "Google Drive (by Bunny.)",
+                    "url": "https://drive.google.com/file/d/1IgdT37ZJL-VFqRFCLcL_x5U9bu5xorIn/view?usp=sharing",
+                    "source": "server",
+                    "size": 18338416156,
+                    "sha256": "4a09318558deec626ed23d3d2eb86f85972a0b88ec551ed9dc653170a1d6be8b",
+                    "gamebuild": "3258",
+                    "updated_at": "2026-11-24"
+                }
+            ],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/adsdas05/128/6280593_2.png",
                 "id": 7486916,
@@ -1276,7 +1299,16 @@
             "tags": "roleplay, rp, indonesia, indo, malaysia, malay",
             "featured": false,
             "icon": "https://cfx-server-metadata.cfx-services.net/images/7114644e-0c1d-4c8f-83a9-6b7ea2c5f774",
-            "gates": [],
+            "gates": [
+                {
+                    "endpoint": "fivem.kotakitarp.id",
+                    "label": "Main"
+                },
+                {
+                    "endpoint": "fivem2.kotakitarp.id",
+                    "label": "Proxy"
+                }
+            ],
             "cache": [],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/kotakitarp/128/1755492_2.png",
