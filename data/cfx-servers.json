@@ -463,8 +463,31 @@
             "tags": "INDONESIA, ROLEPLAY, RP, DKRP, DUNIAKITAROLEPLAY",
             "featured": false,
             "icon": "https://cfx-server-metadata.cfx-services.net/images/c6505236-2175-4b90-870a-7e42111467dd",
-            "gates": [],
-            "cache": [],
+            "gates": [
+                {
+                    "endpoint": "utama.duniakitarp.id",
+                    "label": "Main"
+                },
+                {
+                    "endpoint": "alternate.duniakitarp.id",
+                    "label": "Alternate"
+                },
+                {
+                    "endpoint": "inter.duniakitarp.id",
+                    "label": "International"
+                }
+            ],
+            "cache": [
+                {
+                    "label": "Google Drive (by DK - JOY)",
+                    "url": "https://drive.google.com/file/d/1qDruSmoDiJyXvW08dBLJnR3nQsDntjg7/view?usp=sharing",
+                    "source": "server",
+                    "size": 19791569054,
+                    "sha256": "c5512ab2d3fa7c72834c7d479aba9d4ae81da3a671c5dc788c5476692446417d",
+                    "gamebuild": "2944",
+                    "updated_at": "2026-12-03"
+                }
+            ],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/duniakita/128/6995956_2.png",
                 "id": 8046649,
