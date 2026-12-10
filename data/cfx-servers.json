@@ -158,7 +158,7 @@
                 "peak_players": 16
             },
             "development": {
-                "connect_ip": "",
+                "connect_ip": "152.42.246.246:30120",
                 "connect_code": "oaardlr"
             },
             "description": "Brand New Day",
@@ -667,7 +667,7 @@
                 "peak_players": 310
             },
             "development": {
-                "connect_ip": "",
+                "connect_ip": "49.128.187.178:30140",
                 "connect_code": "q9zqbp"
             },
             "description": "Tempat Dimana Imajinasi Jadi Nyata.",
@@ -877,7 +877,7 @@
                 "peak_players": 60
             },
             "development": {
-                "connect_ip": "",
+                "connect_ip": "151.243.226.94:30110",
                 "connect_code": "da5dzj"
             },
             "description": "New Story",
@@ -2476,6 +2476,106 @@
             },
             "description": "RUANG CERITA — Ruang terbaik untuk berekspresi.",
             "updated_at": "2026-12-04T14:30:13Z"
+        },
+        "moonvera": {
+            "ip": "38.46.204.71:30120",
+            "code": "6mme9kj",
+            "name": "MOONVERA ROLEPLAY",
+            "tags": "default, deployer, moonvera",
+            "featured": false,
+            "icon": "https://cfx-server-metadata.cfx-services.net/images/eaa27f6f-371f-4435-8c92-463b37c1782c",
+            "gates": [],
+            "cache": [],
+            "owner": {
+                "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/moonvera.id/128/6993823_2.png",
+                "id": 18674250,
+                "name": "moonvera.id",
+                "profile": "https://forum.cfx.re/u/moonvera.id"
+            },
+            "banner": {
+                "connecting": "",
+                "detail": "https://cfx-server-metadata.cfx-services.net/images/0ac276ff-8146-42d3-a55c-eb16ec4f2bf8"
+            },
+            "social": {
+                "tiktok": "",
+                "discord": "https://discord.gg/G2vUvpThgG",
+                "youtube": "",
+                "instagram": "",
+                "public_feed": ""
+            },
+            "details": {
+                "locale": "id-ID",
+                "onesync": "true",
+                "package": {
+                    "code": "au",
+                    "name": "Aurum"
+                },
+                "framework": "Qbox Project",
+                "poolsizes": "{\"AnimStore\":20480,\"FragmentStore\":14000,\"TxdStore\":48000}",
+                "gamebuild": "3095",
+                "pure_level": {
+                    "type": "0",
+                    "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
+                },
+                "max_players": 120,
+                "peak_players": 1
+            },
+            "development": {
+                "connect_ip": "103.179.44.250:30120",
+                "connect_code": "lem8a34"
+            },
+            "description": "Hadirmu Menjadi Bagian dari Cerita.",
+            "updated_at": "2026-12-10T12:40:12Z"
+        },
+        "arunarp": {
+            "ip": "31.58.143.43:30120",
+            "code": "7bb68ya",
+            "name": "Aruna Roleplay",
+            "tags": "aruna, qbox, roleplay, rp, indo",
+            "featured": false,
+            "icon": "https://cfx-server-metadata.cfx-services.net/images/3e18632e-8a3b-456b-9314-8a67ed55916a",
+            "gates": [],
+            "cache": [],
+            "owner": {
+                "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/arunaroleplay/128/88909_2.png",
+                "id": 229193,
+                "name": "ArunaRoleplay",
+                "profile": "https://forum.cfx.re/u/ArunaRoleplay"
+            },
+            "banner": {
+                "connecting": "https://r2.fivemanage.com/Kh3NITBhJCnAYt15wvaMs/ARUNA_RP.gif",
+                "detail": ""
+            },
+            "social": {
+                "tiktok": "",
+                "discord": "https://discord.gg/xcjuDfkrb3",
+                "youtube": "",
+                "instagram": "",
+                "public_feed": ""
+            },
+            "details": {
+                "locale": "id-ID",
+                "onesync": "true",
+                "package": {
+                    "code": "pt",
+                    "name": "Platinum"
+                },
+                "framework": "Qbox Project",
+                "poolsizes": "{\"AnimStore\":20000,\"TxdStore\":48000}",
+                "gamebuild": "3258",
+                "pure_level": {
+                    "type": "0",
+                    "description": "You can freely use any custom graphics (like NVE or QuantV), weapon sounds, custom crosshairs, and visual kill effects."
+                },
+                "max_players": 777,
+                "peak_players": 24
+            },
+            "development": {
+                "connect_ip": "114.12.9.248:30120",
+                "connect_code": "leezkav"
+            },
+            "description": "A new dawn awaits – build your story, find your warmth, and chase your adventure.",
+            "updated_at": "2026-12-10T12:45:15Z"
         }
     }
 }
