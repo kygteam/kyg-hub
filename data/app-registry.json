@@ -9,9 +9,9 @@
                 "developer_team": "Kyogo Development Team"
             },
             "latest_release": {
-                "version": "1.4.0",
-                "pub_date": "2026-12-10T14:51:20Z",
-                "notes": "• Fresh look: System Overview, Servers, Caches, Repair, Crash Reports and Settings are redesigned. Servers are grouped into Featured, Favorites and All servers, and the list shows when it was last synced.\n• Backup & move (Settings): save your settings, favorites, player names, Client Config and Graphics in one file, and restore them after reinstalling Windows or on a new PC.\n• Find a player (Servers): search who's online across your favorite servers, the ones you've played, or all of them, and join them in one click.\n• Per server: pick a graphics preset for each server in the join window, and keep each server's keybinds apart (Client Config → Keybinds) so they no longer mix.\n• Repair: run FiveM on your laptop's graphics card instead of the weaker one, check your microphone for voice chat, add a Windows Defender exclusion for faster loading, and see if FiveM sits on a slow hard drive.\n• Crash Reports: one-click fixes for common crashes, and \"Share for support\" copies one Discord-ready message with your crash and PC details.\n• Caches: clean up caches of servers you haven't played for a while, see how much space caches take on your drive, and where the folders are. Sizes no longer show 0 MB when FiveM is installed outside the default folder.\n• Also: share your crosshair with a code, reset buttons in Client Config, a warning when a server needs a game build you haven't downloaded, local servers on any port, the server list checks for updates every hour, and faster Servers and Caches pages.",
+                "version": "1.5.0",
+                "pub_date": "2026-12-12T06:03:27Z",
+                "notes": "• Game Sessions (new page under FiveM): after you play, see how your PC, internet and the server did: CPU, RAM, graphics memory, GPU temperature, Wi-Fi signal, internet and server ping, loading time and crashes. Problems are explained with what to do about them. Sessions are kept for 30 days, with a weekly summary.\n• Loading help: if a server refuses downloads while you load in, KyoFive warns you right away instead of letting you wait half an hour. When the problem is on the server's side, \"Copy for server staff\" makes a Discord-ready report.\n• Rockstar Editor (new page under FiveM): see your clips and projects, clean up clips no project uses, and share a project with its clips as one file your friends can import.\n• Gallery (new, under PC Tools): browse your Pictures, Videos and game captures, view them full size, and copy a screenshot straight into Discord.\n• Game Boost (Repair): switches to a performance power mode while you play and can close apps you pick, then puts everything back when the game closes.\n• Repair: checks your RAM and page file, with a one-click fix when the page file is too small or turned off.\n• Start with Windows (Settings): KyoFive opens in the tray when Windows starts, so every session gets its report.\n• Also: a warning in the join window when your drive is low on space, Storage Cleaner shows how much space editor clips take, and cleaner scrollbars that only appear while you scroll.",
                 "is_critical_update": false,
                 "min_supported_version": "1.0.0"
             },
@@ -20,14 +20,21 @@
                 "discord_message_id": "1507068457676439622",
                 "download_url": "https://discord.com/channels/1356249888802734132/1507068457676439622",
                 "update": {
-                    "version": "1.4.0",
-                    "url": "https://raw.githubusercontent.com/kygteam/kyg-hub/main/kyofive_tools_v2/kyofive_tools_v2_1.4.0.zip",
-                    "sha256": "954934ece2e38a31e1ba61db3abaf51eccf68b33b4f9bcf4df13766adf6f4659",
-                    "size": 6617099,
-                    "signature": "IhlMWPTaG/HSyFBrBcyOqHMz3bhcu0HNfxBIZvSj+OP2LBsNxDXlim9+VUjPH+dF2dBQvHZM+PkNKkPnf7mUAw=="
+                    "version": "1.5.0",
+                    "url": "https://raw.githubusercontent.com/kygteam/kyg-hub/main/kyofive_tools_v2/kyofive_tools_v2_1.5.0.zip",
+                    "sha256": "bdc29bf1bbed3fcdbb58e3393e34834b9af92f9391df3e468f49f937371a3a78",
+                    "size": 6963793,
+                    "signature": "Q4NmnEodZninxC+I8bDB9O43EFvW3xqHuVTmjb98x8ZjIbYGoltFlHAz4l358hX/Br2kzr1+oYVYSI0U+WS9Cw=="
                 }
             },
             "releases": [
+                {
+                    "version": "1.5.0",
+                    "pub_date": "2026-12-12T06:03:27Z",
+                    "notes": "• Game Sessions (new page under FiveM): after you play, see how your PC, internet and the server did: CPU, RAM, graphics memory, GPU temperature, Wi-Fi signal, internet and server ping, loading time and crashes. Problems are explained with what to do about them. Sessions are kept for 30 days, with a weekly summary.\n• Loading help: if a server refuses downloads while you load in, KyoFive warns you right away instead of letting you wait half an hour. When the problem is on the server's side, \"Copy for server staff\" makes a Discord-ready report.\n• Rockstar Editor (new page under FiveM): see your clips and projects, clean up clips no project uses, and share a project with its clips as one file your friends can import.\n• Gallery (new, under PC Tools): browse your Pictures, Videos and game captures, view them full size, and copy a screenshot straight into Discord.\n• Game Boost (Repair): switches to a performance power mode while you play and can close apps you pick, then puts everything back when the game closes.\n• Repair: checks your RAM and page file, with a one-click fix when the page file is too small or turned off.\n• Start with Windows (Settings): KyoFive opens in the tray when Windows starts, so every session gets its report.\n• Also: a warning in the join window when your drive is low on space, Storage Cleaner shows how much space editor clips take, and cleaner scrollbars that only appear while you scroll.",
+                    "is_critical_update": false,
+                    "min_supported_version": "1.0.0"
+                },
                 {
                     "version": "1.4.0",
                     "pub_date": "2026-12-10T14:51:20Z",
