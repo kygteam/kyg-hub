@@ -428,6 +428,705 @@
           "text": "Dirgahayu Republik Indonesia！与印尼玩家一起庆祝。"
         }
       }
+    },
+    {
+      "id": "isra-miraj",
+      "when": {
+        "islamic": {
+          "month": 7,
+          "from": 27,
+          "to": 28
+        }
+      },
+      "effect": "sparkles",
+      "theme": "green",
+      "icon": "fa-kaaba",
+      "badge": "fa-moon",
+      "priority": 36,
+      "text": {
+        "en": {
+          "title": "Isra Mi'raj",
+          "text": "Commemorating the Prophet Muhammad's night journey. A blessed day to everyone observing it."
+        },
+        "id": {
+          "title": "Isra Mi'raj Nabi Muhammad SAW",
+          "text": "Memperingati perjalanan malam Nabi Muhammad SAW. Semoga penuh berkah."
+        },
+        "ms": {
+          "title": "Israk dan Mikraj",
+          "text": "Memperingati perjalanan malam Nabi Muhammad SAW. Semoga hari ini penuh keberkatan."
+        },
+        "ja": {
+          "title": "イスラー・ミウラージュ",
+          "text": "預言者ムハンマドの夜の旅を記念する日。祝福に満ちた一日を。"
+        },
+        "zh": {
+          "title": "登霄节",
+          "text": "纪念先知穆罕默德的夜行登霄。愿这一天充满祝福。"
+        }
+      }
+    },
+    {
+      "id": "islamic-new-year",
+      "when": {
+        "islamic": {
+          "month": 1,
+          "from": 1,
+          "to": 2
+        }
+      },
+      "effect": "lanterns",
+      "theme": "green",
+      "icon": "fa-moon",
+      "badge": "fa-star-and-crescent",
+      "priority": 36,
+      "text": {
+        "en": {
+          "title": "Happy Islamic New Year!",
+          "text": "A new Hijri year begins. Wishing everyone a year full of blessings."
+        },
+        "id": {
+          "title": "Selamat Tahun Baru Islam!",
+          "text": "Tahun Baru Hijriah telah tiba. Semoga tahun ini penuh berkah."
+        },
+        "ms": {
+          "title": "Salam Maal Hijrah!",
+          "text": "Tahun baharu Hijrah bermula. Semoga tahun ini penuh keberkatan."
+        },
+        "ja": {
+          "title": "イスラム新年おめでとう！",
+          "text": "新しいヒジュラ暦の年が始まります。祝福に満ちた一年を。"
+        },
+        "zh": {
+          "title": "伊斯兰新年快乐！",
+          "text": "新的伊斯兰历年开始了。愿新的一年充满祝福。"
+        }
+      }
+    },
+    {
+      "id": "maulid-nabi",
+      "when": {
+        "islamic": {
+          "month": 3,
+          "from": 12,
+          "to": 13
+        }
+      },
+      "effect": "sparkles",
+      "theme": "green",
+      "icon": "fa-star-and-crescent",
+      "badge": "fa-moon",
+      "priority": 36,
+      "text": {
+        "en": {
+          "title": "Mawlid an-Nabi",
+          "text": "Celebrating the birth of the Prophet Muhammad. Peace and blessings to all observing."
+        },
+        "id": {
+          "title": "Maulid Nabi Muhammad SAW",
+          "text": "Memperingati kelahiran Nabi Muhammad SAW. Semoga kita selalu meneladani akhlaknya."
+        },
+        "ms": {
+          "title": "Maulidur Rasul",
+          "text": "Meraikan kelahiran Nabi Muhammad SAW. Salam dan keberkatan buat semua."
+        },
+        "ja": {
+          "title": "マウリド（預言者生誕祭）",
+          "text": "預言者ムハンマドの生誕を祝う日。平安と祝福がありますように。"
+        },
+        "zh": {
+          "title": "圣纪节",
+          "text": "纪念先知穆罕默德的诞辰。愿平安与祝福同在。"
+        }
+      }
+    },
+    {
+      "id": "nyepi",
+      "when": {
+        "dates": [
+          [
+            "2027-03-08",
+            "2027-03-08"
+          ],
+          [
+            "2028-03-26",
+            "2028-03-26"
+          ]
+        ]
+      },
+      "effect": "none",
+      "theme": "blue",
+      "icon": "fa-hands-praying",
+      "badge": "fa-moon",
+      "priority": 36,
+      "text": {
+        "en": {
+          "title": "Happy Nyepi",
+          "text": "The Balinese Day of Silence and Saka New Year. A peaceful day of reflection to everyone observing."
+        },
+        "id": {
+          "title": "Selamat Hari Raya Nyepi",
+          "text": "Tahun Baru Saka. Selamat menjalankan Catur Brata Penyepian dengan damai."
+        },
+        "ms": {
+          "title": "Selamat Hari Raya Nyepi",
+          "text": "Hari Sunyi Bali dan Tahun Baru Saka. Hari yang tenang untuk bermuhasabah."
+        },
+        "ja": {
+          "title": "ニュピおめでとう",
+          "text": "バリの「静寂の日」とサカ暦の新年。穏やかな内省の一日を。"
+        },
+        "zh": {
+          "title": "静居日快乐",
+          "text": "巴厘岛的静居日与萨卡新年。愿你度过宁静的一天。"
+        }
+      }
+    },
+    {
+      "id": "waisak",
+      "when": {
+        "dates": [
+          [
+            "2027-05-19",
+            "2027-05-20"
+          ],
+          [
+            "2028-05-09",
+            "2028-05-09"
+          ]
+        ]
+      },
+      "effect": "lanterns",
+      "theme": "gold",
+      "icon": "fa-dharmachakra",
+      "badge": "fa-star",
+      "priority": 36,
+      "text": {
+        "en": {
+          "title": "Happy Vesak!",
+          "text": "Celebrating the birth, enlightenment and passing of the Buddha. May all beings be happy."
+        },
+        "id": {
+          "title": "Selamat Hari Raya Waisak!",
+          "text": "Semoga semua makhluk hidup berbahagia. Sabbe satta bhavantu sukhitatta."
+        },
+        "ms": {
+          "title": "Selamat Hari Wesak!",
+          "text": "Meraikan kelahiran, pencerahan dan pemergian Buddha. Semoga semua makhluk berbahagia."
+        },
+        "ja": {
+          "title": "ウェーサク祭おめでとう！",
+          "text": "仏陀の誕生・悟り・入滅を祝う日。生きとし生けるものが幸せでありますように。"
+        },
+        "zh": {
+          "title": "卫塞节快乐！",
+          "text": "纪念佛陀的诞生、成道与涅槃。愿一切众生安乐。"
+        }
+      }
+    },
+    {
+      "id": "ascension-day",
+      "when": {
+        "easter": [
+          39,
+          39
+        ]
+      },
+      "effect": "sparkles",
+      "theme": "blue",
+      "icon": "fa-cross",
+      "badge": "fa-dove",
+      "priority": 36,
+      "text": {
+        "en": {
+          "title": "Ascension Day",
+          "text": "Celebrating the Ascension of Jesus Christ. A blessed day to everyone observing it."
+        },
+        "id": {
+          "title": "Kenaikan Isa Almasih",
+          "text": "Selamat memperingati Kenaikan Yesus Kristus. Tuhan memberkati."
+        },
+        "ms": {
+          "title": "Hari Kenaikan",
+          "text": "Memperingati Kenaikan Isa Almasih. Semoga hari ini penuh berkat."
+        },
+        "ja": {
+          "title": "キリスト昇天祭",
+          "text": "イエス・キリストの昇天を祝う日。祝福に満ちた一日を。"
+        },
+        "zh": {
+          "title": "耶稣升天节",
+          "text": "纪念耶稣基督升天。愿这一天蒙福。"
+        }
+      }
+    },
+    {
+      "id": "hari-kartini",
+      "when": {
+        "fixed": [
+          "04-21",
+          "04-21"
+        ]
+      },
+      "effect": "petals",
+      "theme": "pink",
+      "icon": "fa-person-dress",
+      "badge": "fa-heart",
+      "priority": 34,
+      "text": {
+        "en": {
+          "title": "Kartini Day",
+          "text": "Honouring R.A. Kartini and every woman who opens the way for others."
+        },
+        "id": {
+          "title": "Selamat Hari Kartini!",
+          "text": "Habis gelap terbitlah terang. Untuk semua perempuan hebat Indonesia."
+        },
+        "ms": {
+          "title": "Hari Kartini",
+          "text": "Menghargai R.A. Kartini dan setiap wanita yang membuka jalan untuk orang lain."
+        },
+        "ja": {
+          "title": "カルティニの日",
+          "text": "R.A. カルティニと、道を切り開くすべての女性に敬意を。"
+        },
+        "zh": {
+          "title": "卡尔蒂妮日",
+          "text": "向卡尔蒂妮以及所有为他人开路的女性致敬。"
+        }
+      }
+    },
+    {
+      "id": "labour-day",
+      "when": {
+        "fixed": [
+          "05-01",
+          "05-01"
+        ]
+      },
+      "effect": "confetti",
+      "theme": "orange",
+      "icon": "fa-helmet-safety",
+      "badge": "fa-star",
+      "priority": 36,
+      "text": {
+        "en": {
+          "title": "Happy Labour Day!",
+          "text": "Thanks to every worker who keeps things running. Enjoy your day off."
+        },
+        "id": {
+          "title": "Selamat Hari Buruh!",
+          "text": "Terima kasih untuk semua pekerja. Selamat menikmati hari libur."
+        },
+        "ms": {
+          "title": "Selamat Hari Pekerja!",
+          "text": "Terima kasih kepada semua pekerja. Selamat menikmati cuti."
+        },
+        "ja": {
+          "title": "メーデー",
+          "text": "社会を支えるすべての働く人に感謝を。よい休日を。"
+        },
+        "zh": {
+          "title": "劳动节快乐！",
+          "text": "感谢每一位劳动者。好好享受假期。"
+        }
+      }
+    },
+    {
+      "id": "hardiknas",
+      "when": {
+        "fixed": [
+          "05-02",
+          "05-02"
+        ]
+      },
+      "effect": "sparkles",
+      "theme": "blue",
+      "icon": "fa-graduation-cap",
+      "badge": "fa-book",
+      "priority": 34,
+      "text": {
+        "en": {
+          "title": "National Education Day",
+          "text": "Indonesia's Education Day, honouring Ki Hajar Dewantara. Thanks to every teacher and learner."
+        },
+        "id": {
+          "title": "Selamat Hari Pendidikan Nasional!",
+          "text": "Ing ngarsa sung tuladha, ing madya mangun karsa, tut wuri handayani."
+        },
+        "ms": {
+          "title": "Hari Pendidikan Nasional Indonesia",
+          "text": "Menghargai Ki Hajar Dewantara. Terima kasih kepada semua guru dan pelajar."
+        },
+        "ja": {
+          "title": "インドネシア国民教育の日",
+          "text": "キ・ハジャル・デワンタラを称える日。すべての先生と学ぶ人に感謝を。"
+        },
+        "zh": {
+          "title": "印尼国家教育日",
+          "text": "纪念教育家基·哈查尔·德万塔拉。感谢每一位老师和学子。"
+        }
+      }
+    },
+    {
+      "id": "harkitnas",
+      "when": {
+        "fixed": [
+          "05-20",
+          "05-20"
+        ]
+      },
+      "effect": "sparkles",
+      "theme": "red",
+      "icon": "fa-sun",
+      "badge": "fa-flag",
+      "priority": 34,
+      "text": {
+        "en": {
+          "title": "National Awakening Day",
+          "text": "Indonesia remembers the start of its national movement in 1908."
+        },
+        "id": {
+          "title": "Selamat Hari Kebangkitan Nasional!",
+          "text": "Bangkit bersama untuk Indonesia yang lebih baik."
+        },
+        "ms": {
+          "title": "Hari Kebangkitan Nasional Indonesia",
+          "text": "Indonesia memperingati permulaan gerakan kebangsaan pada 1908."
+        },
+        "ja": {
+          "title": "国民覚醒の日",
+          "text": "1908年の民族運動の始まりをインドネシアが記念する日。"
+        },
+        "zh": {
+          "title": "民族觉醒日",
+          "text": "印尼纪念1908年民族运动的开端。"
+        }
+      }
+    },
+    {
+      "id": "hari-lahir-pancasila",
+      "when": {
+        "fixed": [
+          "06-01",
+          "06-01"
+        ]
+      },
+      "effect": "sparkles",
+      "theme": "red",
+      "icon": "fa-star",
+      "badge": "fa-flag",
+      "priority": 36,
+      "text": {
+        "en": {
+          "title": "Pancasila Day",
+          "text": "The birth of Pancasila, the five principles at the heart of Indonesia."
+        },
+        "id": {
+          "title": "Selamat Hari Lahir Pancasila!",
+          "text": "Pancasila dalam tindakan, bersatu untuk Indonesia Raya."
+        },
+        "ms": {
+          "title": "Hari Lahir Pancasila",
+          "text": "Kelahiran Pancasila, lima prinsip teras Indonesia."
+        },
+        "ja": {
+          "title": "パンチャシラの日",
+          "text": "インドネシアの根幹である五原則「パンチャシラ」誕生の日。"
+        },
+        "zh": {
+          "title": "建国五项原则日",
+          "text": "纪念印尼立国之本“潘查希拉”五项原则的诞生。"
+        }
+      }
+    },
+    {
+      "id": "hari-anak-nasional",
+      "when": {
+        "fixed": [
+          "07-23",
+          "07-23"
+        ]
+      },
+      "effect": "confetti",
+      "theme": "blue",
+      "icon": "fa-children",
+      "badge": "fa-heart",
+      "priority": 34,
+      "text": {
+        "en": {
+          "title": "National Children's Day",
+          "text": "Indonesia's Children's Day. Here's to every kid who will build the future."
+        },
+        "id": {
+          "title": "Selamat Hari Anak Nasional!",
+          "text": "Anak terlindungi, Indonesia maju."
+        },
+        "ms": {
+          "title": "Hari Kanak-kanak Indonesia",
+          "text": "Untuk setiap kanak-kanak yang akan membina masa depan."
+        },
+        "ja": {
+          "title": "インドネシアこどもの日",
+          "text": "未来をつくるすべての子どもたちへ。"
+        },
+        "zh": {
+          "title": "印尼国家儿童节",
+          "text": "致每一个将创造未来的孩子。"
+        }
+      }
+    },
+    {
+      "id": "kesaktian-pancasila",
+      "when": {
+        "fixed": [
+          "10-01",
+          "10-01"
+        ]
+      },
+      "effect": "none",
+      "theme": "red",
+      "icon": "fa-shield-halved",
+      "badge": "fa-flag",
+      "priority": 34,
+      "text": {
+        "en": {
+          "title": "Pancasila Sanctity Day",
+          "text": "Indonesia remembers those who defended Pancasila."
+        },
+        "id": {
+          "title": "Hari Kesaktian Pancasila",
+          "text": "Mengenang para pahlawan yang menjaga Pancasila."
+        },
+        "ms": {
+          "title": "Hari Kesaktian Pancasila",
+          "text": "Indonesia mengenang mereka yang mempertahankan Pancasila."
+        },
+        "ja": {
+          "title": "パンチャシラ神聖記念日",
+          "text": "パンチャシラを守った人々を偲ぶ日。"
+        },
+        "zh": {
+          "title": "潘查希拉神圣日",
+          "text": "纪念捍卫潘查希拉的人们。"
+        }
+      }
+    },
+    {
+      "id": "hari-batik",
+      "when": {
+        "fixed": [
+          "10-02",
+          "10-02"
+        ]
+      },
+      "effect": "petals",
+      "theme": "orange",
+      "icon": "fa-shirt",
+      "badge": "fa-star",
+      "priority": 34,
+      "text": {
+        "en": {
+          "title": "National Batik Day",
+          "text": "Batik, UNESCO-listed heritage of Indonesia. Wear yours today!"
+        },
+        "id": {
+          "title": "Selamat Hari Batik Nasional!",
+          "text": "Bangga berbatik! Yuk pakai batik hari ini."
+        },
+        "ms": {
+          "title": "Hari Batik Nasional Indonesia",
+          "text": "Batik, warisan Indonesia yang diiktiraf UNESCO. Pakailah batik hari ini!"
+        },
+        "ja": {
+          "title": "インドネシア・バティックの日",
+          "text": "ユネスコ無形文化遺産のバティック。今日はバティックを着よう！"
+        },
+        "zh": {
+          "title": "印尼国家蜡染日",
+          "text": "蜡染是联合国教科文组织认定的印尼遗产。今天穿上蜡染吧！"
+        }
+      }
+    },
+    {
+      "id": "hari-santri",
+      "when": {
+        "fixed": [
+          "10-22",
+          "10-22"
+        ]
+      },
+      "effect": "sparkles",
+      "theme": "green",
+      "icon": "fa-book-quran",
+      "badge": "fa-moon",
+      "priority": 34,
+      "text": {
+        "en": {
+          "title": "National Santri Day",
+          "text": "Honouring Indonesia's santri, students of the pesantren."
+        },
+        "id": {
+          "title": "Selamat Hari Santri Nasional!",
+          "text": "Santri siaga jiwa raga untuk Indonesia."
+        },
+        "ms": {
+          "title": "Hari Santri Nasional Indonesia",
+          "text": "Menghargai para santri, pelajar pesantren di Indonesia."
+        },
+        "ja": {
+          "title": "サントリの日",
+          "text": "インドネシアのプサントレン（イスラム寄宿学校）で学ぶ人々を称える日。"
+        },
+        "zh": {
+          "title": "印尼国家经学院学生日",
+          "text": "向印尼伊斯兰寄宿学校的学生们致敬。"
+        }
+      }
+    },
+    {
+      "id": "sumpah-pemuda",
+      "when": {
+        "fixed": [
+          "10-28",
+          "10-28"
+        ]
+      },
+      "effect": "confetti",
+      "theme": "red",
+      "icon": "fa-people-group",
+      "badge": "fa-flag",
+      "priority": 34,
+      "text": {
+        "en": {
+          "title": "Youth Pledge Day",
+          "text": "In 1928 Indonesia's youth pledged one homeland, one nation, one language."
+        },
+        "id": {
+          "title": "Selamat Hari Sumpah Pemuda!",
+          "text": "Satu nusa, satu bangsa, satu bahasa: Indonesia."
+        },
+        "ms": {
+          "title": "Hari Sumpah Pemuda",
+          "text": "Pada 1928 pemuda Indonesia berikrar: satu tanah air, satu bangsa, satu bahasa."
+        },
+        "ja": {
+          "title": "青年の誓いの日",
+          "text": "1928年、インドネシアの若者は一つの祖国・民族・言語を誓った。"
+        },
+        "zh": {
+          "title": "青年誓言日",
+          "text": "1928年，印尼青年立誓：一个祖国、一个民族、一种语言。"
+        }
+      }
+    },
+    {
+      "id": "hari-pahlawan",
+      "when": {
+        "fixed": [
+          "11-10",
+          "11-10"
+        ]
+      },
+      "effect": "none",
+      "theme": "red",
+      "icon": "fa-medal",
+      "badge": "fa-flag",
+      "priority": 34,
+      "text": {
+        "en": {
+          "title": "Heroes' Day",
+          "text": "Indonesia honours the heroes of the 1945 Battle of Surabaya and all who fought for it."
+        },
+        "id": {
+          "title": "Selamat Hari Pahlawan!",
+          "text": "Jasamu abadi. Terima kasih para pahlawan Indonesia."
+        },
+        "ms": {
+          "title": "Hari Pahlawan Indonesia",
+          "text": "Mengenang wira Pertempuran Surabaya 1945 dan semua yang berjuang."
+        },
+        "ja": {
+          "title": "英雄の日",
+          "text": "1945年スラバヤの戦いの英雄と、国のために戦ったすべての人に敬意を。"
+        },
+        "zh": {
+          "title": "英雄节",
+          "text": "纪念1945年泗水战役的英雄以及所有为国奋斗的人。"
+        }
+      }
+    },
+    {
+      "id": "hari-guru",
+      "when": {
+        "fixed": [
+          "11-25",
+          "11-25"
+        ]
+      },
+      "effect": "sparkles",
+      "theme": "blue",
+      "icon": "fa-chalkboard-user",
+      "badge": "fa-heart",
+      "priority": 34,
+      "text": {
+        "en": {
+          "title": "Teachers' Day",
+          "text": "Indonesia's Teachers' Day. Thank you to every teacher."
+        },
+        "id": {
+          "title": "Selamat Hari Guru Nasional!",
+          "text": "Terima kasih, Bapak dan Ibu Guru."
+        },
+        "ms": {
+          "title": "Hari Guru Indonesia",
+          "text": "Terima kasih kepada setiap guru."
+        },
+        "ja": {
+          "title": "インドネシア教師の日",
+          "text": "すべての先生にありがとう。"
+        },
+        "zh": {
+          "title": "印尼教师节",
+          "text": "感谢每一位老师。"
+        }
+      }
+    },
+    {
+      "id": "hari-ibu",
+      "when": {
+        "fixed": [
+          "12-22",
+          "12-22"
+        ]
+      },
+      "effect": "petals",
+      "theme": "pink",
+      "icon": "fa-hand-holding-heart",
+      "badge": "fa-heart",
+      "priority": 34,
+      "text": {
+        "en": {
+          "title": "Mother's Day (Indonesia)",
+          "text": "Indonesia's Mother's Day. Give your mum a call between sessions."
+        },
+        "id": {
+          "title": "Selamat Hari Ibu!",
+          "text": "Terima kasih untuk semua ibu hebat. Jangan lupa telepon ibu hari ini."
+        },
+        "ms": {
+          "title": "Hari Ibu Indonesia",
+          "text": "Hari Ibu di Indonesia. Hubungi ibu anda di antara sesi permainan."
+        },
+        "ja": {
+          "title": "インドネシア母の日",
+          "text": "インドネシアの母の日。プレイの合間にお母さんに連絡を。"
+        },
+        "zh": {
+          "title": "印尼母亲节",
+          "text": "印尼母亲节。游戏间隙给妈妈打个电话吧。"
+        }
+      }
     }
   ]
 }
