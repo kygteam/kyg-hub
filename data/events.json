@@ -18,49 +18,36 @@
       "text": {
         "en": {
           "title": "Happy New Year {year}!",
-          "text": "See you in {year}. Thanks for every session this year, and good
- luck on your servers.",
-          "text_countdown": "{h} h {m} min until {year}. Thanks for every session
-this year!",
+          "text": "See you in {year}. Thanks for every session this year, and good luck on your servers.",
+          "text_countdown": "{h} h {m} min until {year}. Thanks for every session this year!",
           "title_after": "Happy New Year {year}!",
-          "text_after": "A fresh year of good games. Thanks for playing with KyoFi
-ve."
+          "text_after": "A fresh year of good games. Thanks for playing with KyoFive."
         },
         "id": {
           "title": "Selamat Tahun Baru {year}!",
-          "text": "Sampai jumpa di {year}. Terima kasih untuk setiap sesi tahun in
-i, semoga lancar di server kamu.",
-          "text_countdown": "{h} jam {m} menit lagi menuju {year}. Terima kasih un
-tuk setiap sesi tahun ini!",
+          "text": "Sampai jumpa di {year}. Terima kasih untuk setiap sesi tahun ini, semoga lancar di server kamu.",
+          "text_countdown": "{h} jam {m} menit lagi menuju {year}. Terima kasih untuk setiap sesi tahun ini!",
           "title_after": "Selamat Tahun Baru {year}!",
-          "text_after": "Tahun baru, game baru yang seru. Terima kasih sudah berma
-in bersama KyoFive."
+          "text_after": "Tahun baru, game baru yang seru. Terima kasih sudah bermain bersama KyoFive."
         },
         "ms": {
           "title": "Selamat Tahun Baru {year}!",
-          "text": "Jumpa lagi pada {year}. Terima kasih untuk setiap sesi tahun in
-i, semoga lancar di pelayan anda.",
-          "text_countdown": "{h} jam {m} minit lagi ke {year}. Terima kasih untuk
-setiap sesi tahun ini!",
+          "text": "Jumpa lagi pada {year}. Terima kasih untuk setiap sesi tahun ini, semoga lancar di pelayan anda.",
+          "text_countdown": "{h} jam {m} minit lagi ke {year}. Terima kasih untuk setiap sesi tahun ini!",
           "title_after": "Selamat Tahun Baru {year}!",
-          "text_after": "Tahun baharu, permainan yang seronok. Terima kasih kerana
- bermain bersama KyoFive."
+          "text_after": "Tahun baharu, permainan yang seronok. Terima kasih kerana bermain bersama KyoFive."
         },
         "ja": {
           "title": "よいお年を！",
-          "text": "{year} 年もよろしく。今年のすべてのプレイに感謝します。サーバー
-での幸運を！",
-          "text_countdown": "{year} 年まであと {h} 時間 {m} 分。今年のすべてのプレ
-イに感謝！",
+          "text": "{year} 年もよろしく。今年のすべてのプレイに感謝します。サーバーでの幸運を！",
+          "text_countdown": "{year} 年まであと {h} 時間 {m} 分。今年のすべてのプレイに感謝！",
           "title_after": "{year} 年、あけましておめでとう！",
-          "text_after": "新しい一年も楽しいゲームを。KyoFive で遊んでくれてありが
-とう。"
+          "text_after": "新しい一年も楽しいゲームを。KyoFive で遊んでくれてありがとう。"
         },
         "zh": {
           "title": "{year} 新年快乐！",
           "text": "{year} 年见。感谢你今年的每一次游戏，祝你在服务器上一切顺利。",
-          "text_countdown": "距离 {year} 年还有 {h} 小时 {m} 分钟。感谢你今年的每
-一次游戏！",
+          "text_countdown": "距离 {year} 年还有 {h} 小时 {m} 分钟。感谢你今年的每一次游戏！",
           "title_after": "{year} 新年快乐！",
           "text_after": "新的一年，好玩的游戏继续。感谢你和 KyoFive 一起游戏。"
         }
@@ -82,23 +69,19 @@ setiap sesi tahun ini!",
       "text": {
         "en": {
           "title": "Merry Christmas!",
-          "text": "Thanks for playing with KyoFive this year. Have a warm holiday
-with your friends and family."
+          "text": "Thanks for playing with KyoFive this year. Have a warm holiday with your friends and family."
         },
         "id": {
           "title": "Selamat Natal!",
-          "text": "Terima kasih sudah bermain bersama KyoFive tahun ini. Selamat b
-erlibur bersama teman dan keluarga."
+          "text": "Terima kasih sudah bermain bersama KyoFive tahun ini. Selamat berlibur bersama teman dan keluarga."
         },
         "ms": {
           "title": "Selamat Hari Krismas!",
-          "text": "Terima kasih kerana bermain bersama KyoFive tahun ini. Selamat
-bercuti bersama rakan dan keluarga."
+          "text": "Terima kasih kerana bermain bersama KyoFive tahun ini. Selamat bercuti bersama rakan dan keluarga."
         },
         "ja": {
           "title": "メリークリスマス！",
-          "text": "今年も KyoFive で遊んでくれてありがとう。友だちや家族と素敵な休
-日を。"
+          "text": "今年も KyoFive で遊んでくれてありがとう。友だちや家族と素敵な休日を。"
         },
         "zh": {
           "title": "圣诞快乐！",
@@ -124,18 +107,15 @@ bercuti bersama rakan dan keluarga."
       "text": {
         "en": {
           "title": "Happy Lunar New Year!",
-          "text": "Wishing you luck, health and smooth connections in the new luna
-r year."
+          "text": "Wishing you luck, health and smooth connections in the new lunar year."
         },
         "id": {
           "title": "Selamat Tahun Baru Imlek!",
-          "text": "Semoga beruntung, sehat, dan koneksi selalu lancar di tahun bar
-u ini. Gong Xi Fa Cai!"
+          "text": "Semoga beruntung, sehat, dan koneksi selalu lancar di tahun baru ini. Gong Xi Fa Cai!"
         },
         "ms": {
           "title": "Selamat Tahun Baru Cina!",
-          "text": "Semoga bertuah, sihat dan sambungan sentiasa lancar pada tahun
-baharu ini. Gong Xi Fa Cai!"
+          "text": "Semoga bertuah, sihat dan sambungan sentiasa lancar pada tahun baharu ini. Gong Xi Fa Cai!"
         },
         "ja": {
           "title": "旧正月おめでとう！",
@@ -163,23 +143,19 @@ baharu ini. Gong Xi Fa Cai!"
       "text": {
         "en": {
           "title": "Happy Valentine's Day!",
-          "text": "Play with someone you love, or with the friends who always join
- your server."
+          "text": "Play with someone you love, or with the friends who always join your server."
         },
         "id": {
           "title": "Selamat Hari Valentine!",
-          "text": "Main bareng orang tersayang, atau bareng teman yang selalu ikut
- masuk server."
+          "text": "Main bareng orang tersayang, atau bareng teman yang selalu ikut masuk server."
         },
         "ms": {
           "title": "Selamat Hari Valentine!",
-          "text": "Bermain bersama orang tersayang, atau bersama rakan yang sentia
-sa menyertai pelayan anda."
+          "text": "Bermain bersama orang tersayang, atau bersama rakan yang sentiasa menyertai pelayan anda."
         },
         "ja": {
           "title": "ハッピーバレンタイン！",
-          "text": "大切な人と、またはいつも一緒にサーバーに入ってくれる仲間と遊ぼ
-う。"
+          "text": "大切な人と、またはいつも一緒にサーバーに入ってくれる仲間と遊ぼう。"
         },
         "zh": {
           "title": "情人节快乐！",
@@ -205,23 +181,19 @@ sa menyertai pelayan anda."
       "text": {
         "en": {
           "title": "Ramadan Kareem!",
-          "text": "Wishing a blessed Ramadan to everyone fasting. Take care of you
-rself between sessions."
+          "text": "Wishing a blessed Ramadan to everyone fasting. Take care of yourself between sessions."
         },
         "id": {
           "title": "Marhaban ya Ramadan!",
-          "text": "Selamat menunaikan ibadah puasa. Jaga kesehatan di sela-sela se
-si main."
+          "text": "Selamat menunaikan ibadah puasa. Jaga kesehatan di sela-sela sesi main."
         },
         "ms": {
           "title": "Selamat Berpuasa!",
-          "text": "Selamat menyambut Ramadan buat yang berpuasa. Jaga kesihatan di
- antara sesi permainan."
+          "text": "Selamat menyambut Ramadan buat yang berpuasa. Jaga kesihatan di antara sesi permainan."
         },
         "ja": {
           "title": "ラマダン・カリーム！",
-          "text": "断食をしているみなさんに、恵み多きラマダンを。プレイの合間も体
-を大切に。"
+          "text": "断食をしているみなさんに、恵み多きラマダンを。プレイの合間も体を大切に。"
         },
         "zh": {
           "title": "斋月吉庆！",
@@ -246,23 +218,19 @@ si main."
       "text": {
         "en": {
           "title": "Eid Mubarak!",
-          "text": "Happy Eid al-Fitr to everyone celebrating. Enjoy the days with
-family and friends."
+          "text": "Happy Eid al-Fitr to everyone celebrating. Enjoy the days with family and friends."
         },
         "id": {
           "title": "Selamat Hari Raya Idul Fitri!",
-          "text": "Mohon maaf lahir dan batin. Selamat berkumpul bersama keluarga
-dan teman."
+          "text": "Mohon maaf lahir dan batin. Selamat berkumpul bersama keluarga dan teman."
         },
         "ms": {
           "title": "Selamat Hari Raya Aidilfitri!",
-          "text": "Maaf zahir dan batin. Selamat berkumpul bersama keluarga dan ra
-kan."
+          "text": "Maaf zahir dan batin. Selamat berkumpul bersama keluarga dan rakan."
         },
         "ja": {
           "title": "イード・ムバーラク！",
-          "text": "イード・アル＝フィトルを祝うみなさん、おめでとうございます。家
-族や友だちと楽しい日々を。"
+          "text": "イード・アル＝フィトルを祝うみなさん、おめでとうございます。家族や友だちと楽しい日々を。"
         },
         "zh": {
           "title": "开斋节快乐！",
@@ -359,23 +327,19 @@ kan."
       "text": {
         "en": {
           "title": "Happy Halloween!",
-          "text": "Spooky season is here. Watch out for what lurks in the dark cor
-ners of Los Santos."
+          "text": "Spooky season is here. Watch out for what lurks in the dark corners of Los Santos."
         },
         "id": {
           "title": "Selamat Halloween!",
-          "text": "Musim seram telah tiba. Hati-hati dengan yang mengintai di sudu
-t gelap Los Santos."
+          "text": "Musim seram telah tiba. Hati-hati dengan yang mengintai di sudut gelap Los Santos."
         },
         "ms": {
           "title": "Selamat Halloween!",
-          "text": "Musim seram telah tiba. Berhati-hati dengan yang mengintai di s
-udut gelap Los Santos."
+          "text": "Musim seram telah tiba. Berhati-hati dengan yang mengintai di sudut gelap Los Santos."
         },
         "ja": {
           "title": "ハッピーハロウィン！",
-          "text": "不気味な季節がやってきた。ロスサントスの暗がりにひそむものに気
-をつけて。"
+          "text": "不気味な季節がやってきた。ロスサントスの暗がりにひそむものに気をつけて。"
         },
         "zh": {
           "title": "万圣节快乐！",
@@ -409,18 +373,15 @@ udut gelap Los Santos."
       "text": {
         "en": {
           "title": "Happy Diwali!",
-          "text": "May the festival of lights bring you joy, light and good fortun
-e."
+          "text": "May the festival of lights bring you joy, light and good fortune."
         },
         "id": {
           "title": "Selamat Hari Raya Deepavali!",
-          "text": "Semoga festival cahaya membawa kebahagiaan dan keberuntungan un
-tukmu."
+          "text": "Semoga festival cahaya membawa kebahagiaan dan keberuntungan untukmu."
         },
         "ms": {
           "title": "Selamat Hari Deepavali!",
-          "text": "Semoga pesta cahaya membawa kegembiraan, sinar dan tuah kepada
-anda."
+          "text": "Semoga pesta cahaya membawa kegembiraan, sinar dan tuah kepada anda."
         },
         "ja": {
           "title": "ハッピー・ディワリ！",
@@ -448,8 +409,7 @@ anda."
       "text": {
         "en": {
           "title": "Happy Independence Day, Indonesia!",
-          "text": "Dirgahayu Republik Indonesia! Celebrating with our Indonesian p
-layers."
+          "text": "Dirgahayu Republik Indonesia! Celebrating with our Indonesian players."
         },
         "id": {
           "title": "Dirgahayu Republik Indonesia!",
@@ -457,13 +417,11 @@ layers."
         },
         "ms": {
           "title": "Selamat Hari Kemerdekaan Indonesia!",
-          "text": "Dirgahayu Republik Indonesia! Meraikan bersama pemain dari Indo
-nesia."
+          "text": "Dirgahayu Republik Indonesia! Meraikan bersama pemain dari Indonesia."
         },
         "ja": {
           "title": "インドネシア独立記念日おめでとう！",
-          "text": "Dirgahayu Republik Indonesia！インドネシアのプレイヤーと一緒に
-お祝いします。"
+          "text": "Dirgahayu Republik Indonesia！インドネシアのプレイヤーと一緒にお祝いします。"
         },
         "zh": {
           "title": "印尼独立日快乐！",
