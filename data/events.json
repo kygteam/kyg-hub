@@ -1,0 +1,475 @@
+{
+  "version": 1,
+  "events": [
+    {
+      "id": "new-year",
+      "when": {
+        "fixed": [
+          "12-27",
+          "01-06"
+        ]
+      },
+      "peak": "01-01",
+      "effect": "sparkles",
+      "theme": "gold",
+      "icon": "fa-champagne-glasses",
+      "badge": "fa-star",
+      "priority": 20,
+      "text": {
+        "en": {
+          "title": "Happy New Year {year}!",
+          "text": "See you in {year}. Thanks for every session this year, and good
+ luck on your servers.",
+          "text_countdown": "{h} h {m} min until {year}. Thanks for every session
+this year!",
+          "title_after": "Happy New Year {year}!",
+          "text_after": "A fresh year of good games. Thanks for playing with KyoFi
+ve."
+        },
+        "id": {
+          "title": "Selamat Tahun Baru {year}!",
+          "text": "Sampai jumpa di {year}. Terima kasih untuk setiap sesi tahun in
+i, semoga lancar di server kamu.",
+          "text_countdown": "{h} jam {m} menit lagi menuju {year}. Terima kasih un
+tuk setiap sesi tahun ini!",
+          "title_after": "Selamat Tahun Baru {year}!",
+          "text_after": "Tahun baru, game baru yang seru. Terima kasih sudah berma
+in bersama KyoFive."
+        },
+        "ms": {
+          "title": "Selamat Tahun Baru {year}!",
+          "text": "Jumpa lagi pada {year}. Terima kasih untuk setiap sesi tahun in
+i, semoga lancar di pelayan anda.",
+          "text_countdown": "{h} jam {m} minit lagi ke {year}. Terima kasih untuk
+setiap sesi tahun ini!",
+          "title_after": "Selamat Tahun Baru {year}!",
+          "text_after": "Tahun baharu, permainan yang seronok. Terima kasih kerana
+ bermain bersama KyoFive."
+        },
+        "ja": {
+          "title": "よいお年を！",
+          "text": "{year} 年もよろしく。今年のすべてのプレイに感謝します。サーバー
+での幸運を！",
+          "text_countdown": "{year} 年まであと {h} 時間 {m} 分。今年のすべてのプレ
+イに感謝！",
+          "title_after": "{year} 年、あけましておめでとう！",
+          "text_after": "新しい一年も楽しいゲームを。KyoFive で遊んでくれてありが
+とう。"
+        },
+        "zh": {
+          "title": "{year} 新年快乐！",
+          "text": "{year} 年见。感谢你今年的每一次游戏，祝你在服务器上一切顺利。",
+          "text_countdown": "距离 {year} 年还有 {h} 小时 {m} 分钟。感谢你今年的每
+一次游戏！",
+          "title_after": "{year} 新年快乐！",
+          "text_after": "新的一年，好玩的游戏继续。感谢你和 KyoFive 一起游戏。"
+        }
+      }
+    },
+    {
+      "id": "christmas",
+      "when": {
+        "fixed": [
+          "12-01",
+          "12-26"
+        ]
+      },
+      "effect": "snow",
+      "theme": "christmas",
+      "icon": "fa-tree",
+      "badge": "fa-holly-berry",
+      "priority": 20,
+      "text": {
+        "en": {
+          "title": "Merry Christmas!",
+          "text": "Thanks for playing with KyoFive this year. Have a warm holiday
+with your friends and family."
+        },
+        "id": {
+          "title": "Selamat Natal!",
+          "text": "Terima kasih sudah bermain bersama KyoFive tahun ini. Selamat b
+erlibur bersama teman dan keluarga."
+        },
+        "ms": {
+          "title": "Selamat Hari Krismas!",
+          "text": "Terima kasih kerana bermain bersama KyoFive tahun ini. Selamat
+bercuti bersama rakan dan keluarga."
+        },
+        "ja": {
+          "title": "メリークリスマス！",
+          "text": "今年も KyoFive で遊んでくれてありがとう。友だちや家族と素敵な休
+日を。"
+        },
+        "zh": {
+          "title": "圣诞快乐！",
+          "text": "感谢你今年和 KyoFive 一起游戏。祝你和朋友家人度过温暖的假期。"
+        }
+      }
+    },
+    {
+      "id": "lunar-new-year",
+      "when": {
+        "chinese": {
+          "month": 1,
+          "from": 1,
+          "to": 15,
+          "lead": 3
+        }
+      },
+      "effect": "lanterns",
+      "theme": "red",
+      "icon": "fa-dragon",
+      "badge": "fa-star",
+      "priority": 25,
+      "text": {
+        "en": {
+          "title": "Happy Lunar New Year!",
+          "text": "Wishing you luck, health and smooth connections in the new luna
+r year."
+        },
+        "id": {
+          "title": "Selamat Tahun Baru Imlek!",
+          "text": "Semoga beruntung, sehat, dan koneksi selalu lancar di tahun bar
+u ini. Gong Xi Fa Cai!"
+        },
+        "ms": {
+          "title": "Selamat Tahun Baru Cina!",
+          "text": "Semoga bertuah, sihat dan sambungan sentiasa lancar pada tahun
+baharu ini. Gong Xi Fa Cai!"
+        },
+        "ja": {
+          "title": "旧正月おめでとう！",
+          "text": "新しい年の幸運と健康、そして快適な接続をお祈りします。"
+        },
+        "zh": {
+          "title": "新春快乐！",
+          "text": "祝你新的一年好运、健康，连接一路顺畅。恭喜发财！"
+        }
+      }
+    },
+    {
+      "id": "valentine",
+      "when": {
+        "fixed": [
+          "02-12",
+          "02-14"
+        ]
+      },
+      "effect": "hearts",
+      "theme": "pink",
+      "icon": "fa-heart",
+      "badge": "fa-heart",
+      "priority": 10,
+      "text": {
+        "en": {
+          "title": "Happy Valentine's Day!",
+          "text": "Play with someone you love, or with the friends who always join
+ your server."
+        },
+        "id": {
+          "title": "Selamat Hari Valentine!",
+          "text": "Main bareng orang tersayang, atau bareng teman yang selalu ikut
+ masuk server."
+        },
+        "ms": {
+          "title": "Selamat Hari Valentine!",
+          "text": "Bermain bersama orang tersayang, atau bersama rakan yang sentia
+sa menyertai pelayan anda."
+        },
+        "ja": {
+          "title": "ハッピーバレンタイン！",
+          "text": "大切な人と、またはいつも一緒にサーバーに入ってくれる仲間と遊ぼ
+う。"
+        },
+        "zh": {
+          "title": "情人节快乐！",
+          "text": "和你爱的人一起玩，或者和总是陪你进服的朋友一起玩。"
+        }
+      }
+    },
+    {
+      "id": "ramadan",
+      "when": {
+        "islamic": {
+          "month": 9,
+          "from": 1,
+          "to": 30,
+          "lead": 1
+        }
+      },
+      "effect": "lanterns",
+      "theme": "green",
+      "icon": "fa-moon",
+      "badge": "fa-moon",
+      "priority": 15,
+      "text": {
+        "en": {
+          "title": "Ramadan Kareem!",
+          "text": "Wishing a blessed Ramadan to everyone fasting. Take care of you
+rself between sessions."
+        },
+        "id": {
+          "title": "Marhaban ya Ramadan!",
+          "text": "Selamat menunaikan ibadah puasa. Jaga kesehatan di sela-sela se
+si main."
+        },
+        "ms": {
+          "title": "Selamat Berpuasa!",
+          "text": "Selamat menyambut Ramadan buat yang berpuasa. Jaga kesihatan di
+ antara sesi permainan."
+        },
+        "ja": {
+          "title": "ラマダン・カリーム！",
+          "text": "断食をしているみなさんに、恵み多きラマダンを。プレイの合間も体
+を大切に。"
+        },
+        "zh": {
+          "title": "斋月吉庆！",
+          "text": "祝所有斋戒的朋友斋月吉祥。游戏间隙也请照顾好自己。"
+        }
+      }
+    },
+    {
+      "id": "eid-al-fitr",
+      "when": {
+        "islamic": {
+          "month": 10,
+          "from": 1,
+          "to": 7
+        }
+      },
+      "effect": "lanterns",
+      "theme": "green",
+      "icon": "fa-star-and-crescent",
+      "badge": "fa-moon",
+      "priority": 30,
+      "text": {
+        "en": {
+          "title": "Eid Mubarak!",
+          "text": "Happy Eid al-Fitr to everyone celebrating. Enjoy the days with
+family and friends."
+        },
+        "id": {
+          "title": "Selamat Hari Raya Idul Fitri!",
+          "text": "Mohon maaf lahir dan batin. Selamat berkumpul bersama keluarga
+dan teman."
+        },
+        "ms": {
+          "title": "Selamat Hari Raya Aidilfitri!",
+          "text": "Maaf zahir dan batin. Selamat berkumpul bersama keluarga dan ra
+kan."
+        },
+        "ja": {
+          "title": "イード・ムバーラク！",
+          "text": "イード・アル＝フィトルを祝うみなさん、おめでとうございます。家
+族や友だちと楽しい日々を。"
+        },
+        "zh": {
+          "title": "开斋节快乐！",
+          "text": "祝庆祝开斋节的朋友节日快乐，和家人朋友共度美好时光。"
+        }
+      }
+    },
+    {
+      "id": "eid-al-adha",
+      "when": {
+        "islamic": {
+          "month": 12,
+          "from": 10,
+          "to": 13
+        }
+      },
+      "effect": "sparkles",
+      "theme": "green",
+      "icon": "fa-mosque",
+      "badge": "fa-moon",
+      "priority": 30,
+      "text": {
+        "en": {
+          "title": "Eid al-Adha Mubarak!",
+          "text": "Wishing a blessed Eid al-Adha to everyone celebrating."
+        },
+        "id": {
+          "title": "Selamat Hari Raya Idul Adha!",
+          "text": "Semoga Idul Adha membawa berkah untuk kamu dan keluarga."
+        },
+        "ms": {
+          "title": "Selamat Hari Raya Aidiladha!",
+          "text": "Semoga Aidiladha membawa keberkatan buat anda dan keluarga."
+        },
+        "ja": {
+          "title": "イード・アル＝アドハー・ムバーラク！",
+          "text": "イード・アル＝アドハーを祝うみなさんに祝福を。"
+        },
+        "zh": {
+          "title": "古尔邦节快乐！",
+          "text": "祝庆祝古尔邦节的朋友节日吉祥。"
+        }
+      }
+    },
+    {
+      "id": "easter",
+      "when": {
+        "easter": [
+          -2,
+          1
+        ]
+      },
+      "effect": "petals",
+      "theme": "violet",
+      "icon": "fa-egg",
+      "badge": "fa-egg",
+      "priority": 10,
+      "text": {
+        "en": {
+          "title": "Happy Easter!",
+          "text": "Wishing a joyful Easter to everyone celebrating."
+        },
+        "id": {
+          "title": "Selamat Paskah!",
+          "text": "Selamat merayakan Paskah bagi yang merayakan."
+        },
+        "ms": {
+          "title": "Selamat Hari Easter!",
+          "text": "Selamat menyambut Easter buat yang meraikannya."
+        },
+        "ja": {
+          "title": "ハッピーイースター！",
+          "text": "イースターを祝うみなさんに、喜びにあふれた一日を。"
+        },
+        "zh": {
+          "title": "复活节快乐！",
+          "text": "祝庆祝复活节的朋友节日愉快。"
+        }
+      }
+    },
+    {
+      "id": "halloween",
+      "when": {
+        "fixed": [
+          "10-25",
+          "10-31"
+        ]
+      },
+      "effect": "sparkles",
+      "theme": "orange",
+      "icon": "fa-ghost",
+      "badge": "fa-ghost",
+      "priority": 10,
+      "text": {
+        "en": {
+          "title": "Happy Halloween!",
+          "text": "Spooky season is here. Watch out for what lurks in the dark cor
+ners of Los Santos."
+        },
+        "id": {
+          "title": "Selamat Halloween!",
+          "text": "Musim seram telah tiba. Hati-hati dengan yang mengintai di sudu
+t gelap Los Santos."
+        },
+        "ms": {
+          "title": "Selamat Halloween!",
+          "text": "Musim seram telah tiba. Berhati-hati dengan yang mengintai di s
+udut gelap Los Santos."
+        },
+        "ja": {
+          "title": "ハッピーハロウィン！",
+          "text": "不気味な季節がやってきた。ロスサントスの暗がりにひそむものに気
+をつけて。"
+        },
+        "zh": {
+          "title": "万圣节快乐！",
+          "text": "惊悚季节来了。小心洛圣都黑暗角落里潜伏的东西。"
+        }
+      }
+    },
+    {
+      "id": "diwali",
+      "when": {
+        "dates": [
+          [
+            "2026-11-06",
+            "2026-11-10"
+          ],
+          [
+            "2027-10-27",
+            "2027-10-31"
+          ],
+          [
+            "2028-10-15",
+            "2028-10-19"
+          ]
+        ]
+      },
+      "effect": "lanterns",
+      "theme": "orange",
+      "icon": "fa-fire-flame-curved",
+      "badge": "fa-star",
+      "priority": 15,
+      "text": {
+        "en": {
+          "title": "Happy Diwali!",
+          "text": "May the festival of lights bring you joy, light and good fortun
+e."
+        },
+        "id": {
+          "title": "Selamat Hari Raya Deepavali!",
+          "text": "Semoga festival cahaya membawa kebahagiaan dan keberuntungan un
+tukmu."
+        },
+        "ms": {
+          "title": "Selamat Hari Deepavali!",
+          "text": "Semoga pesta cahaya membawa kegembiraan, sinar dan tuah kepada
+anda."
+        },
+        "ja": {
+          "title": "ハッピー・ディワリ！",
+          "text": "光の祭りが喜びと幸運をもたらしますように。"
+        },
+        "zh": {
+          "title": "排灯节快乐！",
+          "text": "愿光明节为你带来欢乐、光明与好运。"
+        }
+      }
+    },
+    {
+      "id": "indonesia-independence",
+      "when": {
+        "fixed": [
+          "08-15",
+          "08-17"
+        ]
+      },
+      "effect": "confetti",
+      "theme": "red",
+      "icon": "fa-flag",
+      "badge": "fa-flag",
+      "priority": 10,
+      "text": {
+        "en": {
+          "title": "Happy Independence Day, Indonesia!",
+          "text": "Dirgahayu Republik Indonesia! Celebrating with our Indonesian p
+layers."
+        },
+        "id": {
+          "title": "Dirgahayu Republik Indonesia!",
+          "text": "Selamat Hari Kemerdekaan 17 Agustus. Merdeka!"
+        },
+        "ms": {
+          "title": "Selamat Hari Kemerdekaan Indonesia!",
+          "text": "Dirgahayu Republik Indonesia! Meraikan bersama pemain dari Indo
+nesia."
+        },
+        "ja": {
+          "title": "インドネシア独立記念日おめでとう！",
+          "text": "Dirgahayu Republik Indonesia！インドネシアのプレイヤーと一緒に
+お祝いします。"
+        },
+        "zh": {
+          "title": "印尼独立日快乐！",
+          "text": "Dirgahayu Republik Indonesia！与印尼玩家一起庆祝。"
+        }
+      }
+    }
+  ]
+}
