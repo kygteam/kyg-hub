@@ -9,9 +9,9 @@
                 "developer_team": "Kyogo Development Team"
             },
             "latest_release": {
-                "version": "1.5.0",
-                "pub_date": "2026-12-12T06:03:27Z",
-                "notes": "• Game Sessions (new page under FiveM): after you play, see how your PC, internet and the server did: CPU, RAM, graphics memory, GPU temperature, Wi-Fi signal, internet and server ping, loading time and crashes. Problems are explained with what to do about them. Sessions are kept for 30 days, with a weekly summary.\n• Loading help: if a server refuses downloads while you load in, KyoFive warns you right away instead of letting you wait half an hour. When the problem is on the server's side, \"Copy for server staff\" makes a Discord-ready report.\n• Rockstar Editor (new page under FiveM): see your clips and projects, clean up clips no project uses, and share a project with its clips as one file your friends can import.\n• Gallery (new, under PC Tools): browse your Pictures, Videos and game captures, view them full size, and copy a screenshot straight into Discord.\n• Game Boost (Repair): switches to a performance power mode while you play and can close apps you pick, then puts everything back when the game closes.\n• Repair: checks your RAM and page file, with a one-click fix when the page file is too small or turned off.\n• Start with Windows (Settings): KyoFive opens in the tray when Windows starts, so every session gets its report.\n• Also: a warning in the join window when your drive is low on space, Storage Cleaner shows how much space editor clips take, and cleaner scrollbars that only appear while you scroll.",
+                "version": "1.6.0",
+                "pub_date": "2026-12-18T03:21:16Z",
+                "notes": "• Light mode: KyoFive now comes in Dark, Light, or Match Windows (Settings → Appearance).\r\n• Holidays: KyoFive celebrates with you, from Christmas, New Year, Imlek, Ramadan and Lebaran to Nyepi, Waisak, 17 Agustus, Hari Batik and more. Each has its own look and greeting; click the icon for a surprise.\r\n• Discord status: while you're on a server, your friends see \"Playing KyoFive Tools\" with the server's name and how long you've been on. It replaces FiveM's own status (you can change this in Settings).\r\n• Mod Manager (new, testing): turn your mods and ASI plugins on and off without deleting them, pick which mods each server gets, and get a warning when a server blocks mods.\r\n• \"FiveM won't start?\" (Repair): checks the usual causes (stuck processes, disk space, game path, missing files, blocked connections) and fixes what it can in one click.\r\n• Online services (System Overview and Repair): see if Cfx.re, Rockstar sign-in and Steam are up, so you know whether a problem is on your side.\r\n• Drive health: KyoFive warns you when a drive shows signs of failing, before you lose your files.\r\n• Lost caches: if you reinstalled FiveM somewhere else, KyoFive finds your old server caches and can move them back.\r\n• Cache downloads: ready-made server caches can now come as a RAR as well as a ZIP.\r\n• Storage Cleaner: remove game builds no server you play still uses (often several GB).\r\n• Keybinds: share a server's keybinds with friends as one code.\r\n• Servers: the search bar stays on top while you scroll, and Online players now says when a server hides its player list instead of showing a list of \"Player\".\r\n• Also: a welcome guide for new players, FiveM pages lock with a clear message when the FiveM folder can't be found, the sidebar shows your Discord name, a \"Download build now\" button for missing game builds, and a second-client button for server developers.",
                 "is_critical_update": false,
                 "min_supported_version": "1.0.0"
             },
@@ -20,14 +20,21 @@
                 "discord_message_id": "1507068457676439622",
                 "download_url": "https://discord.com/channels/1356249888802734132/1507068457676439622",
                 "update": {
-                    "version": "1.5.0",
-                    "url": "https://raw.githubusercontent.com/kygteam/kyg-hub/main/kyofive_tools_v2/kyofive_tools_v2_1.5.0.zip",
-                    "sha256": "bdc29bf1bbed3fcdbb58e3393e34834b9af92f9391df3e468f49f937371a3a78",
-                    "size": 6963793,
-                    "signature": "Q4NmnEodZninxC+I8bDB9O43EFvW3xqHuVTmjb98x8ZjIbYGoltFlHAz4l358hX/Br2kzr1+oYVYSI0U+WS9Cw=="
+                    "version": "1.6.0",
+                    "url": "https://raw.githubusercontent.com/kygteam/kyg-hub/main/kyofive_tools_v2/kyofive_tools_v2_1.6.0.zip",
+                    "sha256": "2e40af094f9d5c0cdfd2c20d63da861fe6757600de5b77349a183b08e43f75ce",
+                    "size": 7391216,
+                    "signature": "j0u0U0TpOYmVm9CcBlCSDY06B6kJcVn9CL5S7ZkcLNfDU8lwBrs+6GwDndD0rjlC5n6ynm51FgSFLiM+lF0/BA=="
                 }
             },
             "releases": [
+                {
+                    "version": "1.6.0",
+                    "pub_date": "2026-12-18T03:21:16Z",
+                    "notes": "• Light mode: KyoFive now comes in Dark, Light, or Match Windows (Settings → Appearance).\r\n• Holidays: KyoFive celebrates with you, from Christmas, New Year, Imlek, Ramadan and Lebaran to Nyepi, Waisak, 17 Agustus, Hari Batik and more. Each has its own look and greeting; click the icon for a surprise.\r\n• Discord status: while you're on a server, your friends see \"Playing KyoFive Tools\" with the server's name and how long you've been on. It replaces FiveM's own status (you can change this in Settings).\r\n• Mod Manager (new, testing): turn your mods and ASI plugins on and off without deleting them, pick which mods each server gets, and get a warning when a server blocks mods.\r\n• \"FiveM won't start?\" (Repair): checks the usual causes (stuck processes, disk space, game path, missing files, blocked connections) and fixes what it can in one click.\r\n• Online services (System Overview and Repair): see if Cfx.re, Rockstar sign-in and Steam are up, so you know whether a problem is on your side.\r\n• Drive health: KyoFive warns you when a drive shows signs of failing, before you lose your files.\r\n• Lost caches: if you reinstalled FiveM somewhere else, KyoFive finds your old server caches and can move them back.\r\n• Cache downloads: ready-made server caches can now come as a RAR as well as a ZIP.\r\n• Storage Cleaner: remove game builds no server you play still uses (often several GB).\r\n• Keybinds: share a server's keybinds with friends as one code.\r\n• Servers: the search bar stays on top while you scroll, and Online players now says when a server hides its player list instead of showing a list of \"Player\".\r\n• Also: a welcome guide for new players, FiveM pages lock with a clear message when the FiveM folder can't be found, the sidebar shows your Discord name, a \"Download build now\" button for missing game builds, and a second-client button for server developers.",
+                    "is_critical_update": false,
+                    "min_supported_version": "1.0.0"
+                },
                 {
                     "version": "1.5.0",
                     "pub_date": "2026-12-12T06:03:27Z",
