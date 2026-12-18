@@ -2526,7 +2526,17 @@
             "featured": false,
             "icon": "https://cfx-server-metadata.cfx-services.net/images/979c0d70-dfad-47bb-8913-8c1c5d8915fb",
             "gates": [],
-            "cache": [],
+            "cache": [
+                {
+                    "label": "Google Drive (by PNDR - Naka)",
+                    "url": "https://drive.google.com/file/d/1uNdcPjxUc3UGsNIjciqpqa4GMwfn3wGL/view?usp=sharing",
+                    "source": "server",
+                    "size": 16101254609,
+                    "sha256": "25354bfd01324c31adf6d5731a86aa79a12f452980238c12de28966cc653cfff",
+                    "gamebuild": "2612",
+                    "updated_at": "2026-12-18"
+                }
+            ],
             "owner": {
                 "avatar": "https://forum.cfx.re/user_avatar/forum.cfx.re/pandorarp26/128/6926571_2.png",
                 "id": 19367316,
